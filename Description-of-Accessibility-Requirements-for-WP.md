@@ -3,10 +3,10 @@ The page clarifies accessibility requirements for WP design.
 ### Background
 The following 2 sections in WCAG 2.0 provide guidance for navigation:
 
-2.4.5 Multiple Ways: More than one way is available to locate content within a set of Web pages where content is not the result of, or a step in, a process. (Level 
+2.4.5 Multiple Ways: More than one way is available to locate content within a set of Web pages where content is not the result of, or a step in, a process. 
 http://www.w3.org/WAI/WCAG20/quickref/20070517/Overview.php#navigation-mechanisms-mult-loc
 
-2.4.7 Location: Information about the user's location within a set of Web pages is available. (Level AAA) 
+2.4.7 Location: Information about the user's location within a set of Web pages is available.  
 http://www.w3.org/WAI/WCAG20/quickref/20070517/Overview.php#navigation-mechanisms-location
 
 ### Application on WP
