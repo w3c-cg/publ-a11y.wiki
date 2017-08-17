@@ -2,6 +2,7 @@ The page clarifies accessibility requirements for WP design.
 ## Navigation
 ### Background
 The following 2 sections in WCAG 2.0 provide guidance for navigation:
+
 2.4.5 Multiple Ways: More than one way is available to locate content within a set of Web pages where content is not the result of, or a step in, a process. (Level 
 http://www.w3.org/WAI/WCAG20/quickref/20070517/Overview.php#navigation-mechanisms-mult-loc
 
@@ -16,5 +17,5 @@ The navigation to sections/headings in right hierarchical order is essential. Th
 
 #### Optional Navigation
 It mainly includes the navigation specified by the author for the convenience of the readers for example page numbers, additional notes, landmarks etc.
-It must be accessible to readers, and may be machine readable also.
+It must be accessible to readers, and may be machine readable.
 
