@@ -25,3 +25,4 @@ Navigation and default reading order are two different items. For accessibility 
 - If there is default reading order which lists all the primary resources then author can be given some flexibility to exclude some primary resources from navigation.
 - If default reading order does not cover all primary resources (e.g. decision tree based traversal in publication) then navigation to all primary resource is required.
 
+In all the above scenarios, user agent should be able to inform users about their current reading location in WP.
