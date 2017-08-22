@@ -25,7 +25,7 @@ It mainly includes the navigation specified by the author for the convenience of
 It must be accessible to readers, and may be machine readable.
 
 ### Navigation and default reading order
-Navigation and default reading order are two different items. For accessibility navigation is more important than default reading order. Based on discussions in PWG, it is important to highlight the following points:
+Navigation and default reading order are two different items. For accessibility, navigation across multiple resources is more important than default reading order across multiple resources. Based on discussions in PWG, it is important to highlight the following points:
 - Ideally navigation to all primary resources is required, but there can be some flexibility in some situations.
 - If there is default reading order which lists all the primary resources then author can be given flexibility to exclude some primary resources from navigation. 
 - If default reading order does not cover all primary resources (e.g. decision tree based traversal in publication) then navigation to all primary resource is required.
