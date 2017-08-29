@@ -44,3 +44,24 @@ Looking forward to your reply.
 Regards,
 
 Makoto
+
+##Action Item from SC
+
+The PBG-SC asked Rick, Luc, and George to list the options surrounding ISO standardization. This follows from the discussion on the SC call on August 22.
+
+There are three specifications under discussion, EPUB 3.01 , 3.1, and the epub Accessibility Specification 1.0. EPUB 3.0 is already an ISO Technical Specification (TS), which was originally initiated by Korea. Korea has submitted EPUB 3.0.1 to ISO as a TS.
+ 
+
+Option 1:  Try to move EPUB 3.0.1 forward in ISO as an International Standard (IS). Simultaneously submit the EPUB Accessibility Specification 1.0 forward as a IS.
+
+Reactions: EPUB 3.1 is the current EPUB recommendation and promoting EPUB 3.0.1 is not appropriate. There would be much more work involved in moving EPUB 3.1 forward under ISO, but the EPUB Accessibility Specification 1.0 is part of the EPUB 3.1 package.
+
+Option 2: Disconnect the EPUB Accessibility Specification from moving EPUB 3.x forward under ISO, and move the EPUB Accessibility Specification 1.0 forward as an IS.
+
+Reactions: EPUB Accessibility Specification 1.0 was designed to be applied to all versions of EPUB 2 and EPUB 3. It is a relatively short specification, because it points to WCAG 2.0 and only adds the items essential to publishing not covered in WCAG. The technical writing involved in updating the EPUB Accessibility Specification from 1.0 to a 1.1 using ISO appropriate language would not be that much work. However, the ISO IS process is long and would involve reacting to comments, revising, and re-submitting, which probably would take more than a year.
+
+Option 3:  Move the EPUB Accessibility Specification 1.0 forward as a TS.
+
+Reactions: Much less work and time, but a TS does not hold sufficient weight in the international community to be referenced by organizations. This means the EU may move forward with its own work to create a publishing accessibility specification.
+
+
