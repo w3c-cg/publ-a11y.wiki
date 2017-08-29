@@ -45,7 +45,7 @@ Regards,
 
 Makoto
 
-##Action Item from SC
+## Action Item from SC
 
 The PBG-SC asked Rick, Luc, and George to list the options surrounding ISO standardization. This follows from the discussion on the SC call on August 22.
 
@@ -59,6 +59,8 @@ Reactions: EPUB 3.1 is the current EPUB recommendation and promoting EPUB 3.0.1 
 Option 2: Disconnect the EPUB Accessibility Specification from moving EPUB 3.x forward under ISO, and move the EPUB Accessibility Specification 1.0 forward as an IS.
 
 Reactions: EPUB Accessibility Specification 1.0 was designed to be applied to all versions of EPUB 2 and EPUB 3. It is a relatively short specification, because it points to WCAG 2.0 and only adds the items essential to publishing not covered in WCAG. The technical writing involved in updating the EPUB Accessibility Specification from 1.0 to a 1.1 using ISO appropriate language would not be that much work. However, the ISO IS process is long and would involve reacting to comments, revising, and re-submitting, which probably would take more than a year.
+
+It was pointed out that an ISO IS cannot reference non-recognized standards. Because the EPUB Accessibility spec references EPUB, which is not a recognized approved standard, this would be impossible. It might be possible to recast the EPUB Accessibility specification to be generic and not reference EPUB normatively, but the examples could use EPUB.
 
 Option 3:  Move the EPUB Accessibility Specification 1.0 forward as a TS.
 
