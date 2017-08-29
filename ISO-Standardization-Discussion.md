@@ -72,3 +72,22 @@ It was pointed out that an ISO IS cannot reference non-recognized standards. Bec
 
 Reactions: Much less work and time, but a TS does not hold sufficient weight in the international community to be referenced by organizations. This means the EU may move forward with its own work to create a publishing accessibility specification.
 
+
+### Option 4:
+
+Standardization of EPUB 3.1 (including EPUB Accessibility) as an IS thus superseding the existing TS for 3.0.
+
+Pros: Sufficient weight for EPUB Accessibility.
+
+Pros: EPUB 3.1 is the latest EPUB specification.
+
+Cons:  Existing EPUB publications containing version="3.0" will not conform to any ISO specification.  Since almost all Japanese EPUB publications contain "3.0", Japanese publishers oppose to this option strongly.
+
+Cons:  Although EPUB 3.1 is the latest EPUB specification, it has not been widely used.  Note that epubcheck does not support it.  ISO Standardization of such an unused specification is doubtful.
+
+### Option 5:
+
+Parallel standardization of EPUB 3.0.1 and 3.1 (except accessibility), and also standardization of EPUB Accessibility.  The target of 3.1 (except accessibility) is a TS, while the rest should be ISs.
+
+Pros: All pros of the other options.
+Cons: More work than the other options.
