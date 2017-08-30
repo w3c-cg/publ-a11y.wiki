@@ -90,4 +90,5 @@ Cons:  Although EPUB 3.1 is the latest EPUB specification, it has not been widel
 Parallel standardization of EPUB 3.0.1 and 3.1 (except accessibility), and also standardization of EPUB Accessibility.  The target of 3.1 (except accessibility) is a TS, while the rest should be ISs.
 
 Pros: All pros of the other options.
+
 Cons: More work than the other options.
