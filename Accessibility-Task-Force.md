@@ -15,7 +15,7 @@ Please scroll down or jump to next heading for meeting minutes.
 * Cristina mussineli (LIA)
 * Rick Johnson (Vital Source)
 * Marisa DeMeglio (DAISY)
-*     Romain Deltour (DAISY)
+* Romain Deltour (DAISY)
 * Bernhard Heinser (Access For All, Zurich)
 * Makoto Murata (JEPA)
 
