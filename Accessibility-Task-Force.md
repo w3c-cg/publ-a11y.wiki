@@ -37,75 +37,114 @@ Topic 1: Update: Accessibility metadata proposal sailed through WCAG 2.1 call fo
 Avneesh: We proposed Accessibility metadata in optional conformance claim in WCAG 2.1, and last week there was a con-call in which it passed through. 
 The only comment we heard was that coga metadata is AAA, while publishing metadata is in optional conformance claim, so understanding metadata section should explain it. All other comments were positive.
 So, now we have to polish it, for candidate recommendation, so that it can go into WCAG 2.1.
+
 George: so its optional in metadata is it under AAA?
+
 Avneesh: it doesn't have A / AA / AAA rating, its not a success criteria. it is optional conformance. This is because conformance claim is optional in WCAG 2.0, so, it went into the same structure.
+
 George: metadata does not contribute to the a11y of the page, it helps with discovery.
 ... Does not help to consume the webpage.
+
 Avneesh: it could either go as AAA or as optional conformance. Andrew suggested optional conformance because most of the AAA is ignored. But if it remains in the conformance metadata then it can be enforced by agencies. e.g. university can mandate that they need AA + conformance metadata.
 ... Also, there was resistance as a SC. The argument was that it does not add to accessibility, instead it tells that the content is accessible. So we think this is our best option to get this into WCAG 2.1, when August 22 deadline is so close.
 
 luc: discovery metadata, we use discovery ONIX to distribution channels and there is a good a11y list in ONIX. I had discussions with  Avneesh and Graham, and it looks to me it is not easy to sync information between metadata inside the publication and onix metadata, and I don't know where we are on this, and what this means in WCAG 2.1.
+
 Avneesh: 2.1 does not go into such details, it recommends metadata like schema.org, double core etc.,   but WCAG is at the abstract level. The sync between the ONIX and schema.org accessibility metadata should be in the community group, it is more related to the EPUB 3 and EPUB accessibility specifications.
 
 Jason: EPUB accessibility specifications innovates in area of discovery requirements. distinct from conformance requirements to be met in publications that don't meet accessibility requirements. 
 It is inappropriate that web developers make an a11y claim in machine readable form, but we may consider the epub approach in WCAG guidelines how the reporting requirements and discoverability are reported.
+
 Avneesh: Yes, we should have this in silver technically.
 
 Bill: ONIX issue is really important. in other direction, I recall updating onix codelist to exactly align with schema.org and w3c and not sure where that went? would this be useful the way the metadata is expressed is the same in ONIX, Schema, or embedded in a publication. is there any potential on EDItEUR side?
+
 Luc: ONIX is very important for us in publications.  Schema.org metadata is inserted in files, but it should be known to the public which is why we need ONIX. I am not aware / comfortable that ONIX has been aligned with this information with the epub inside, but I think I will touch base with Graham on his side ONIX this sync is OK, he doesn't see that he has to do on his side, I think this should be re-touched, I will try to talk to Graham.
+
 Bill: I know he has done a lot on ONIX / schema.org. and all that existing ONIX out there.
+
 Luc: we should raise this in the CG Right?
+
 Avneesh: Yes
+
 Luc: I will mail to Dave C.
 
 Topic 2: Discussion: Navigation requirements described at the wiki page.
+
 <Avneesh> https://github.com/w3c/publ-a11y/wiki/Description-of-Accessibility-Requirements-for-WP
 
 There were many interesting questions raised on issue tracker, the document answers many of the questions. Lets discuss it further.
+
 George: did you add that paragraph to wiki?
+
 Avneesh: Yes it is in introduction.
+
 George: Many of working group people may not be aware of accessibility details, so the idea is that Reading order is important the correct reading order in an article / section is important / consistent. e.g: caution in the side bar is a good example.
+
 Bill: wiki pros are good to have. I think that there is some confusion on traditional coding/tagging when people think of navigation they think of a navdoc. but once you are in a document it is HTML markup. Just working with HTML structural semantics, with the EPUB accessibility spec it just states it must use the HTML semantics correctly.
 ... , typically in an HTML the aside would come before the paragraph so that should be covered, but what we don't have is navigation between documents.
+
 Avneesh: Yes, navigation between multiple files is the main issue. Should we specify more clearly in the wiki?
+
 Bill: we need to spell it out.
 ... , I have see EPUBS with everything as a div and there were no sections, this was a major publisher, so we need to really spell it out what it means to have good semantic structure.
+
 George: many of us are thinking HTML but there are others thinking about SVG, etc…
 ... , that does not have inherently have good structure.
+
 Avneesh: Good points. The wiki should more clearly state about navigation across multiple files.
 
 <Avneesh> Next topic is issue #39
+
 <Avneesh> https://github.com/w3c/wpub/issues/39
 Issue #39
+
 avneesh: I believe that the wiki page and the comments answer this issue #39
 Avneesh: , do all the documents in the reading order must be accessed from the TOC
+
 George: conclusion there was that they do not.
+
 avneesh: And the wiki states that if there is default reading order then there is no need that TOC must point to all the resources.
+
 George: long chapter broken up into 3 pieces, and the next two pieces may not be referenced in the TOC Only the initial page would be referenced.
+
 Jason: standard practice, do people want something outside the TOC not from the author, reading system could scan for them for every page etc. Just trying to know what the expectation and what the requirements are. Those things are normal
+
 <DanielWeck> https://github.com/w3c/publ-a11y/wiki/Description-of-Accessibility-Requirements-for-WP#navigation-and-default-reading-order
+
 Luc: we have some comments in the issues, that even for simple publication that this should be optional or unique concept, TOC to default reading order, manifest etc. as we describe the goals of these, the wiki clarifies that these 2 are different items.
+
 George: end of part of a publication I am at the end of the DOM, and I want to go to the next chunk, and in Vital Source Bookshelf it is CTRL + PD, I think that functionality is important, I don't want to have to go back to the TOC and remember where I am and go to the next element. 
+
 Avneesh: yes this is important.
 
 Avneesh: next is issue #40
+
 <Avneesh> https://github.com/w3c/wpub/issues/40
+
 Avneesh: are we happy with this conclusion?
 ... , what is the relationship WCAG multiple pages and WP? reply was that multiple pages doesn't represent WP fully but this is the nearest thing in WCAG which maps. but as we move to silver we will add more requirements.
+
 Tzviya: that issue and others I raised were not needed to resolve now, but we would just add these different sections
 ... , we should add a "relationship to WCAG" this is why I raised this issue to have this as a placeholder.
 ... , if we add accessibility requirements beyond WCAG this is where we would raise this.
+
 Avneesh: Sure, if we need to have accessibility requirements more than that covered by WCAG, we will work on an accessibility document.
 
 Avneesh: next is issue #36.
+
 <Avneesh> https://github.com/w3c/wpub/issues/36
 is TOC sufficient for default Reading Order?
+
 Avneesh: This is also covered by the wiki page. If TOC need to provide the reading order, then the TOC must point to all primary resources. else we should have default reading order and a separate concept of TOC which may not point to all primary resources.
+
 Tzviya: we should let the WG know about this wiki page
 
 
 Topic 3: Synchronized Multi media
+
 <DanielWeck> https://github.com/w3c/publ-wg/wiki/Requirements-and-design-options-for-synchronized-multimedia
+
 Daniel: Marisa wrote this document which we will review now
 ... , DAISY books / EPUB 3 media overlays
 ... , describe why this is useful to a broader audience and the a11y needs.
@@ -120,21 +159,30 @@ Daniel: Marisa wrote this document which we will review now
 ... , 3rd video with descriptive audio
 ... , we have a list of references of existing standards or standards to be, video captioning TTML v2. SMIL 3, in Readium, media fragment URIs for start/stop fragments of audio.
 ... , these are exploring a11y benefits and high level use cases at this stage.
+
 George: text / audio sync we can provide a great publication. we have a screen play and the movie of that screen play do we envision that there is a sync between the screen play and the movie, next act next scene,
+
 Avneesh: we are focused on a11y then this can go to the WG for broader discussion.
+
 Tzviya: we should bring this to the large group. good that you have the requirements. how should we proceed since SMIL is a w3c. is this part of the WP but if this is a piece of WP then we need to figure out how to proceed and bring to large group.
+
 Daniel: George's comment about video/screenplay, structure between back and forth, this would be video / text transcript, text transcript is the a11y, but could be useful in other scenarios, for Tzviya's question, we will decide if this is specific to WP, or web at large, but previous attempts to define this on the web has failed.
 ... , now publishing industry can push this more aggressively, we must use the Open Web platform: readiums own implementation is all using W3C standards.
 ... , the sync between audio/text that is where SMILE comes in. we must decide if we want to promote SMIL or depart from this,
 ... , this has yet not be explored fully, I don't want to miss-represent Marisa's views.
 ... , we can wait until she is able to discuss this herself.
+
 avneesh: do we want to bring this up to the main group on monday?
+
 George: much like HTML structure good HTML provides great a11y, not much else to add. so depending on multimedia audio, video, screen plays in WP will determine what a11y needs.
+
 avneesh: how should we move this forward, it requires many working groups coordination to work on, not only publishing WG.
 Tzviya: I have a call with Garth / Ivan next but not sure this will make it in the agenda, but this may not be urgent to bring up yet.
+
 Avneesh: So, lets give feedback to Daniel, Marisa.. And George as you point out that if done correctly there may be less accessibility requirements.
 
 Topic 4: Next call?
+
 Avneesh: If there is nothing pressing, then we can skip next Wednesday.
 ... , so no call next week, 
 Till then we will work on:
