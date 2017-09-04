@@ -3,6 +3,7 @@ The page clarifies accessibility requirements for WP design.
 ### Introduction
 Visually it is easy to take in a whole screen or page of information. The eye naturally identifies structures such as sidebars, paragraphs, headings, and lists. The screen reader user and other users using Assistive Technology (AT) must rely on the semantic structures to read quickly and efficiently.
 A screen reader will use the DOM for presenting information and also aide in navigation. It is easy to move to the next heading or block of text, provided the structures are marked up properly. For example on Windows, pressing the “h” key will take the screen reader user to the next heading. Pressing the down arrow key reads each line, and pressing ctrl+down arrow takes you to the next block item. When there is a sidebar with the word “caution” it is very important that the item is read before the paragraph that is potentially dangerous. To the sighted reader, this is obvious, but to the person using AT, the proper reading order is essential. This is easy to implement, because the sidebar is before the paragraph in the HTML, and the CSS positions the sidebar next to the paragraph. Hence, the ability to navigate by headings and block items and the proper reading order is essential.
+
 WP can consist of multiple resources, so this meaningful reading order and navigation should work across multiple files/resources. If the publication is in form of a decision tree then it is up to the user to select the article or section, but within the article or section itself, the reading order must be preserved.
 
 Based on this explanation, the navigation for WP can be of 2 types:
@@ -35,7 +36,7 @@ Navigation and default reading order are two different items. For accessibility,
 - Ideally navigation to all content resources is required, but there can be some flexibility in some situations.
 - If there is default reading order which lists all the content resources then author can be given flexibility to exclude some content resources from navigation. 
 - If default reading order does not cover all content resources (e.g. decision tree based traversal in publication) then access to all the content resources has to be ensured with navigation.
-- For the resources in default reading order, the user should get continuous reading experience. In other words, the user should be able to move from end of a content resource to the next resource without going through TOC again.
+- For the resources in default reading order, continuous reading experience is required. In other words, the user should be able to move from end of a content resource to the next resource without going through TOC again.
 
 In all the above scenarios, user agent should be able to inform users about their current reading location in WP.
 
