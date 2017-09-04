@@ -51,6 +51,13 @@ The PBG-SC asked Rick, Luc, and George to list the options surrounding ISO stand
 
 There are three specifications under discussion, EPUB 3.01 , 3.1, and the epub Accessibility Specification 1.0. EPUB 3.0 is already an ISO Technical Specification (TS), which was originally initiated by Korea. Korea has submitted EPUB 3.0.1 to ISO as a TS.
  
+## WCAG 2.0 is an ISO International Standard
+
+ISO/IEC 40500:2012 - Information technology -- W3C Web Content Accessibility Guidelines (WCAG) 2.0
+
+Direct link is:
+https://www.iso.org/standard/58625.html
+
 
 ### Option 1:
 
