@@ -63,7 +63,10 @@ https://www.iso.org/standard/58625.html
 
   Try to move EPUB 3.0.1 forward in ISO as an International Standard (IS). Simultaneously submit the EPUB Accessibility Specification 1.0 forward as a IS.
 
-Reactions: EPUB 3.1 is the current EPUB recommendation and promoting EPUB 3.0.1 is not appropriate. There would be much more work involved in moving EPUB 3.1 forward under ISO, but the EPUB Accessibility Specification 1.0 is part of the EPUB 3.1 package.
+Pros: Since EPUB 3.0.1 is a Korean standard, the standardization of 3.0.1 as an IS is easy.  Korea can submit a fast-tracked DIS.
+
+Cons: The standardization of EPUB 3.0.1 may undermine EPUB 3.1 (Note: In the case of UML and ODF, ISO was always years behind forums.)
+
 
 ### Option 2: 
 
