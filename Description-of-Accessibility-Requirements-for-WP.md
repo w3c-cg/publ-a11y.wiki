@@ -1,5 +1,5 @@
-The page clarifies accessibility requirements for WP design.
-Note: This page explains the user requirements at the conceptual level. It does not intend to provide success criteria or techniques like WCAG, however success criteria or techniques may be developed on basis of this page.
+
+The page clarifies accessibility requirements for WP design. It explains the user requirements at the conceptual level. It does not intend to provide success criteria or techniques like WCAG, however success criteria or techniques may be developed on basis of this page.
 
 ## Navigation
 ### Introduction
