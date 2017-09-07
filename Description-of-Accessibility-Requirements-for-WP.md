@@ -1,4 +1,6 @@
 The page clarifies accessibility requirements for WP design.
+Note: This page explains the user requirements at the conceptual level. It does not intend to provide success criteria or techniques like WCAG, however success criteria or techniques may be developed on basis of this page.
+
 ## Navigation
 ### Introduction
 Visually it is easy to take in a whole screen or page of information. The eye naturally identifies structures such as sidebars, paragraphs, headings, and lists. The screen reader user and other users using Assistive Technology (AT) must rely on the semantic structures to read quickly and efficiently.
