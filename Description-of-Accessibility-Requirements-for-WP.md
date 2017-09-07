@@ -35,7 +35,7 @@ It must be accessible to readers, and may be machine readable.
 
 ### Navigation and default reading order
 Navigation and default reading order are two different items. For accessibility, navigation across multiple resources is more important than default reading order across multiple resources. Based on discussions in PWG, it is important to highlight the following points:
-- Ideally navigation to all content resources is required, but there can be some flexibility in some situations.
+- Ideally navigation to all content resources is required, but there can be some flexibility in some situations, explained in the following points.
 - If there is default reading order which lists all the content resources then author can be given flexibility to exclude some content resources from navigation. 
 - If default reading order does not cover all content resources (e.g. decision tree based traversal in publication) then access to all the content resources has to be ensured with navigation.
 - For the resources in default reading order, continuous reading experience is required. In other words, the user should be able to move from end of a content resource to the next resource without going through TOC again.
