@@ -18,8 +18,176 @@ Please scroll down or jump to next heading for meeting minutes.
 * Romain Deltour (DAISY)
 * Bernhard Heinser (Access For All, Zurich)
 * Makoto Murata (JEPA)
+* Fernando Pinto
 
 ## Minutes of the meetings
+### Notes for conference call held on September 6, 2017, at 14:00 UTC.
+
+Attendees
+Present
+Avneesh, Debra, Rachel_, Bill_Kasdorf, rdeltour, clapierre, Judy, George, mattg, jasonjgw, DanielWeck, BenSchroeter
+
+Chair
+Avneesh
+
+Scribe
+clapierre
+
+Topic 1: Possibility of presentation in CSUN for accessibility in publishing at W3C.
+
+avneesh: CSUN is coming up in March, and we may want to have a presentation for accessibility in publishing @ W3C
+
+George: Judy with WAI has been very public at CSUN in the past and so had DAISY.
+ ... , landscape has changed now and what should be the combined approach now that the IDPF/w3c had joined
+
+Judy: I haven't seen the call for papers yet
+
+<Judy> http://www.csun.edu/cod/general-call-papers
+
+Judy: , It opens on Sept 14, and closes on Oct 3rd. calls for papers
+ ... , they are trying to shift the focus of the conference but everyone may ignore that
+ ... , DAISY has had their own track, we haven't done that with WAI.
+ ... , Web accessibility related tracks, and we can try to have something more planned, and open for ideas
+
+Rachel: to me it seems challenges from publishers is convincing DSS offices that they want EPUB not PDF.
+ ... , so maybe we need to focus on why EPUB is valuable and accessible EPUB can meet their needs, and why they should be asking for it.
+
+Avneesh: Are publishers in the audience there?
+
+Rachel: I see Universities mostly during my presentations.
+
+Avneesh: Ok, it is the market.
+
+George: I agree that the audience is higher ed, and barrier for epub is that DSS offices don't know how to use it, if they need to modify something to enhance it which they are used to with chop/scan or with PDF and we have something new so they are rejecting it, so this is why they are not encouraging students to use it.
+
+Avneesh: George, I think you are talking about accessible epub and not EPUB in general?
+
+George: Yes, accessible EPUB. There are a lot of turnover with DSS offices.
+ ... , not sure what approach to take. Other issue, is we want to see customers of epub demanding accessible EPUB, but if DSS offices are not supporting it we have 2 barriers.
+ ... another issue is how EPUB and other publications are integrated with learning management systems (LMS) and accessibility of that content and interfaces
+ ... , you still have the issues of getting the content into those systems.
+
+Avneesh: this is good for existing EPUB but what about the future of publishing with PWP/WP. Do we need to publicize anything about it?
+
+Charles: may be too early to talk about PWP / WP at this point
+
+Bill K: I think the emphasis should be to do this now, lets not give them the excuse to wait for WP / PWP. we should just use EPUB no # with it
+ ... , This is the format that is the first class citizen of the web and is accessibility and should be pushed as such.
+ ... , we want you to be certified accessibility
+
+Rachel: giving them a simple understanding of what they should be looking for … something like a checklist
+
+Charles: BISG is going to be making such a checklist
+
+Bill K: if you are interested in this work, that you can contact Robin at Benetech that will be expanding the QuickStart guide and making this checklist.
+ ... , we will update that Quickstart to have split it in two, to have a quickstart checklist and an accompanying accessibility guide. the plan is to have this work done by November, but the full guide may be ready for CSUN but that is still yet to be determined.
+
+<Rachel_> +1 dkaplan3
+
+Debra: about encouraging EPUB, 100% encouraging EPUB for accessibility epub, PDF if we are lucky from accessibility that teachers get these from licensed databases. When we talk about accessibility EPUB as a preferred format, but we need to talk about this from academia.
+
+George: these DSS offices are in the trenches and they have to make it accessible to the students, and until MS Word supports EPUB natively unless there is a tool that integrates with MS Word, and Word is going to add even more accessibility features.
+
+<dkaplan3> True, there's a difference between the different ways documents are produced: what faculty produce, what DSS offices produce, what come from licensed databases, what students can read.
+
+<dkaplan3> (Also, a nice selling point for epub over PDF to non-disabled end users is that epub reflows easily on mobile!)
+
+Judy: Deborah raised is a good point, and EPUB now in W3C, and if you ask majority of team members, what format people should use, the default would be HTML and other things and in some situations where EPUB would be the right thing to recommend. I would love to have talking points to that fact. Good to hear to have this discussion prior to call for papers, and I will be happy to help a coordinated approach to having a presentation.
+
+Bill K: In EPUB, Content documents are xhtml, and metadata for accessibility, and to Deborah's point, DSS don't get EPUB, but they probably do know HTML and they probably do know but are unaware of the similarities and could possibly get the data in a format they know and get into a LMS system.
+
+George: Benetech will also be there.
+ ... , maybe we need to figure out an approach to make stuff for your students but getting acquisition of content you want great HTML and great EPUB.
+
+Bill K: they should not have to make the epubs but only get the EPUBs.
+
+Avneesh: I think that we have good points. Lets continue the discussion on emails. The consensus is that we should be having presentation for raising awareness about accessible EPUB, with backing of W3C, and we don't want to go into WP/PWP at this point of time, because these are in conceptual stages, and audience may ignore futuristic things.
+George, would you like to take a lead on this presentation, and invite people in a sub group that will be working on it?
+
+George: should we have this with a smaller group or larger group.
+ ... I will identify the core group and send out the invitation so not everyone will get the emails
+
+Avneesh: We should do preparation in smaller group. We can start from George, Judie, Bill K, Rachael, Debra, Charles and myself. If anyone else want to join, please email George.
+
+Avneesh: There is another presentation forwarded by Bill M.
+It is for Book Business webinar on September 26, 12pm ET, 
+Objective is book & journal publishers can ensure that their digital content — ebooks, websites, online courses — are accessible to all types of readers. 
+It is better if the presenter is oriented towards North-American-market-and is non-educational publisher.
+they already have Mc Graw and Pearson in the panel, and they need another presenter.
+
+If anyone is interested then please send email to Bill M.
+
+topic 2:    Discussion & decision: Updated Navigation requirements.
+ https://github.com/w3c/publ-accessibility/wiki/Description-of-Accessibility-Requirements-for-WP
+
+scribe: , are we ready to take this to the main group?
+
+Romain: there are a few things that could be improved: the Requirements are talking about accessibility to readers or be machine readable. Being machine Readable may make it accessibility to user agents
+ ... , accessible to readers and machine readable may be somewhat the same
+
+George: when you say the phrasing like that, I agree could make things confusing, so we should tighten that up before bringing it to the main group.
+
+Romain: Yes I am trying to be proactive in this. We should not bikeshed on some of these issues are best to sort out with a smaller group.
+ ... , next comment: about essential navigation says :The navigation to sections/headings in right hierarchical order is essential. The information about hierarchy of sections must be preserved in WP and must be machine readable and accessible to the readers.
+ ... , we have an understanding for a single HTML document but it is not even defined in Web document, but what is meant by hierarchy of sections. req. is to define what that is for Web Publication.
+
+Avneesh: Here the hierarchy is across the files in the publication.
+
+Romain: First thing would be to define this.
+
+Jason: distinction higher level and lower level navigation, that is defined in the file/resource boundaries within the publication, but define it in terms of accessibility. approach to treat each file/resource as its own document where the reading system provides navigation between these files toc/prev/next. other option to load the entire publication into the DOM as a single page, and use the built in technology of the browser for navigation.
+Navigate this way so there can be a TOC and Headings which could still be used to navigate within the entire document.
+
+scribe: , second comment: brief description what can be done with a publication can be qualified what can be done visually is only what can be seen at a particular time ie. zoomed in etc. difference between those who can see the entire page vs. those who use enlargement and can only see a portion of the page.
+
+Matt: the word "Preserve" this may be a content issue not TOC issue.
+ ... , WP needs to express the hierarchy of the presentation
+ ... , this is just for clarity perspective
+
+Avneesh: expressing it to the user is better way. Preserve goes into storage etc.
+
+George: Jason, loading all documents into the DOM which would provide a natural process, but we want to achieve the same results but may be impractical to load them all together.
+
+Jason: my concern was not to recommend this but the way in which the draft seems to discourage this implementation option, but would rather see that the document could be loaded all together, but didn't want to recommend one way or the other
+
+Romain: not only to express the hierarchy to the user, concat of all pages, but how the UA treats the content, but as a group maybe we want to add to the browsers JS API to load other pages when you are on a page within a document being part of a larger group.
+
+Avneesh: we don't want to get into specifics at this point. Many things in WP are not decided, even the terms are not finalized. So we should remain at higher level, conceptual level and focus on expectations from users point of view.
+
+George: I think this concept of an entire view of the publication is not just an accessibility issue, but is needed for everyone but is essential for accessibility.
+
+Avneesh: Romain I think you had more comments. We are near the end of call, so we can discuss on email, or may be book a Skype call.
+
+Romain: ok. Which ever way you prefer.
+
+Topic 3.	Discussion & Decision: Synchronized multimedia proposal is ready to go to main group?
+https://github.com/w3c/publ-wg/wiki/Requirements-and-design-options-for-synchronized-multimedia 
+
+Avneesh: Marrisa and Daniel wrote this document, was there any feedback.
+
+Daniel: no feedback, an nothing yet from Marrisa.
+
+Avneesh: I will ask Marrisa if there is any feedback and then will talk to Tzviya to see what are the next steps.
+
+
+5. Next call.
+Avneesh: next call will be in 2 weeks.
+ ... , if we need to take up any issue meanwhile, we can discuss on emails and Github.
+
+George: And Call for CSUN Papers will be out next week.
+
+Action Items:
+
+George: Take lead on presentation for CSUN.
+
+Avneesh: Incorporate the suggestions in the navigation wiki.
+
+Avneesh: Discuss the next steps for synchronized multimedia requirements withWG chairs.
+
+The uncleaned original minutes are at:
+http://www.w3.org/2017/09/06-pwg-a11y-minutes.html
+
+
 ### Notes for conference call held on August 23, 2017, at 14:00 UTC.
 
 Attendees
