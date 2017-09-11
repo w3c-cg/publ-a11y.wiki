@@ -33,6 +33,9 @@ The navigation to sections/headings in right hierarchical order is essential. In
 It mainly includes the navigation specified by the author for the convenience of the readers for example page numbers, additional notes, landmarks etc.
 
 ### Navigation and default reading order
+
+Note: The following principles lay down the user requirements, without going through the details like whether the default reading order will be provided in manifest or will be implemented with next/previous links etc. The requirements also do not get into details of browser VS reading system implementation, and mainly focus on the user' expectations.
+
 Navigation and default reading order are two different items. For accessibility, navigation across multiple resources is more important than default reading order across multiple resources. Based on discussions in PWG, it is important to highlight the following points:
 - For the resources in default reading order, continuous reading experience is required. In other words, the user should be able to move from end of a content resource to the next resource without going through TOC again.
 - Ideally navigation to all content resources is required, but there can be some flexibility in some situations, explained in the following points.
@@ -40,5 +43,3 @@ Navigation and default reading order are two different items. For accessibility,
 - If default reading order does not cover all content resources (e.g. decision tree based traversal in publication) then access to all the content resources has to be ensured with navigation.
 
 In all the above scenarios, user agent should be able to inform users about their current reading location in WP.
-
-Note: The above principles lay down the user requirements, without going through the details like whether the default reading order will be provided in manifest or will be implemented with next/previous links etc.
