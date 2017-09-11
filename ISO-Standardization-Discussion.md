@@ -102,8 +102,6 @@ Parallel standardization of EPUB 3.0.1 and 3.1 (except accessibility), and also 
 Pros: All pros of the other options.
 
 Cons: More work than the other options.
-
-
 # Survey Monkey Questions
 
 ## Background
@@ -121,33 +119,52 @@ Please complete this one page survey  by dd/mm/yyyy, which will help guide us in
 We will keep this confidential:
 
 Your name text box:
+
 your email text box:
+
 Q1: If EPUB 3.0.1 was moved forward under ISO , would this delay adoption of EPUB 3.1?
+
 A1 check box: Yes, EPUB 3.1 would be delayed.
+
 A2 check box: No, this would not impact EPUB 3.1 adoption.
+
 A3text box: Other
+
 Comments [edit box]:
 
 Q2: Should EPUB 3.0.1 be moved forward under ISO as a Technical Specification (TS) or as an International Standard (IS)? (IS is considered to carry more weight, but also requires more work.)
 
+
 A1 check box: A Technical Specification  is sufficient.
+
 A2 check box:A International Standard is preferred.
+
 A3 text box: Other
+
 Comments text box:
 
 Q3: Should the EPUB Accessibility Conformance and Discovery Specification be moved forward under ISO?
 
+
 A1 check box: Yes, as a Technical Specification.
+
 A2 check box: Yes, as an international Standard in parallel with EPUB 3.0.1
+
 A3 text box: Other
+
 Comments text box:
 
 Q4: Should EPUB 3.1 be moved forward as an ISO International Standard 
 
+
 A1 check box: Yes, it should be moved forward in parallel to EPUB 3.0.1.
+
 A2 check box: Yes after epubcheck is updated to support EPUB 3.1 and we see more uptake in the industry.
+
 A3 text box: Other
+
 Comments text box:
 
 Q5: Please provide any other suggestions.
+
 Text Box:
