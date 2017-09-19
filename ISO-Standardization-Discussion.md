@@ -128,7 +128,9 @@ Please complete this one page survey by dd/mm/yyyy, which will help guide us in 
 We will keep this confidential.
 
 Your name: [text box]
+
 Your organization/company: [textbox]
+
 Your email: [text box]
 
 Q1: The status quo is that EPUB 3 is ISO Technical Specification (TS), and EPUB 3.0.1 is also submitted to ISO as Technical Specification, so EPUB 3.0.1 would become a technical specification until and unless we take some action. 
@@ -138,20 +140,25 @@ If EPUB 3.0.1 is moved forward under ISO now as International Standard (IS), ins
 -	No, EPUB 3.0.1 as “IS” would not impact EPUB 3.1 adoption more than EPUB 3.0.1 as “TS”.
 -	Yes, adoption of EPUB 3.1 would be delayed.
 -	Difficult to judge.
+
 Comments [edit box]:
 
 Q2: Should the EPUB Accessibility Conformance and Discovery Specification be moved forward under ISO?
+
 [Radio buttons] 
 -	Yes
 -	No
+
 Comments: [text box]
 
 Q3: Should EPUB Accessibility Conformance and Discovery specification be moved under ISO as International Standard (IS) 
 or Technical Specification (TS)?
 Note: EPUB accessibility specification has dependency on EPUB, which is currently a technical specification. So, for making EPUB accessibility specifications an International Standard, the EPUB specifications should also become International Standard.
+
 [radio buttons]
 -	EPUB accessibility specifications should become international Standard in parallel with EPUB 3.0.1
 -	EPUB accessibility specification should be a Technical Specification
+
 Comments text box:     
 
 Q4: When should we move EPUB 3.1 forward in ISO?
@@ -163,6 +170,7 @@ Q4: When should we move EPUB 3.1 forward in ISO?
 Comments text box:
 
 Q5: Should EPUB 3.0.1/3.1 be moved forward under ISO as an International Standard (IS) or as a Technical Specification [TS]. International Standard is considered to carry more weight, but also requires more work.)
+
 [Radio buttons]
 -	International Standard is preferred.
 -	Technical Specification is sufficient.
@@ -170,4 +178,5 @@ Q5: Should EPUB 3.0.1/3.1 be moved forward under ISO as an International Standar
 Comments text box:
 
 Q6: Any other suggestion?
+
 [text box]
