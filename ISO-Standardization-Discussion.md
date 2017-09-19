@@ -117,15 +117,14 @@ Friends of EPUB are being asked to provide guidance on choices moving forward wi
 International standard is usually preferred because it provides more weight in international community than the technical specification, at the same time it also requires more time and efforts.
 
 Some important points to consider:
-•	Now that HTML 5 is an approved W3C Recommendation, more options are open for EPUB specifications in ISO. 
-•	EPUB 3.01 and EPUB 3.1 were developed under the IDPF and submitted to W3C as member submission, which does not provide the rec track status to EPUB 3.0.1 and 3.1.
-•	EPUB accessibility conformance and discovery specifications is very important for ensuring accessibility in publications, but it was also developed under IDPF and is not having rec track status in W3C. We need to add more weight to this specification to gain recognition from national and regional governments.
-•	EPUB 3.0.1 is adopted quite well while the adoption of EPUB 3.1 is in initial stages, ISO standardization of latest specification is preferred, but Better adoption of a specification gathers more support for ISO standardization. 
+- Now that HTML 5 is an approved W3C Recommendation, more options are open for EPUB specifications in ISO. 
+- EPUB 3.01 and EPUB 3.1 were developed under the IDPF and submitted to W3C as member submission, which does not provide the rec track status to EPUB 3.0.1 and 3.1.
+- EPUB accessibility conformance and discovery specifications is very important for ensuring accessibility in publications, but it was also developed under IDPF and is not having rec track status in W3C. We need to add more weight to this specification to gain recognition from national and regional governments.
+- EPUB 3.0.1 is adopted quite well while the adoption of EPUB 3.1 is in initial stages, ISO standardization of latest specification is preferred, but Better adoption of a specification gathers more support for ISO standardization. 
 
 Therefore, to provide more weight to the EPUB 3 specifications, we are seeking guidance on the direction we should take.
 
 Please complete this one page survey by dd/mm/yyyy, which will help guide us in our decisions.
-
 We will keep this confidential.
 
 Your name: [text box]
@@ -135,28 +134,25 @@ Your email: [text box]
 Q1: The status quo is that EPUB 3 is ISO Technical Specification (TS), and EPUB 3.0.1 is also submitted to ISO as Technical Specification, so EPUB 3.0.1 would become a technical specification until and unless we take some action. 
 If EPUB 3.0.1 is moved forward under ISO now as International Standard (IS), instead of (TS) while communicating the roadmap of ISO standardization of EPUB 3.1, would this have worse effect on the adoption of EPUB 3.1 as compared to status co?
 
- [Radio buttons]
+[Radio buttons]
 -	No, EPUB 3.0.1 as “IS” would not impact EPUB 3.1 adoption more than EPUB 3.0.1 as “TS”.
 -	Yes, adoption of EPUB 3.1 would be delayed.
--	Difficult to judge
-
+-	Difficult to judge.
 Comments [edit box]:
 
 Q2: Should the EPUB Accessibility Conformance and Discovery Specification be moved forward under ISO?
 [Radio buttons] 
 -	Yes
 -	No
-
 Comments: [text box]
 
-Q3: Should EPUB Accessibility Conformance and Discovery specification be moved under ISO as International Standard (IS) or Technical Specification (TS)?
+Q3: Should EPUB Accessibility Conformance and Discovery specification be moved under ISO as International Standard (IS) 
+or Technical Specification (TS)?
 Note: EPUB accessibility specification has dependency on EPUB, which is currently a technical specification. So, for making EPUB accessibility specifications an International Standard, the EPUB specifications should also become International Standard.
-
 [radio buttons]
 -	EPUB accessibility specifications should become international Standard in parallel with EPUB 3.0.1
 -	EPUB accessibility specification should be a Technical Specification
-
-Comments text box:
+Comments text box:     
 
 Q4: When should we move EPUB 3.1 forward in ISO?
 [Radio buttons]
