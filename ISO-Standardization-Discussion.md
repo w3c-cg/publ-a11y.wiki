@@ -180,3 +180,6 @@ Comments text box:
 Q6: Any other suggestion?
 
 [text box]
+
+## Link
+[Three procedures for ISO/IEC specifications](https://github.com/w3c/publ-a11y/wiki/Three-procedures-for-ISO-IEC-specifications)
