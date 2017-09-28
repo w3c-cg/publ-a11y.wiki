@@ -21,6 +21,114 @@ Please scroll down or jump to next heading for meeting minutes.
 * Fernando Pinto
 
 ## Minutes of the meetings
+### Notes for conference call held on September 27, 2017, at 14:00 UTC.
+
+Attendees
+Avneesh, Tzviya, George, Bill_Kasdorf, Luc, dkaplan3, BenSchroeter, Daniel_Weck, jasonjgw, clapier
+
+Chair: Avneesh
+Scribe: George
+
+Topic 1: Navigation:
+<Avneesh>  https://github.com/w3c/publ-a11y/wiki/Description-of-Accessibility-Requirements-for-WP
+Navigation requirements is the first topic
+The wiki page explains the requirements from user point of view, these are requirements from high level, without getting into details of browsers or reading system implementation.
+And this wiki also clarifies the default reading order and navigation. On issue tracker I observed that some people were confused about it.
+
+So, question for Tzviya, what is required for first draft? If we point to these requirements and provide the candidate approaches, is it fine?
+
+Tzviya, I think that we need to do nothing in first draft. We can just put a placeholder for first draft and it is fine to point to the wiki. Alternatively we can open an issue or point to an existing. It is too soon to get into this level of detail. We should wait.
+
+Avneesh: Looks good. We can have an issue pointing to the requirements page, so that it is in records.
+The next item was about various options for achieving navigation. Should we skip it also?
+
+Tzviya: Yes, we should wait.
+
+<Rdeltour> +1 on waiting
+
+The group agrees that we should wait rather than go into detail.
+
+Action item is to create an issue in the tracker and point to the issue tracker to keep a place holder.
+
+Topic 2: CSUN presentations:
+
+George: presentations need to be in by 3rd October. I have not seen an extension yet. 
+Rachel has sent us a proposal that we could do on Publishing @W3C. Judy has not responded yet, but we have Call with her later today. CSUN presentation is on agenda.
+
+In the main presentation, we are talking about overview of publishing at W3C including merger of IDPF and W3C. It is more focused on EPUB because WP/PWP is future thing.
+We will recommend that this session be given early in the conference, to provide base for other sessions.
+
+Other sessions may be on reading systems (epubtest.org) and we may see individual companies like Dolphin and VitalSource present. 
+
+VitalSource might present on ecosystem. 
+
+Also theme of conformance and DAISY ACE accessibility checker, which will be released by that time. 
+
+Benetech will likely present on accessibility certification.
+
+We need a presentation for DSS offices to become advocate for EPUB instead of getting afraid of it. DSS offices should encourage EPUB and become familiar with reading systems that support it.
+
+But, we have short window to put this stuff together.
+
+Avneesh: the publishing at W3C is the first session that sets the stage.
+The sub group that is working on it includes George, myself, Rick Johnson, Rachel, Amy S, Bill K, Fernando.
+We will put together the draft and it will be sent to task force for feedback.
+
+Topic 3: Any accessibility related topic to propose for TPAC?
+
+Avneesh: We have proposed 1 session with Accessibility Guidelines WG for the road map ahead. One requirement regarding accessibility metadata could get in WCAG 2.1 as optional requirement. There are more requirements and we need to talk about the road map for getting these requirements in Silver or WCAG 2.2 if it happens.
+
+What about discussion on synchronized multimedia?
+The primary purpose of bringing up the topic is to gain interest of other groups who may be working on it.
+
+George: What group do we go to for that?
+
+Avneesh: Ivan suggested animations.
+
+Romain: It is good to borrow brains. The difficult part is who to engage with.
+
+Avneesh: On Wednesday there are short sessions for new concepts, is it a good way to raise interest?
+
+Romain: Yes, it can generate interest.
+
+George: What about TV? IP TV.
+
+Avneesh: Is there a group in W3C which is working on this topic? May be we can ask Ivan.
+
+Summary: Concept sessions may be a good way and we should connect with Ivan to explore groups like IP TV and finding out the right approach.
+
+Daniel: the technology we envision for synchronized media is probably going to enable audio books.
+
+Avneesh: There were questions about metadata for the chapters of audio books, on the mailing list.
+It is not specifically about chapters, metadata may be required to describe any part of a book, it may be a section, paragraph or some other part.
+
+Deborah: step from the word chapter. All publications have two types of segmentation.
+There are files and there parts of the publication. All publications are subject to segmentation. This is different from the files.
+
+<clapierre> +1 to Deborah's comments
+
+The metadata describes the logical parts of a publication.
+
+Avneesh: Daniel, it looks that we should list it as a requirement in the sync multimedia requirements wiki, and later on we can figure out if it is to be done by Synchronized multimedia group, or by metadata group, or maybe we do not have to do it and it may come from web.
+
+Daniel:  Yes, I am happy to go back to requirements page and add this to it.
+
+Topic 4: Next call.
+
+October 11 (Wednesday), 14 UTC.
+
+Avneesh: We should keep this date in calendar for now. Lets see how many issues we need to resolve till then.
+
+Action Items:
+
+-	Avneesh: create an issue in the tracker so that navigation section of first draft can point to the issue tracker.
+
+-	Avneesh: Connect with Ivan to explore groups like IP TV and finding out the right approach to raise interest for synchronized multimedia.
+
+Original uncleaned minutes are at:
+http://www.w3.org/2017/09/27-pwg-a11y-minutes.html
+
+
 ### Notes for conference call held on September 6, 2017, at 14:00 UTC.
 
 Attendees
