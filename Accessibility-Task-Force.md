@@ -44,7 +44,7 @@ The next item was about various options for achieving navigation. Should we skip
 
 Tzviya: Yes, we should wait.
 
-<Rdeltour> +1 on waiting
+Rdeltour +1 on waiting
 
 The group agrees that we should wait rather than go into detail.
 
@@ -105,7 +105,7 @@ It is not specifically about chapters, metadata may be required to describe any 
 Deborah: step from the word chapter. All publications have two types of segmentation.
 There are files and there parts of the publication. All publications are subject to segmentation. This is different from the files.
 
-<clapierre> +1 to Deborah's comments
+clapierre +1 to Deborah's comments
 
 The metadata describes the logical parts of a publication.
 
@@ -122,7 +122,6 @@ Avneesh: We should keep this date in calendar for now. Lets see how many issues 
 Action Items:
 
 -	Avneesh: create an issue in the tracker so that navigation section of first draft can point to the issue tracker.
-
 -	Avneesh: Connect with Ivan to explore groups like IP TV and finding out the right approach to raise interest for synchronized multimedia.
 
 Original uncleaned minutes are at:
