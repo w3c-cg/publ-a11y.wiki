@@ -5,14 +5,17 @@ This wiki provides an overview of three procedures for creating International st
 - Usable for International standards
   * Cons: Required to be written in the ISO/IEC style
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
+  * Cons: Maintenance in ISO/IEC
 - Usable for Technical Specifications
   + Cons: Required to be rewritten in the ISO/IEC style
   + Cons: At least theoretical risks of between W3C and ISO/IEC
+  * Cons: Maintenance in ISO/IEC
 
 ## Fast-track procedure
 - Usable for International standards after standardization in Korea
   * Pros: Not required to be rewritten in the ISO/IEC style
   + Pros: Few risks of divergence between W3C and ISO/IEC
+  * Cons: In theory, maintenance in ISO/IEC
 - Unusable for Technical Specifications
 
 ## PAS procedure
