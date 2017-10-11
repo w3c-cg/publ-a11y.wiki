@@ -18,5 +18,5 @@ The inclusion of accessibility metadata in web publications is an important devi
 
 ## 5. Media Overlays
 
-With the demise of SMIL, a means of providing synchronous audio and text playback is necessary (aka "read aloud" functionality). There are more than just the technical challenges of expressing the synchronization points, though. Features such as skippability and escapability need to be defined to improve this kind of reading experience, and best practices need to be codified.
+With the demise of SMIL, a means of providing synchronous audio and text playback is necessary (i.e., the ability to have prerecorded audio played back at the same time as text is highlighted). There are more than just the technical challenges of expressing the synchronization points, though. Navigation and features such as navigation skippability and escapability need to be defined to improve this kind of reading experience, and best practices need to be codified.
 
