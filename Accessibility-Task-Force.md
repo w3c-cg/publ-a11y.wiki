@@ -24,7 +24,7 @@ Please scroll down or jump to next heading for meeting minutes.
 ### Notes for conference call held on October 11, 2017, at 14:00 UTC.
 
 Attendees
-Avneesh, George, BenSchroeter, Fernando, jasonjgw, clapierre
+Avneesh, George, BenSchroeter, Fernando, jasonjgw, clapierre, Fernando
 Regrets
 
 Chair: Avneesh
