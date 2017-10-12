@@ -21,6 +21,95 @@ Please scroll down or jump to next heading for meeting minutes.
 * Fernando Pinto
 
 ## Minutes of the meetings
+### Notes for conference call held on October 11, 2017, at 14:00 UTC.
+
+Attendees
+Avneesh, George, BenSchroeter, Fernando, jasonjgw, clapierre
+Regrets
+
+Chair: Avneesh
+
+Scribe: George
+
+Topic 1: Preparation of List of publishing requirements for Silver (WCAG 3.0): 
+
+Avneesh: It is tricky because WP/PWP are at the conceptual stage, and it is difficult to provide precise requirements to Silver.
+But if we get the publishing requirements to them, it will help in influencing the design of Silver at early stage. e.g. The accessibility metadata ended up in optional conformance reporting because of current design of WCAG.
+
+Matt: We need to introduce ourselves, but it is difficult at this time to give specific requirements.
+Sets of pages is a big issue, but they are aware of these issues already.
+The accessibility needs to be applied to a web publication as a whole.
+Publications as aps or as web pages. Perhaps we should establish an open dialog with them .. What do they need from us and what role should we play.
+
+George: Agree to have open dialog, and if we can flag the requirements from our side in advance, it would be good. It may include:
+- Set of pages,
+- Navigation,
+- Aps or web pages, 
+- Packaged publications?
+
+Avneesh: packaged publications need to be included in Silver, right now definition of webpage includes a publication that is available online, but does not include publication on your local drive. and conformance reporting must be strong in PWG.
+I think that we should provide high level requirements and then start the open discussion.
+
+Matt: We should also consider the scope. What is the extent of publication accessibility. We don't want to solve other document problems. If there is a way to come up with a scope statement, that would be good e.g. does it include EPUB, kindle etc..
+
+George: do we flag about inaccessible documents inside the publication? WP consists of resources, what if one of the resource is inaccessible.
+
+Avneesh: IF we are talking about an accessible WP, then it must be accessible in its entirety. i.e. everything in it must be accessible.
+If we see the current definition also, a publication on web falls in definition of web page as per WCAG, and a webpage is accessible if everything in it is accessible.
+
+Ben: I agree, all resources of an accessible publication should be accessible. 
+
+Avneesh: One exception to this case is parts of webpage that are in control of 3rd parties e.g. a website is fully accessible but it displays a 3rd party webpage in IFrames. WCAG provides an exception in such a case.
+
+George: there must be a way to flag external resources that are not accessible.
+
+Avneesh: I think that resource in the scope of WP will be defined by manifest.
+
+Matt: accessibilitySummary must alert to known problems.
+
+Jason: it is difficult to make claims about external resources. But, if you incorporate and package it up, then they are part of your content and would fall under accessibility of your publication.
+
+George: What about media overlays, APA asked for why cannot TTML and WebVT is not sufficient.
+
+Matt: It is not specified yet. For incorporation in Silver, the technologies would need to be there. This is the domain of APA to get standards updated.
+
+Jason: improvements to TTML is an APA domain item. Conformance is the domain of AG.
+And publishing is not the only area where the conformance is an issue, it is important for others also
+
+Avneesh: Regarding Media Overlays, does it effect the design of Silver? If yes then then we should inform them about the concept.
+
+George: I think that we should try to setup a joint session with Silver task force and APA.
+
+Avneesh: Sure.
+
+Next Steps
+- We will have a wiki page for listing high level requirements.
+- We will get into open discussion with Silver task force and APA at TPAC.
+- George will propose joint session with Silver TF and APA at TPAC.
+
+
+Topic 2: Issue # 78: Audio books and WP. It is an interesting topic from accessibility perspective, therefore bringing it to the notice of the task force
+https://github.com/w3c/wpub/issues/78
+
+Avneesh: This is an opportunity for bringing main stream audio book production and audio books produced by libraries for the blind closer to each other.
+
+George: I am collecting a list of contacts in the audio book industry that are also part of W3C. I envision audio people having difficulty participating in W3C.
+
+Avneesh: I think that the priority right now is first public draft. But we should contact audio book publishers and try to form a group. We may propose this topic on Monday's main group call at the right time.
+
+Topic 3: Next call:
+ 
+November 1, 2017.
+Time: 14:00 UTC
+
+Action Items:
+-	Matt: Start creating wiki page for listing high level accessibility requirements for publishing.
+-	George: In chairs call, propose joint session with Silver TF and APA at TPAC.
+
+Original uncleaned minutes are at:
+http://www.w3.org/2017/10/11-pwg-a11y-minutes.html
+
+
 ### Notes for conference call held on September 27, 2017, at 14:00 UTC.
 
 Attendees
