@@ -21,6 +21,156 @@ Please scroll down or jump to next heading for meeting minutes.
 * Fernando Pinto
 
 ## Minutes of the meetings
+### Notes for conference call held on November 1, 2017, at 14:00 UTC.
+
+Attendees:
+Avneesh, tzviya, dkaplan3, George, mattg, clapierre, Daniel, Bill K, Ben.
+
+Chair
+Avneesh
+Scribe
+Clapierre
+
+Preparation for joint session with Silver and APA scheduled on November 6 (Monday), 4:30 to 6:00 PM in TPAC.
+
+Topic: Review of accessibility requirements specific to publishing. The objective is to discuss the road map for incorporating these requirements in WCAG. 
+
+Avneesh: In TPAC, we have setup combined meetings with Silver task force and APA so that we can determine which issues can be taken up in which groups.
+.. The first topic in today’s agenda is Silver requirements. We discussed these issues in previous Accessibility TF call, and Matt has created the wiki page on its basis. 
+<BenSchroeter> https://github.com/w3c/publ-a11y/wiki/Publishing-issues-for-Silver
+
+Avneesh: Looking forward to comments.
+
+Tzviya: we need to be careful about using "EPUB" a11ymetadata support in the EPUB ecosystem as a reason to put this in now. The W3C groups will resonate better wif we do not be too specific to EPUB eco system. We should talk in W3C context and mention that this work is done in schema.org, and is already included in it.
+
+<dkaplan3> +1 what tzviya said
+
+Avneesh: yes we are not sticking to the old world that we are now in the W3C
+
+Charles: The same thing in URL section, EPUB is mentioned.
+
+Tzviya: Another thing, in the context with URLs may be problematic. We want to have 1 URL for the whole publication, not separate URLs. This is the direction PWG is heading.
+
+Avneesh: If WP/PWP are heading towards single URL then publication on web may already fall under definition of webpage as per WCAG. But it still does not address the concept of publication on local drive. The mobile task force under AG also had similar requirement.
+
+Tzviya: so this is offline requirements.
+
+Bill: we should use just "publications" that they consist of multiple resources multiple pages not focus on epub.
+... , Matt does this in #3 actually
+
+George: so the section #2 URL based conformance as being a problem needs to be reworded to be harmonized with the publishing WG single URL that personifies the publication.
+
+<Bill_Kasdorf> +1 to Tzviya's suggestion
+
+Tzviya: suggests reorganize this. We may want to start with modularization and online/offline reading which is where the problems come from.
+... , then go into the details.
+
+George: 3rd party content thing, would it be intrinsic to the publication?
+
+Avneesh: The issue of packaged or portable publication makes it complex. If you are on web then 3rd party content pulled in some Iframe is exempted from conformance but what if you package the publication and include the snap short of the 3rd party content in your package? Will the author be responsible for ensuring accessibility of this 3rd party content?
+
+George: you will ref. lots of things that is not part of the publication. Just because there is a link this is not part of the publication.
+
+Tzviya: we don't need to define linking as that is already part of the web. The issue is 3rd party content that is pulled in.
+
+Avneesh: if you have some live feed that is pulled in during the packaging will this have to be accessible? Will the author be responsible for such 3rd party content?
+
+Tzviya: how can I have control over something I don't write.
+
+George: you can choose what 3rd party content you choose to link to.
+
+Avneesh: We do not need to resolve it now, we need to decide if we should have this as a question for the Silver TF?
+
+Deborah: portability if something is external does it come into the package, from a11y if something is external but is intrinsic to the publication that others have dealt with this like security etc. If something is required for key functionality and you don't control it, it needs some schema.org outside resource or a local copy needs to be made / verified or your own a11y metadata that outside resources do not meet your a11y claims.
+
+Avneesh: This means that we should keep this as a question for discussion with Silver TF.
+
+George: What does no.6  mean. It is user interface functionality.
+
+Avneesh: As per my understanding this is related to additional WP specific functionality. If browsers support additional WP/PWP related functionality like navigation natively. And Readium provides support for this functionality at the same time underlying browser also supports this. 
+
+Tzviya: this is not accessibility specific issue. This is a PWG with / UX issue. We have already allocated slot for it in TPAC.
+
+George: you must have a good UI so this is really main stream.
+
+Tzviya: Chrome vs. Content. Reading systems that the app I develop that works well with the native gestures for example. Definitely not a WCAG issue.
+
+George: so media overlays is next question.
+
+Avneesh: Support for MO which was never ever covered by WCAG
+
+George: should we just leave it as a place holder.
+
+Avneesh: we should have open discussion with Silver, a 2 way discussion. 
+
+George: so an Audio or Sync text/audio book would be a main stream product. I think it should/must be main stream publication.
+
+Avneesh: these kinds of publications is both mainstream and specialized.. If we are talking specifically about audio publications then it does not fall in WCAG because it is accessible for some specific user groups but it does not conform to universal accessibility approach of WCAG. E.g. audio books are accessible for visually impaired and not for hearing impaired. So, audio books are optimized for specific user groups.
+
+Tzviya: to explain what the issue is, the basic audio book, a deaf blind user could not use the controls etc.
+
+Deborah: We can explain it further by doing some user stories, and have a speculative user story for deaf / deafblind if they only had x they would be able to access this.
+
+George: Sync media piece, there is also the issue of audio book which does not have native accessibility features, text can be turned into audio, but audio can not really be turned into text at least at this time,looking at  multiple language issues. So either text has to be synchronized or the audio should link to a text transcript. We should bring both issues forward.
+
+Avneesh: yes, we can add sub headings under Media Overlays section.
+
+George: will we get with Matt to make these changes. 
+
+Avneesh: Yes we will email/call tomorrow. 
+
+Topic: Media overlays discussions at  TPAC.
+
+Avneesh: MediaOverlays - Daniel can you copy/paste the requirements.
+
+<daniel-weck> https://github.com/w3c/publ-wg/wiki/Requirements-and-design-options-for-synchronized-multimedia
+
+Daniel: high level requirements, bottom page have notes design challenges and other groups we should look into.
+... , blocks from Open web platform, OWP contains enough of the tools to meet our req.
+... , How do we transition from SMILE meets the requirements from previous MO to the future sign language etc.
+... , stable for now not a lot of feedback, Marisa and I looking for other groups sync Multimedia group, web VTT title and captioning. Multi-device timing, cloud architecture is just a Note, but what does it mean to have clients/servers
+... , we will finalize a draft for our meetings next week. Readium2 has a proposal JSON syntax combined with clip begin/end and text from the OWP fragments work. we haven't yet been able to dig into this, we have some prototypes.
+... , desktop reading systems based on Electron and will do some tests on this, we haven't been able to test our theories if this JSON based successor or SMILE, but we will have some things to discuss a TPAC hopefully.
+... , we have to figure out who we will need to meet with.
+
+Avneesh: Objective of meeting with Silver and APA is to get their help , Janina could help us in identifying the technologies and groups we should connect with.
+... , But for the PWG presentation what is the main objective there?
+
+Daniel: we want to, some may be familiar with EPUB 3 MO, and the function it fulfills, and then identify the technical gap / guideline for creators to use, so we can have an interoperable format. It is possible to create media overlay like content, but we need an easy to implement syntax. It would also prevent people from doing their own stuff which may not be standardized.
+
+Avneesh: We should also have audio books concept in the meeting because it captured good interest in PWG.
+
+Tzviya: we don't need to come up with solutions immediately, but excellent that Daniel and Marisa has started.
+... , we hope to accomplish MO into publications and packages publications in a standard manner and audio books would be a part of this. Charter we need to include this. What is not part of the charter is not to create the successor to SMILE
+... , remember this is not only the Publishing WG to observe. Chaals, Ralph swick, etc. would be there. We can't call this SMILE2 or anything like that.
+... , don't assume everyone knows what you are talking about but audio books need to be part of this. we are trying to recruit people to be part of this work.
+
+George: one of the issues Janina said why is Web VTT and TML what is lacking for synchronized media? when one media is embedded in another media,
+... , or linked to a text file.
+... , one being text/audio or video, and they are stand alone products in their own right, and how to bring them together via synchronization and may not be embedding them into each other directly.
+
+Avneesh: Marisa and I talked a little about it in ICT session, she said she will be working on the document why TTML / Web VTT cannot meet our needs, or  what are the points where these technologies can help us. It should be ready before TPAC.
+
+George: where you have video and video transcripts and if you have a screen play which exists outside of the video, is a good example.
+
+Avneesh: Another topic, Janina requested to have some informal discussions on Music xml. Should we try to have informal discussion with her in TPAC or continue on emails.
+
+Tzviya: this will have to be in email Ivan has responded to her.
+Topic: Next call
+
+Avneesh: Lets book next call on November 15th 
+The time will be at 15:UTC and 10am Eastern / 7am Pacific / 4 PM Paris.
+Thank you and looking forward to TPAC.
+
+Topic: Action Items:
+Mat, George, Avneesh: Refine the wiki page for requirements for Silver.
+
+Marisa & Daniel: Prepare for Media Overlays meetings.
+
+Original uncleaned minutes are at:
+http://www.w3.org/2017/11/01-pwg-a11y-minutes.html
+
+
 ### Notes for conference call held on October 11, 2017, at 14:00 UTC.
 
 Attendees
