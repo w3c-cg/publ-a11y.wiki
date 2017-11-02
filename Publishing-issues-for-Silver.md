@@ -2,13 +2,15 @@ This document provides a general description of issues both current and future t
 
 ## 1. Accessibility Metadata
 
-The inclusion of accessibility metadata in web publications is an important device in helping discover their usability. Although WCAG 2.1 will introduce such metadata as an optional reporting feature, by the time of Silver this metadata is expected to be in use and supported by vendors in the epub ecosystem. Although metadata may not technically make the content itself accessible, users could benefit from a less narrow view of accessibility.
+The inclusion of accessibility metadata in web publications is an important device in helping discover their usability, and WCAG 2.1 will introduce such metadata as an optional reporting feature. Schema.org includes accessibility metadata for use describing Web resources, which is based on IMS Global's Access for All metadata. Although metadata may not technically make the content itself accessible, users benefit from being able to quickly determine whether content will be suitable for them without having to first consume the content.
+
+One obstacle faced during the WCAG 2.1 revision was lack of support for discovery via the metadata. By the time of Silver, this metadata is expected to be in use and supported by vendors in the EPUB 3 ecosystem and, depending on timelines, also in Web Publications and EPUB 4. Efforts are also continuing to get Web search providers to expose this metadata.
 
 ## 2. URL-based Conformance
 
-The current accessibility guidelines use the URL as the unit of conformance. This approach is problematic both for web publications and epub, as content is typically spread across multiple pages, each with its own URL. The entire publication needs to conform, not just individual pages in isolation.
+The current accessibility guidelines use the URL as the unit of conformance. This approach is problematic both for web publications and EPUB, as content is typically spread across multiple pages, each with its own URL (i.e., they are not always packaged). Web Publications and EPUB 4 may define a single URL for the publication manifest, but publication itself will still consist of many independent resources (pages). The entire publication needs to conform, but the current definition is not clear how this will work.
 
-The expectation of HTTP is also problematic as packaged content, like EPUB, is often not situated on a web server. EPUB files often exist on the file system (file protocol) and are transferred between users in other ways (e.g., FTP).
+The expectation of HTTP is also problematic as packaged publications are often not situated on a web server. Packaging is intended to allow publications to exist on the file system (file protocol) and be transferred between users in other ways (e.g., FTP).
 
 ## 3. Modularization and Publications
 
@@ -36,5 +38,4 @@ A web publication will have to work as regular web content to account for user a
 
 ## 7. Media Overlays
 
-With the demise of SMIL, a means of providing synchronous audio and text playback is necessary (i.e., the ability to have prerecorded audio played back at the same time as text is highlighted). There are more than just the technical challenges of expressing the synchronization points, though. Navigation and features such as navigation skippability and escapability need to be defined to improve this kind of reading experience, and best practices need to be codified.
-
+With SMIL support on the Web never being fully realized, and now disappearing, a means of providing synchronous audio and text playback is necessary (i.e., the ability to have prerecorded audio played back at the same time as text is highlighted). There are more than just the technical challenges of expressing the synchronization points, though. Navigation and features such as navigation skippability and escapability need to be defined to improve this kind of reading experience, and best practices need to be codified.
