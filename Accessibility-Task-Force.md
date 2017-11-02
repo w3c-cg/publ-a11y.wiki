@@ -24,10 +24,12 @@ Please scroll down or jump to next heading for meeting minutes.
 ### Notes for conference call held on November 1, 2017, at 14:00 UTC.
 
 Attendees:
+
 Avneesh, tzviya, dkaplan3, George, mattg, clapierre, Daniel, Bill K, Ben.
 
 Chair
 Avneesh
+
 Scribe
 Clapierre
 
@@ -37,6 +39,7 @@ Topic: Review of accessibility requirements specific to publishing. The objectiv
 
 Avneesh: In TPAC, we have setup combined meetings with Silver task force and APA so that we can determine which issues can be taken up in which groups.
 .. The first topic in today’s agenda is Silver requirements. We discussed these issues in previous Accessibility TF call, and Matt has created the wiki page on its basis. 
+
 <BenSchroeter> https://github.com/w3c/publ-a11y/wiki/Publishing-issues-for-Silver
 
 Avneesh: Looking forward to comments.
@@ -123,7 +126,7 @@ Topic: Media overlays discussions at  TPAC.
 
 Avneesh: MediaOverlays - Daniel can you copy/paste the requirements.
 
-<daniel-weck> https://github.com/w3c/publ-wg/wiki/Requirements-and-design-options-for-synchronized-multimedia
+daniel-weck https://github.com/w3c/publ-wg/wiki/Requirements-and-design-options-for-synchronized-multimedia
 
 Daniel: high level requirements, bottom page have notes design challenges and other groups we should look into.
 ... , blocks from Open web platform, OWP contains enough of the tools to meet our req.
@@ -160,12 +163,12 @@ Topic: Next call
 
 Avneesh: Lets book next call on November 15th 
 The time will be at 15:UTC and 10am Eastern / 7am Pacific / 4 PM Paris.
+
 Thank you and looking forward to TPAC.
 
 Topic: Action Items:
-Mat, George, Avneesh: Refine the wiki page for requirements for Silver.
-
-Marisa & Daniel: Prepare for Media Overlays meetings.
+- Mat, George, Avneesh & Refine the wiki page for requirements for Silver.
+- Marisa & Daniel: Prepare for Media Overlays meetings.
 
 Original uncleaned minutes are at:
 http://www.w3.org/2017/11/01-pwg-a11y-minutes.html
