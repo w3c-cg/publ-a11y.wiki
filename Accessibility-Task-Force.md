@@ -19,6 +19,7 @@ Please scroll down or jump to next heading for meeting minutes.
 * Bernhard Heinser (Access For All, Zurich)
 * Makoto Murata (JEPA)
 * Fernando Pinto
+* Deborah Kaplan (Invited Expert)
 
 ## Minutes of the meetings
 ### Notes for conference call held on November 1, 2017, at 14:00 UTC.
