@@ -28,6 +28,7 @@ Present:
 Avneesh, dkaplan3, rdeltour, George, Luc, DanielWeck, mattg, tzviya
 
 Chair: Avneesh
+
 Scribe: rdeltour
 
 Topic 1: Update on meeting with Silver TF and APA at TPAC
