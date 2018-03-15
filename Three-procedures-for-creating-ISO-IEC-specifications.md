@@ -16,6 +16,7 @@ This wiki provides an overview of three procedures for creating International st
   * Pros: Not required to be rewritten in the ISO/IEC style
   + Pros: Few risks of divergence between W3C and ISO/IEC
   * Cons: In theory, maintenance in ISO/IEC
+　- Cons: The lack of resources in Korean SDO may cause delay
 - Unusable for Technical Specifications
 
 ## PAS procedure
