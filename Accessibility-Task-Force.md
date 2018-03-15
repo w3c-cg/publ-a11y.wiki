@@ -210,6 +210,14 @@ mattg: the errata is really small, could be done quickly. we didn't do it becaus
 
 Tzviya: I want to talk to Ivan and Garth first
 
+Topic 3: Time for next call.
+
+Avneesh: Should we decide time for next call. Or should we wait for more developments?
+
+dkaplan3: Is there homework to do. If yes then we should decide.
+
+Avneesh: Not eally. There are just 8 issues for aria errata, and it is mostly figured out. So, lets decide the next call based on the requirement.
+
 Action Items:
 - Tzviya: Discuss plan for proposing new HTML elements with Garth and Ivan, It is not only accessibility requirement, but is useful for PWG as a whole.
 
