@@ -210,7 +210,7 @@ mattg: the errata is really small, could be done quickly. we didn't do it becaus
 
 Tzviya: I want to talk to Ivan and Garth first
 
-Topic 3: Time for next call.
+Topic 4: Time for next call.
 
 Avneesh: Should we decide time for next call. Or should we wait for more developments?
 
