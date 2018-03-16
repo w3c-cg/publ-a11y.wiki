@@ -23,5 +23,4 @@ This wiki provides an overview of three procedures for creating International st
   * Cons: W3C Recommendations (and thus WGs) are required.
   * Pros: Not required to be rewritten in the ISO/IEC style
   * Pros: No risks of divergence between W3C and ISO/IEC, since W3C has complete control
-  * Cons: Korea might not be able to publish EPUB 3.2 as a Korean standard in a timely manner.
 - Unusable for Technical Specifications
