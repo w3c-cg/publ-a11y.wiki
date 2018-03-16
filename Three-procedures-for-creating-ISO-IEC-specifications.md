@@ -1,9 +1,9 @@
-This wiki provides an overview of three procedures for creating International standards or Technical Specifications in  ISO/IEC JTC1 from EPUB 3.0. 3.0.1, 3.1, or EPUB accessibility.  Here we assume that none of them will become W3C recommendations.
+This wiki provides an overview of three procedures for creating International standards or Technical Specifications in  ISO/IEC JTC1 from EPUB 3.2 and EPUB accessibility.  
 
 ## Normal procedure
 
 - Usable for International standards
-  * Cons: Required to be written in the ISO/IEC style
+  * Cons: Required to be written in the ISO/IEC style (to be precise, ISO/IEC Directives, Part 2)
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
   * Cons: Maintenance in ISO/IEC
 - Usable for Technical Specifications
@@ -12,13 +12,16 @@ This wiki provides an overview of three procedures for creating International st
   * Cons: Maintenance in ISO/IEC
 
 ## Fast-track procedure
-- Usable for International standards after standardization in Korea
+- Usable for International standards after standardization in some member bodies of JTC1
   * Pros: Not required to be rewritten in the ISO/IEC style
-  + Pros: Few risks of divergence between W3C and ISO/IEC
-  * Cons: In theory, maintenance in ISO/IEC
-  * Cons: The lack of resources in Korean SDO may cause delay
-- Unusable for Technical Specifications
+  * Cons: At least theoretical risks of divergence between W3C and ISO/IEC
+  * Cons: Korea might not be able to publish EPUB 3.2 as a Korean standard in a timely manner.
+- Unusable for Technical Specifications (not allowed)
 
 ## PAS procedure
-- Unusable for International standards 
+- Usable for International standards 
+  * Cons: W3C Recommendations (and thus WGs) are required.
+  * Pros: Not required to be rewritten in the ISO/IEC style
+  * Pros: No risks of divergence between W3C and ISO/IEC, since W3C has complete control
+  * Cons: Korea might not be able to publish EPUB 3.2 as a Korean standard in a timely manner.
 - Unusable for Technical Specifications
