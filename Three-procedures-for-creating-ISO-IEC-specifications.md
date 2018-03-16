@@ -3,6 +3,7 @@ This wiki provides an overview of three procedures for creating International st
 ## Normal procedure
 
 - Usable for International standards
+  * Pros: No W3C Recommendations (and thus no WGs) are required.
   * Cons: Required to be written in the ISO/IEC style (to be precise, ISO/IEC Directives, Part 2)
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
 - Usable for Technical Specifications
