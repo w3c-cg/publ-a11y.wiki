@@ -10,7 +10,6 @@ This wiki provides an overview of three procedures for creating International st
   * Pros: No W3C Recommendations (and thus no WGs) are required.
   + Cons: Required to be rewritten in the ISO/IEC style
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
-  * Cons: Maintenance in ISO/IEC
 
 ## Fast-track procedure
 - Usable for International standards after standardization in some member bodies of JTC1
