@@ -24,7 +24,7 @@ This wiki provides an overview of three procedures for creating International st
   + Cons: Required to be rewritten in the ISO/IEC style
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
 
-## Option 3 (Fast-track): Creating National Standards first (possibly after W3C publication) and then creating ISO/IEC standards via the fas-track procedure
+## Option 3 (Fast-track): Creating National Standards first and then creating ISO/IEC standards via the fas-track procedure
 - Usable for International standards after standardization in some member body of JTC1
   * Estimated timeline: Very likely to take more time than the normal procedure, since standardization as a national standard is needed.
   * Pros: Not required to be rewritten in the ISO/IEC style
