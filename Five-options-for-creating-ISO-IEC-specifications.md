@@ -37,9 +37,10 @@ This wiki provides an overview of four possible options for creating Internation
   * Cons: EPUB A11Y is required to be rewritten in the ISO/IEC style, although it is short.
   * Cons: Might hamper the adoption of 3.2.
 
-## Option 5: Technical Specifications for EPUB 3.0.1 and EPUB A11Y 1.0
+## Option 5: Technical Specifications for EPUB 3.0.1 (fast-track) and EPUB A11Y 1.0 (normal process)
   * Estimated timeline: The target date for EPUB 3.0.1 TS is 2018 June, and that of EPUB A11Y is the first half of 2019.  (The ballot for EPUB 3.0.1 is closed and the result is positive.  EPUB A11Y as a TS can be done by the normal process and it requires a PDTS ballot only)
   * Pros: Quick publication
   * Pros: Required resources are minimal.
   * Cons: EPUB A11Y is required to be rewritten in the ISO/IEC style, although it is short.
   * Cons: TSs are weaker than ISs.  Governments pay less attention.
+  * Cons: Might hamper the adoption of 3.2.
