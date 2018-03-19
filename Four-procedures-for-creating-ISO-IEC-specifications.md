@@ -1,4 +1,4 @@
-This wiki provides an overview of three procedures for creating International standards or Technical Specifications in  ISO/IEC JTC1 from EPUB 3.2 and EPUB accessibility.  
+This wiki provides an overview of four possible options for creating International standards or Technical Specifications in  ISO/IEC JTC1 from EPUB 3.2/3.0.1 and EPUB accessibility.   Option 4 can be combined with the other options.
 
 ## Option 1 (PAS): Creating W3C recommendations and then creating ISO/IEC standards via the PAS-submission procedure
 - Usable for International standards 
@@ -30,3 +30,12 @@ This wiki provides an overview of three procedures for creating International st
   * Cons: At least theoretical risks of divergence between W3C and ISO/IEC
   * Cons: It is very unlikely that Korea can publish EPUB 3.2 as a Korean standard and then submit EPUB 3.2 to JTC1 in a timely manner.
 - Unusable for Technical Specifications
+
+
+## Option 4: Technical Specifications for EPUB 3.0.1 and EPUB A11Y 1.0
+EPUB 3.0.1 is already under ballot as PDTSs.  It is easy to publish 3.0.1 as TSs very soon.
+  * Estimated timeline: The target date for EPUB 3.0.1 TS is 2018 June, and that of EPUB A11Y is the first half of 2019.  (The ballot for EPUB 3.0.1 is closed and the result is positive.  EPUB A11Y as a TS can be done by the normal process and it requires a PDTS ballot only)
+  * Pros: Quick publication
+  * Pros: Required resources are minimal.
+  * Cons: EPUB A11Y is required to be rewritten in the ISO/IEC style, although it is short.
+  * Cons: TSs are weaker than ISs.  Governments pay less attention.
