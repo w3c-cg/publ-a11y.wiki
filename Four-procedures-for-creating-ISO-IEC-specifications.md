@@ -2,10 +2,10 @@ This wiki provides an overview of four possible options for creating Internation
 
 ## Option 1 (PAS): Creating W3C recommendations and then creating ISO/IEC standards via the PAS-submission procedure
 - Usable for International standards 
-  * Estimated timeline: The earliest possible target date is late 2020.  (When can W3C publish recommendations for EPUB 3.2?  Ivan thinks that, after the CG creates solid drafts, at least 14 months are needed.  Others are much less optimistic.  After W3C recommendations are published, a 6-month DIS ballot and then a comment disposition meeting are needed.)  
+  * Estimated timeline: The earliest possible target date is late 2020.  (When can W3C publish recommendations for EPUB 3.2?  Ivan thinks that, after the CG creates solid drafts, a 3-4 months chartering period followed by a WG with a charter of about 18 months would be needed.  Others are much less optimistic.  After W3C recommendations are published, a 6-month DIS ballot and then a comment disposition meeting are needed.)  
   * Pros: EPUB 3.2 and EPUB A11Y will become W3C Recommendations.
   * Cons: Normative references to W3C WDs or CRs (e.g., CSS Writing Modes) are disallowed.
-  * Cons: The process for developing W3C Recommendations is MUCH heavier than IDPF people can imagine.  See [World Wide Web Consortium Process Document](#formal-address).
+  * Cons: The process for developing W3C Recommendations is heavier than that of IDPF.  See [World Wide Web Consortium Process Document](#formal-address).
   * Pros: Not required to be rewritten in the ISO/IEC style
   * Pros: No risks of divergence between W3C and ISO/IEC, since W3C has complete control
 - Unusable for Technical Specifications
