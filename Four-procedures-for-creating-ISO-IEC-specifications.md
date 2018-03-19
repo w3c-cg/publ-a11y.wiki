@@ -33,7 +33,6 @@ This wiki provides an overview of four possible options for creating Internation
 
 
 ## Option 4: Technical Specifications for EPUB 3.0.1 and EPUB A11Y 1.0
-EPUB 3.0.1 is already under ballot as PDTSs.  It is easy to publish 3.0.1 as TSs very soon.
   * Estimated timeline: The target date for EPUB 3.0.1 TS is 2018 June, and that of EPUB A11Y is the first half of 2019.  (The ballot for EPUB 3.0.1 is closed and the result is positive.  EPUB A11Y as a TS can be done by the normal process and it requires a PDTS ballot only)
   * Pros: Quick publication
   * Pros: Required resources are minimal.
