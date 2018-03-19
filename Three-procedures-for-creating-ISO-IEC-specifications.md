@@ -2,7 +2,7 @@ This wiki provides an overview of three procedures for creating International st
 
 ## Option 1 (PAS): Creating W3C recommendations and then creating ISO/IEC standards via the PAS-submission procedure
 - Usable for International standards 
-  * Estimated timeline: The earliest possible target date is late 2020.  (When can W3C publish recommendations for EPUB 3.2?  Ivan thinks that, after the CG creates solid drafts, at least 14 months are needed.  Others are much less optimistic, though.  A 6-month DIS ballot and then a comment disposition meeting are needed after W3C recommendations are published.)  
+  * Estimated timeline: The earliest possible target date is late 2020.  (When can W3C publish recommendations for EPUB 3.2?  Ivan thinks that, after the CG creates solid drafts, at least 14 months are needed.  Others are much less optimistic.  After W3C recommendations are published, a 6-month DIS ballot and then a comment disposition meeting are needed.)  
   * Pros: EPUB 3.2 and EPUB A11Y will become W3C Recommendations.
   * Cons: Normative references to W3C WDs or CRs (e.g., CSS Writing Modes) are disallowed.
   * Cons: The process for developing W3C Recommendations is MUCH heavier than IDPF people can imagine.  See [World Wide Web Consortium Process Document](#formal-address).
@@ -14,7 +14,6 @@ This wiki provides an overview of three procedures for creating International st
 - Usable for International standards
   * Estimated timeline: DIS in 2019 June and IS in early 2020, if a reasonably mature draft can be developed by the end of 2018.
   * Cons: EPUB 3.2 and EPUB A11Y will become W3C Community Group Notes, which are third-class citizens in W3C.
-
   * Pros: Normative references to W3C WDs or CRs (e.g., CSS Writing Modes) are allowed if Reference Explanatory Reports are endorsed by the SC34 plenary.
   * Pros: The process for developing W3C Community Group Notes is light weight.
   * Cons: Required to be written in the ISO/IEC style (to be precise, ISO/IEC Directives, Part 2)
