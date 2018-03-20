@@ -12,10 +12,10 @@ This wiki provides an overview of four possible options for creating Internation
 
 ## Option 2 (Normal process): Parallel development between W3C and ISO/IEC: W3C publishes a Community Group Note, and ISO/IEC publishes standards. 
 - Usable for International standards
-  * Estimated timeline: DIS in 2019 June and IS in early 2020, if a reasonably mature draft can be developed by the end of 2018.
+  * Estimated timeline: DIS in late 2019 and IS in late 2020, if a reasonably mature draft can be developed by the end of 2018.
   * Cons: EPUB 3.2 and EPUB A11Y will become W3C Community Group Notes, which are third-class citizens in W3C.
   * Pros: Normative references to W3C WDs or CRs (e.g., CSS Writing Modes) are allowed if Reference Explanatory Reports are endorsed by the SC34 plenary.
-  * Pros: The process for developing W3C Community Group Notes is light weight.
+  * Pros: The process for developing W3C Community Group Notes is lightweight.
   * Cons: Required to be written in the ISO/IEC style (to be precise, ISO/IEC Directives, Part 2)
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
 - Usable for Technical Specifications
@@ -23,7 +23,7 @@ This wiki provides an overview of four possible options for creating Internation
   + Cons: Required to be rewritten in the ISO/IEC style
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
 
-## Option 3 (Fast-track): Creating National Standards first and then creating ISO/IEC standards via the fas-track procedure
+## Option 3 (Fast-track): Creating National Standards first and then creating ISO/IEC standards via the fast-track procedure
 - Usable for International standards after standardization in some member body of JTC1
   * Estimated timeline: Very likely to take more time than the normal procedure, since standardization as a national standard is needed.
   * Pros: Not required to be rewritten in the ISO/IEC style
@@ -32,7 +32,7 @@ This wiki provides an overview of four possible options for creating Internation
 - Unusable for Technical Specifications
 
 ## Option 4: International Standards for EPUB 3.0.1 (fast-track) and EPUB A11Y 1.0 (normal process)
-  * Estimated timeline: The target date is late 2020.  (The fast-track DIS ballot for EPUB 3.0.1 requires 6 months and the comment disposition requires a few months.  EPUB A11Y requires a CD ballot and a DIS ballot, at least.)
+  * Estimated timeline: The target date is middle 2020.  (The fast-track DIS ballot for EPUB 3.0.1 requires 6 months and the comment disposition requires a few months.  EPUB A11Y requires a CD ballot and a DIS ballot, at least.)
   * Pros: Not-so-late publication
   * Cons: EPUB A11Y is required to be rewritten in the ISO/IEC style, although it is short.
   * Cons: Might hamper the adoption of 3.2.
