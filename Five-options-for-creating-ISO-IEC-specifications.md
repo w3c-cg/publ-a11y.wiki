@@ -46,3 +46,7 @@ This wiki provides an overview of four possible options for creating Internation
   * Cons: EPUB A11Y is required to be rewritten in the ISO/IEC style, although it is short.
   * Cons: TSs are weaker than ISs.  Governments pay less attention.
   * Cons: Might hamper the adoption of 3.2.
+
+## Relationship between W3C and EU standardization
+
+In the EU, W3C is part of the MSP (multistakeholder platform for ICT standardization), and as such, our specs can be recognized through their process, so there are further steps, it's not automatic, and in addition, it's not us (the Fora) making the request for recognition for a given spec, but a EU member state.
