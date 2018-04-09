@@ -12,7 +12,7 @@ This wiki provides an overview of four possible options for creating Internation
   * Pro and Con: Comprehensive test suite required for EPUB to become a W3C recommendation
 - Unusable for Technical Specifications
 
-## Option 2 (EPUB 3.2 Normal process): Parallel development between W3C and ISO/IEC: W3C publishes a Community Group Note, and ISO/IEC publishes standards. 
+## Option 2 (EPUB 3.2 Normal process): Parallel development between W3C and ISO/IEC: W3C publishes a Community Group Report, and ISO/IEC publishes standards. 
 - Usable for International standards
   * Estimated timeline: DIS in late 2019 and IS in late 2020, if a reasonably mature draft can be developed by the end of 2018.
   * Cons: EPUB 3.2 and EPUB A11Y will become W3C Community Group Notes, which are third-class citizens in W3C.
