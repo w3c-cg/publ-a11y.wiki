@@ -7,6 +7,7 @@ This wiki provides an overview of four possible options for creating Internation
   * Cons: TPI members cannot join the new WG.
   * Cons: Normative references to W3C WDs or CRs (e.g., CSS Writing Modes) should be avoided.
   * Cons: The process for developing W3C Recommendations is heavier than that of IDPF.  See [World Wide Web Consortium Process Document](#formal-address).
+  * Pros: W3C provides a patent protection to the documents and ensures the free availability of the document 
   * Pros: Not required to be rewritten in the ISO/IEC style
   * Pros: No risks of divergence between W3C and ISO/IEC, since W3C has complete control
   * Pro and Con: Comprehensive test suite required for EPUB to become a W3C recommendation
