@@ -1,6 +1,6 @@
 This wiki provides an overview of four possible options for creating International standards or Technical Specifications in  ISO/IEC JTC1 from EPUB 3.2/3.0.1 and EPUB accessibility.   Options 4 or 5 can be combined with the other options.
 
-## Option 1 (PAS): Creating W3C recommendations and then creating ISO/IEC standards via the PAS-submission procedure
+## Option 1 (EPUB 3.2 PAS): Creating W3C recommendations and then creating ISO/IEC standards via the PAS-submission procedure
 - Usable for International standards 
   * Estimated timeline: The earliest possible target date is late 2020.  (When can W3C publish recommendations for EPUB 3.2?  Ivan thinks that, after the CG creates solid drafts, a 3-4 months chartering period followed by a WG with a charter of about 18 months would be needed.  Others are much less optimistic.  After W3C recommendations are published, a 6-month DIS ballot and then a comment disposition meeting are needed.)  
   * Pros: EPUB 3.2 and EPUB A11Y will become W3C Recommendations.
@@ -12,7 +12,7 @@ This wiki provides an overview of four possible options for creating Internation
   * Pro and Con: Comprehensive test suite required for EPUB to become a W3C recommendation
 - Unusable for Technical Specifications
 
-## Option 2 (Normal process): Parallel development between W3C and ISO/IEC: W3C publishes a Community Group Note, and ISO/IEC publishes standards. 
+## Option 2 (EPUB 3.2 Normal process): Parallel development between W3C and ISO/IEC: W3C publishes a Community Group Note, and ISO/IEC publishes standards. 
 - Usable for International standards
   * Estimated timeline: DIS in late 2019 and IS in late 2020, if a reasonably mature draft can be developed by the end of 2018.
   * Cons: EPUB 3.2 and EPUB A11Y will become W3C Community Group Notes, which are third-class citizens in W3C.
@@ -25,7 +25,7 @@ This wiki provides an overview of four possible options for creating Internation
   + Cons: Required to be rewritten in the ISO/IEC style
   + Cons: At least theoretical risks of divergence between W3C and ISO/IEC
 
-## Option 3 (Fast-track): Creating National Standards first and then creating ISO/IEC standards via the fast-track procedure
+## Option 3 (EPUB 3.2 Fast-track): Creating National Standards first and then creating ISO/IEC standards via the fast-track procedure
 - Usable for International standards after standardization in some member body of JTC1
   * Estimated timeline: Very likely to take more time than the normal procedure, since standardization as a national standard is needed.
   * Pros: Not required to be rewritten in the ISO/IEC style
