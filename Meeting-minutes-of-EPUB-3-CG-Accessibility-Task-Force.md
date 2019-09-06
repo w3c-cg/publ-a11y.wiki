@@ -1,3 +1,5 @@
+## Minutes of EPUB 3 CG meeting held on September 4, 2019, at 16 UTC
+
 Present: Avneesh, gpellegrino, George, Naomi, Bill_Kasdorf,CharlesL, romain, mattg, Madeleine, Amy, JulieBlair
 
 Chair: Avneesh
@@ -5,6 +7,7 @@ Chair: Avneesh
 Scribe: George, CharlesL
 
 Contents
+
 Topic 1:  Introduction of new member:
 
 Madeleine has worked on Access For All, which helped to populate schema.org. She is a metadata expert.
