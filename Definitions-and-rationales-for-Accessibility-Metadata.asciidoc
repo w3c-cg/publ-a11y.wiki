@@ -1,4 +1,4 @@
-Please add the definitions and rationales for the following accessibility metadata. After we are satisfied with the definitions and rationales, we will move these to **[metadata principles document](https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/)**.
+Please add the definitions and rationales for the following accessibility metadata. After we are satisfied with the definitions and rationales, we will move these to Metadata Principles Document at (https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/).
 
 ## Screen Reader Friendly
 * Assigned to: Madeleine
