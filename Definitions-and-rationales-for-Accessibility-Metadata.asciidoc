@@ -1,44 +1,51 @@
+Please add the definitions and rationales for the following accessibility metadata. After we are satisfied with the definitions and rationales, we will move these to <a href="https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/">metadata principles document.</a>
+
 ## Screen Reader Friendly
-* Assigned to:
+* Assigned to: Madeleine
 * Definition:
 * Rationale:
 
 ## Audiobook
-* Assigned to:
+* Assigned to: Madeleine
 * Definition:
 * Rationale:
 
 ## Accessibility Summary
-* Assigned to:
+* Assigned to: George
 * Definition:
 * Rationale:
 
 ## EPUB Accessibility Conformance
-* Assigned to:
+* Assigned to: George
 * Definition:
 * Rationale:
 
 ## Certified By
-* Assigned to:
+* Assigned to: Charles
 * Definition:
 * Rationale:
 
 ## Certifier Credential
-* Assigned to:
+* Assigned to: Charles
 * Definition:
 * Rationale:
 
 ## Certifier Report
-* Assigned to:
+* Assigned to: Gregorio
 * Definition:
 * Rationale:
 
 ## Hazards
-* Assigned to:
+* Assigned to: Gregorio
 * Definition:
 * Rationale:
 
 ## Inaccessible
-* Assigned to:
+* Assigned to: Julian
+* Definition:
+* Rationale:
+
+## All Accessibility Metadata
+* Assigned to: Julian
 * Definition:
 * Rationale:
