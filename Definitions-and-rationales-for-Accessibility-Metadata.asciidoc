@@ -1,19 +1,44 @@
-##Screen Reader Friendly
+## Screen Reader Friendly
+* Assigned to:
+* Definition:
+* Rationale:
 
+## Audiobook
+* Assigned to:
+* Definition:
+* Rationale:
 
-##Audiobook
+## Accessibility Summary
+* Assigned to:
+* Definition:
+* Rationale:
 
-##Accessibility Summary
+## EPUB Accessibility Conformance
+* Assigned to:
+* Definition:
+* Rationale:
 
-##EPUB Accessibility Conformance
+## Certified By
+* Assigned to:
+* Definition:
+* Rationale:
 
-##Certified By
+## Certifier Credential
+* Assigned to:
+* Definition:
+* Rationale:
 
-##Certifier Credential
+## Certifier Report
+* Assigned to:
+* Definition:
+* Rationale:
 
-##Certifier Report
+## Hazards
+* Assigned to:
+* Definition:
+* Rationale:
 
-##Hazards
-
-##Inaccessible
-
+## Inaccessible
+* Assigned to:
+* Definition:
+* Rationale:
