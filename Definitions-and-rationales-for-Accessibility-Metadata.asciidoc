@@ -22,13 +22,15 @@ Please add the definitions and rationales for the following accessibility metada
 
 ## Certified By
 * Assigned to: Charles
-* Definition:
-* Rationale:
+* Definition: The a11y:certifiedBy property specifies the name of the party that certified the content. The certifier of the content could be the same party that created the EPUB Publication, but can also be a third party accessibility certifier.
+* Rationale: When an EPUB claims that it conforms to a the Accessibility 1.0 Specification reaching a certain level of WCAG conformance the party making this assertion must be identified.
+* Example: +<meta property="a11y:certifiedBy">Acme Publishing Inc.</meta>+
 
 ## Certifier Credential
 * Assigned to: Charles
-* Definition:
-* Rationale:
+* Definition: If the party that certifies the content (identified by a11y:certifiedBy) has been issued a credential or badge that establishes their authority to certify content accessible then this certification information can be provided in the metadata property a11y:certifierCredential 
+* Rationale: Stating that the organization certifying this content as accessible and conforms to the Accessibility 1.0 specification has a credential recognized by the community gives a higher level of trust as to the accuracy of the conformance level reached.
+* Example: +<meta property="a11y:certifierCredential">A+ Accessibility Rating</meta>+
 
 ## Certifier Report
 * Assigned to: Gregorio
