@@ -292,7 +292,6 @@ George: Great
 Avneesh: thanks everyone!
 
 Original unedited minutes:
-
 https://www.w3.org/2019/12/09-epub3cg-a11y-minutes.html
 
 
