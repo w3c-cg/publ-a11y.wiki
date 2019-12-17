@@ -34,7 +34,7 @@ Please add the definitions and rationales for the following accessibility metada
 
 ## Certifier Report
 * Assigned to: Gregorio
-* Definition:
+* Definition: The certifier's report is important in the case of certification by third party bodies. It is a URL pointing to a web page where the certifier publishes the accessibility features in the document.
 * Rationale:
 
 ## Hazards
