@@ -44,11 +44,11 @@ Please add the definitions and rationales for the following accessibility metada
 * Rationale: Unlike other accessibility properties, the presence of hazards can be expressed either positively or negatively. This design decision was made because users are more often looking for content that is safe for them. Do not hide the hazard warning just because an EPUB publication does not contain any content that may present a risk.
 
 ## Inaccessible
-* Assigned to: Julian
-* Definition:
-* Rationale:
+* Assigned to: Avneesh
+* Definition: Indicates that the publication is inaccessible, and is known to lack significant features required for broad accessibility.
+* Rationale: It enables a publisher to declare that the publication has significant accessibility issues so that people with accessibility needs can make right decision, for example a publication consisting of only pictorial representations without textual equivalents.
 
 ## All Accessibility Metadata
-* Assigned to: Julian
-* Definition:
-* Rationale:
+* Assigned to: Avneesh
+* Definition: It is a pointer to show the listing of all the accessibility metadata of the publication. It can be a hyperlink to another page or can be listed in HTML summary/details element. It should include metadata for accessibilityFeature, accessibilityHazard, accessMode, accessModeSufficient and all the accessibility metadata and conformance metadata listed above.
+* Rationale: A complete list of accessibility metadata is important for advance users who would like to know presence of specific accessibility features in the publication. This listing is also important for verification of the user friendly interpretation of the accessibility metadata.
