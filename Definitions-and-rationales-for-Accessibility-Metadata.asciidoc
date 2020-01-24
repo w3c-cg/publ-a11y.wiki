@@ -12,8 +12,8 @@ Please add the definitions and rationales for the following accessibility metada
 
 ## Accessibility Summary
 * Assigned to: George
-* Definition:A plain language explanation of the over all accessibility of the publication. The accessibility summary should contain information that would make it easy for an end user to determine if the publication is accessible to them. Teachers would also be able to determine if the publication was accessible for use in a classroom or an online course.
-* Rationale:A human readable description  is needed to be available for an end user or an educational professional  to determine if the title will be accessible to them personally, or to the students. It should be easy to read  and understand if it will be suitable for use by persons with disabilities. This determination can be made before the end user purchases or selects the title, and can be determined before a title is selected for a course.
+* Definition: A plain language explanation of the overall accessibility of the publication. The accessibility summary should contain information that would make it easy for an end user to determine if the publication is accessible to them. Educators would also be able to determine if the publication was accessible for use in a classroom or an online course.
+* Rationale: A human readable description is needed to be available for an end user or an educational professional to determine if the title will be accessible to them personally, or to the students. It should be easy to read and understand if it will be suitable for use by persons with disabilities. This determination must be made before the end user purchases or selects the title, and must be determined before a title is selected for a course.
 
 ## EPUB Accessibility Conformance
 * Assigned to: George
