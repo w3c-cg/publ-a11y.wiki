@@ -41,7 +41,7 @@ Please add the definitions and rationales for the following accessibility metada
 ## Hazards
 * Assigned to: Gregorio
 * Definition: Hazards are a list of possible ways in which this publication could be physiologically dangerous for some users (e.g. flashing elements, background sounds, motion simulation, etc.).
-* Rationale: Unlike other accessibility properties, the presence of hazards can be expressed either positively or negatively. This is because users are more often looking for content that is safe for them. This section should always be displayed, including, if needed, an indication that no metadata was provided.
+* Rationale: Unlike other accessibility properties, the presence of hazards can be expressed either positively or negatively. This is because users are more often looking for content that is safe for them. This section should always be displayed; indicate that no metadata was provided if that is the case.
 
 ## Inaccessible
 * Assigned to: Avneesh
