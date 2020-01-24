@@ -22,8 +22,8 @@ Please add the definitions and rationales for the following accessibility metada
 
 ## Certified By
 * Assigned to: Charles
-* Definition: The Certified By property specifies the name of the party that certified the content. The certifier of the content could be the same party that created the EPUB Publication, but can also be a third party accessibility certifier.
-* Rationale: When an EPUB claims that it conforms to a the Accessibility 1.0 Specification reaching a certain level of WCAG conformance the party making this assertion must be identified.
+* Definition: The Certified By property specifies the name of the party that certified the content. The certifier of the content could be the same party that created or published the publication, but can also be a third-party accessibility certifier.
+* Rationale: When the metadata about a publication indicates that it conforms to an accessibility specification reaching a certain level of WCAG conformance, the party making this assertion must be identified.
 * Example: Certified By: *_Acme Publishing Inc._*
 
 ## Certifier Credential
