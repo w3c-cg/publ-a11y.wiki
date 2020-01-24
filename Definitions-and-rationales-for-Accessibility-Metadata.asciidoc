@@ -23,12 +23,12 @@ Please add the definitions and rationales for the following accessibility metada
 ## Certified By
 * Assigned to: Charles
 * Definition: The Certified By property specifies the name of the party that certified the content. The certifier of the content could be the same party that created or published the publication, but can also be a third-party accessibility certifier.
-* Rationale: When the metadata about a publication indicates that it conforms to an accessibility specification reaching a certain level of WCAG conformance, the party making this assertion must be identified.
-* Example: Certified By: *_Acme Publishing Inc._*
+* Rationale: When the metadata about a publication declares that it conforms to an accessibility specification reaching a certain level of WCAG conformance, the party making this assertion must be identified.
+
 
 ## Certifier Credential
 * Assigned to: Charles
-* Definition: If the party that certifies the content has been issued a credential or badge that establishes their authority to certify content as accessible, this certification information can be provided.
+* Definition: The Certifier Credential indicates the name of the credential or badge that establishes the authority of the certifying party.
 * Rationale: Stating that the organization certifying this content as accessible and conforms to the Accessibility 1.0 specification has a credential recognized by the community gives a higher level of trust as to the accuracy of the conformance level reached.
 * Example: Certifiers Credential: *_A+ Accessibility Rating_*
 
