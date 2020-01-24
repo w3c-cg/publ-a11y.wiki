@@ -40,8 +40,8 @@ Please add the definitions and rationales for the following accessibility metada
 
 ## Hazards
 * Assigned to: Gregorio
-* Definition: List of possible resources that could be physiologically dangerous for some users (e.g. flashing elements, background sounds, motion simulation, etc.)
-* Rationale: Unlike other accessibility properties, the presence of hazards can be expressed either positively or negatively. This design decision was made because users are more often looking for content that is safe for them. Do not hide the hazard warning just because an EPUB publication does not contain any content that may present a risk.
+* Definition: Hazards are a list of possible ways in which this publication could be physiologically dangerous for some users (e.g. flashing elements, background sounds, motion simulation, etc.).
+* Rationale: Unlike other accessibility properties, the presence of hazards can be expressed either positively or negatively. This is because users are more often looking for content that is safe for them. This section should always be displayed, including, if needed, an indication that no metadata was provided.
 
 ## Inaccessible
 * Assigned to: Avneesh
