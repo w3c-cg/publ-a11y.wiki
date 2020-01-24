@@ -29,8 +29,8 @@ Please add the definitions and rationales for the following accessibility metada
 ## Certifier Credential
 * Assigned to: Charles
 * Definition: The Certifier Credential indicates the name of the credential or badge that establishes the authority of the certifying party.
-* Rationale: Stating that the organization certifying this content as accessible and conforms to the Accessibility 1.0 specification has a credential recognized by the community gives a higher level of trust as to the accuracy of the conformance level reached.
-* Example: Certifiers Credential: *_A+ Accessibility Rating_*
+* Rationale: Stating that the organization certifying this content has a credential recognized by the community gives a higher level of trust as to the accuracy of the conformance level reached.
+
 
 ## Certifier Report
 * Assigned to: Gregorio
