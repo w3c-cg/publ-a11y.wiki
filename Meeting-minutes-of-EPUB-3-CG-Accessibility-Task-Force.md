@@ -1,4 +1,212 @@
-## Minutes of EPUB 3 CG meeting held on December 9, 2019, at 16 UTC
+## Minutes of EPUB 3 CG Accessibility TF meeting held on, January 24, 2020, at 14 UTC
+
+Present:
+Avneesh, wendyreid, mgarrish, gpellegrino, George, tzviya, Bill_Kasdorf, Luis, Perez, Madeleine
+
+Action Items:
+
+Editors of definitions and Rationales document (Madeleine, George, Charles, Gregorio and Avneesh) to improve the document as per the discussions.
+
+Chair: Avneesh
+
+Scribe: gpellegrino
+
+Topic: Finalize the definitions and rationales for the principles document.
+
+Avneesh: first task is to work on definition of rationals that is on wiki.
+Avneesh: https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibility-Metadata
+
+Avneesh: we can move to the definitions wiki and it would be good to edit them live
+
+Madeleine: I can do live editing. For writing definitions assigned to me I used old documents
+... screen-reader friendly: description on the Wiki
+... it's not really formal
+
+Avneesh: do we want to make it more formal?
+
+George: I think it is clear
+
+Tzviya: I think part of the question is who is the audience
+... will it go to Schema.org?
+
+Avneesh: the audience are online bookstores (Ingram or Amazon)
+... that want to display metadata on their websites
+
+Tzviya: Will we pass this document to other groups in W3C (e.g. WAI)
+
+George: also libraries will use it
+
+Bill_Kasdorf: I'm in Disability Services Office project, I think that less formal and more simple stuff is really useful to DSO
+
+Avneesh: accessibility groups in W3C have an issue with the language they use. One discussion topic of Silver was to simplify the language.
+
+Madeleine: I think it should be less formal
+
+Avneesh: for now let's keep it more user friendly
+... it's more guidance, then a standard specification
+
+Madeleine: Rationale: Most available digital books include their content in true text and can report that they are screen reader friendly. Exceptions would include books where critical content is included only in images, such as graphs, charts, or equations presented as images, and books with a fixed appearance created by having an image of each page instead of true text.
+
+Bill_Kasdorf: is it only about books or about resources in general?
+
+Madeleine: the document is about "EPUBs" but we can use publication
+... all the instances of "book" will be replaced with "publication"
+... next is audiobook
+
+Bill_Kasdorf: at the end of the definition why "it is not required to use the book"?
+
+Madeleine: for example with images
+
+Avneesh: the definition of audiobooks we decided was "significant content can be listened"
+
+Tzviya: An Audiobook is a collection of audio resources grouped together by a reading order, metadata, and resources, all contained in a manifest.
+
+Tzviya: is it intended to cover audiobooks with the new specs in the W3C? or synchronized media?
+... general assumption is it will not include images
+... are we talking of all versions of audio or pre-packaged media?
+
+Bill_Kasdorf: For me the primary mode of consumption is audio, it is not a supplement to a book
+
+Madeleine: I will take out the work "entirely"
+
+Avneesh: ok, good
+
+Madeleine: rationale for audiobook
+
+George: instead of "text" should we have "publication"?
+
+Madeleine: yes, I will replace it
+
+Avneesh: Next: accessibility summary
+... do we want be specific with teachers?
+
+Madeleine: maybe that part can be in the rational instead of the definition
+
+tzviya: I thinks it is better in the rationale
+
+mgarrish: instead of teachers we can use "educators"
+
+Madeleine: rationale
+... I prefer "Must be before" instead of "can be made before"
+... do we want to put "educators" in the rationale?
+
+George: I think the definition will be used by Search Engines developers, maybe they will never see rationale
+
+Bill_Kasdorf: do we want in the AccessibilitySummary to include what it is not accessible?
+
+Avneesh: it is a different document: AccessibilitySummary document on how to write a good summary. For educators, we can keep it in both rationals and definition, so that people who skip reading one of the two do not miss out. 
+
+Madeleine: EPUB Accessibility Conformance definition
+
+Avneesh: It is accurate but quite complex.
+... may we have it more focused definition?
+
+tzviya: is it correct? the value of the field will be "WCAG A/AA/AAA"?
+
+Avneesh: right, or can be another specification
+
+tzviya: what is the values of this definition can take?
+
+mgarrish: it is always a URI: WCAG, EPUB Accessibility Guidelines, or other specifications
+
+Madeleine: in the previous document we said that if it is a known URI (WCAG or EPUB Accessibility Guidelines), the UI should report the LABEL and not the URI
+
+tzviya: I agree with George, it is easy to abuse of this metadata
+... if we make it flexible to point to any URI, it will be future proof
+
+Avneesh: do we want "EPUB Accessibility Conformance" as the static label or want to make it future proof by removing EPUB, i.e. instead of EPUB accessibility conformance: WCAG AA, we should have Accessibility Conformance: EPUB Accessibility (WCAG AA)?
+
+Madeleine: in EPUB Accessibility Guidelines you get more than in the WCAG (metadata, etc.)
+
+Avneesh: I think we should remove "EPUB" name to make this document more future proof. In future these guidelines can be used for WP based audio books, web publications and more.
+
+mgarrish: I like the idea to generalize it, so we can make some changes in the future release
+
+Madeleine: +1 for removing "EPUB"
+
+tzviya: where will we remove "EPUB"?
+
+Madeleine: only from the label
+
+tzviya: ok
+
+Avneesh: we can make this change, George can refine the definition
+
+George: all this conformance in W3C can be very controversial
+... with the European Accessibility Act it will be applied to all types of publications
+
+Avneesh: George can also fix the rationale
+
+Madeleine: Certified By definition
+... do we want to remove "EPUB"?
+
+Avneesh: sure
+
+Bill_Kasdorf: I would say created or published, because usably vendors created them
+
+Madeleine: rationale
+... do we want to generalize without pointing to a specific specification?
+
+Avneesh: ok
+Bill_Kasdorf: the metadata can be outside the publication
+
+Madeleine: ok so "when the metadata about the publication"...
+
+Avneesh: word "declare" maybe is better than "indicate"
+
+Madeleine: Certifier Credential: description
+
+tzviya: we should uniform the structure of the definition
+
+Madeleine: rationale
+... I think it is fine
+... I would remove "and conforms to the Accessibility 1.0 specification"
+
+crowd: yeah!
+
+Madeleine: Certifier Report definition
+... we can make it similar to the previous ones
+... URL or URI?
+... is a report or a list of features?
+
+George: it can be any type of report
+
+Mgarrish: URL is more known than URI.
+
+Madeleine: than there is the note "Let’s consider together whether to keep this comment or not"
+... about "This is very important as accessibility metadata can be generated by anyone, while an authoritative web page ensures the quality of the work done. "
+... we may remove "Third-party"
+
+gpellegrino: it is more about authentication of the certification
+
+Madeleine: what about "verify the accuracy of the metadata"?
+
+Avneesh: it is more about authentication
+... of the certification
+
+George: the report can be very detail, or very short
+
+George: scribe+
+Tzviya: scribe+ George
+
+George: We are going past the top of the hour. Several people had to drop off.
+
+Avneesh: Should we book another call to finish the wiki, for “Inaccessible” metadata  related discussion I would like to have bigger group.
+
+Tzviya: We can finish up to hazards today.
+
+George: finished certifier report
+
+George: moving to hazards
+
+<George> We finished the hazards. The updates are on wiki page.
+
+Avneesh: Based on availability of group member present, we can keep tentative time of next call as 14 UTC on Jan 31, which is the same time as today. And we can keep 15 UTC as second option. I will ask Gregorio and Charles about their – End of minutes—
+Link to original minutes:
+
+http://www.w3.org/2020/01/24-epub3cg-a11y-minutes.html
+
+## Minutes of EPUB 3 CG Accessibility TF meeting held on December 9, 2019, at 16 UTC
 Present: Avneesh, George, Julian_Calderazi, gpellegrino, wendyreid, laudrain, romain, laurent_, marisa
 
 Chair: Avneesh
@@ -295,7 +503,7 @@ Original unedited minutes:
 https://www.w3.org/2019/12/09-epub3cg-a11y-minutes.html
 
 
-## Minutes of EPUB 3 CG meeting held on September 4, 2019, at 16 UTC
+## Minutes of EPUB 3 CG Accessibility TF meeting held on September 4, 2019, at 16 UTC
 
 Present: Avneesh, gpellegrino, George, Naomi, Bill_Kasdorf,CharlesL, romain, mattg, Madeleine, Amy, JulieBlair
 
