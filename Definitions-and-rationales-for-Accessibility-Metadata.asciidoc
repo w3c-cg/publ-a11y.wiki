@@ -2,13 +2,13 @@ Please add the definitions and rationales for the following accessibility metada
 
 ## Screen Reader Friendly
 * Assigned to: Madeleine
-* Definition: A Yes/No/Unknown answer to the question "Can a screen-reader user read this book?". This can be based on a combination of metadata fields, if needed, that establish that the primary content of the book is available in true text and is not an image of text.
-* Rationale: Most available digital books include their content in true text and can report that they are screen reader friendly. Exceptions would include books where critical content is included only in images, such as graphs, charts, or equations presented as images, and books with a fixed appearance created by having an image of each page instead of true text.
+* Definition: A Yes/No/Unknown answer to the question "Can a screen-reader user read this publication?". This can be based on a combination of metadata fields, if needed, that establish that the primary content of the publication is available in true text and is not an image of text.
+* Rationale: Most available digital publications include their content in true text and can report that they are screen reader friendly. Exceptions would include publications where critical content is included only in images, such as graphs, charts, or equations presented as images, and publications with a fixed appearance created by having an image of each page instead of true text.
 
 ## Audiobook
 * Assigned to: Madeleine
-* Definition: An indication that this resource is an audiobook which is designed to be used by listening. This designation can be applied if text will also appear on a display as long as it is not required to use the book.
-* Rationale: Audiobooks are considered optimized publications. They may not meet all accessibility requirements if they lack visible text, but they provide access to the text for specific users who require audio, including users with dyslexia or visual impairments. Providing a way for users to search a collection for audiobooks will support these users, and including this information in the metadata displayed will also alert users for whom audio is inaccessible. This piece of metadata should be included only if the value is "Yes". Since most ebooks available are not audiobooks, it is only important to include for those books that are audiobooks.
+* Definition: An indication that this publication is an audiobook which is designed to be used by listening. This designation can be applied if text will also appear on a display as long as it is not required to use the publication.
+* Rationale: Audiobooks are considered optimized publications. They may not meet all accessibility requirements if they lack visible text, but they provide access to the text for specific users who require audio, including users with dyslexia or visual impairments. Providing a way for users to search a collection for audiobooks will support these users, and including this information in the metadata displayed will also alert users for whom audio is inaccessible. This piece of metadata should be included only if the value is "Yes". Since most digital publications available are not audiobooks, it is only important to include this metadata in the user interface for those that are.
 
 ## Accessibility Summary
 * Assigned to: George
