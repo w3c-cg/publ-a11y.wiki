@@ -201,7 +201,8 @@ George: moving to hazards
 
 <George> We finished the hazards. The updates are on wiki page.
 
-Avneesh: Based on availability of group member present, we can keep tentative time of next call as 14 UTC on Jan 31, which is the same time as today. And we can keep 15 UTC as second option. I will ask Gregorio and Charles about their – End of minutes—
+Avneesh: Based on availability of group member present, we can keep tentative time of next call as 14 UTC on Jan 31, which is the same time as today. And we can keep 15 UTC as second option. I will ask Gregorio and Charles about their availability.
+
 Link to original minutes:
 
 http://www.w3.org/2020/01/24-epub3cg-a11y-minutes.html
