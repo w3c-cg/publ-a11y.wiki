@@ -52,11 +52,6 @@ Note: if a publication is optimized for a particular user group, e.g. an audiobo
 * Definition: Hazards are a list of possible ways in which this publication could be physiologically dangerous for some users (e.g. flashing elements, background sounds, motion simulation, etc.).
 * Rationale: Unlike other accessibility properties, the presence of hazards can be expressed either positively or negatively. This is because users are more often looking for content that is safe for them. This section should always be displayed; indicate that no metadata was provided if that is the case.
 
-## Inaccessible
-* Assigned to: Avneesh
-* Definition: Indicates that the publication is inaccessible, and is known to lack significant features required for broad accessibility.
-* Rationale: It enables a publisher to declare that the publication has significant accessibility issues so that people with accessibility needs can make right decision, for example a publication consisting of only pictorial representations without textual equivalents.
-
 ## All Accessibility Metadata
 * Assigned to: Avneesh
 * Definition: It is a pointer to show the listing of all the accessibility metadata of the publication. It can be a hyperlink to another page or can be listed in HTML summary/details element. It should include metadata for accessibilityFeature, accessibilityHazard, accessMode, accessModeSufficient and all the accessibility metadata and conformance metadata listed above.
