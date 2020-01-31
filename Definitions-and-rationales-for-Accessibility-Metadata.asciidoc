@@ -55,4 +55,4 @@ Note: if a publication is optimized for a particular user group, e.g. an audiobo
 ## All Accessibility Metadata
 * Assigned to: Avneesh
 * Definition: It is a pointer to show the listing of all the accessibility metadata of the publication. It can be a hyperlink to another page or can be listed in HTML summary/details element. It should include metadata for accessibilityFeature, accessibilityHazard, accessMode, accessModeSufficient and all the accessibility metadata and conformance metadata listed above.
-* Rationale: A complete list of accessibility metadata is important for advance users who would like to know presence of specific accessibility features in the publication. This listing is also important for verification of the user friendly interpretation of the accessibility metadata.
+* Rationale: A complete list of accessibility metadata is important for advanced users who would like to know about the presence of specific accessibility features in the publication. This listing is also important for verification of the interpretation of the accessibility metadata provided according to this user experience guide.
