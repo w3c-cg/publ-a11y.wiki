@@ -1,3 +1,232 @@
+## Minutes of EPUB 3 CG Accessibility TF meeting held on, January 31, 2020, at 14 UTC
+
+Present:
+
+Avneesh, gpellegrino, tzviya, alexgrover, Bill_Kasdorf, George, CharlesL, Madeleine, laudrain
+
+Chair: Avneesh
+
+Scribe: Gpellegrino, CharlesL
+
+Gpellegrino: scribe+
+
+Avneesh: Last week we refined the definitions and rationales, anything pending from the things that we discussed last week?
+
+Avneesh: https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibility-Metadata
+
+Madeline: George updated the "Accessibility Conformance"
+
+Avneesh: we decided to use URL instead of URI
+
+George: I started with a generic description, and then I mentioned EPUB
+
+Avneesh: fine for me
+
+Madeleine: I'm fixing URI in URL
+
+Madeleine: "Rationale: Discovery metadata enables publications to have their accessibility exposed regardless of the overall accessibility of the publication. A publication optimized for a particular group, such as an audio book, would not meet WCAG 2.0, but it would be fully accessible to many people. The conformance metadata details the accessibility of the publication, which allows end users and educators to evaluate the suitability of the publication for individuals."
+
+George: are we ok with that?
+
+Avneesh: it can be improved, but I think it is ok for now
+
+gpellegrino https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibility-Metadata
+
+Madeleine: we have to talk about "Inaccessible" and "All Accessibility Metadata"
+
+Avneesh: can we say that something is inaccessible?..it is very difficult to say that something  is inaccessible for everyone
+
+Madeleine: I think ONIX says something about images of text
+... it is true that for people looking for accessible books, some can be very inaccessible
+
+tzviya: I think "inaccessible" doesn't convey any information
+
+Madeleine: I think people who understand about accessible, understands what "inaccessible" means
+
+Bill_Kasdorf: I think it can be very misused
+
+laudrain: I think the rationale is "significant features" are missing
+... it is what ONIX says
+
+CharlesL: for me it needs to be qualified
+... ONIX meaning is vision-focused (so for blind users)
+
+Scribe: CharlesL
+
+Tzviya: I don't think this adds anything, and as Bill says there is potential for misuse.
+
+Bill: I agree Tzviya, we want publishers to use this they are creating this and I can imagine that a publisher will resist marketing materials so as long as it is accessible to some people they won't use it.
+
+Naomi: distinction between inaccessible and it missing some accessibility features, it won't be understood by those that just stumbled across it. So I feel it could be misunderstood.
+MADELEINE: ONIX comes out of trade community, so I would have thought that they would be comfortable with this.
+
+Avneesh: we would need equivalent in Schema and MARC. If someone wants to put it in to ONIX then they can do that but maybe we shouldn't include it.
+
+Luc: a11y features metadata or say inaccessible.
+
+MADELEINE: having that present then they wouldn't have to include the a11y metadata?
+
+Luc: if it says its inaccessible, maybe there is an acceptation for this book, company is too small, or it completely changes (comic book no text) only description of images of text, there may be exceptions, asked to publishers refer to this book as inaccessible and why they could make it this way. I am just wondering.
+
+Gregorio: if we check a book comic book and we know it not accessible for us we tell the end user and we know its not accessible to blind people.
+
+Gpellegrino: right username now :)
+
+Avneesh: maybe like Charles said we need to qualify this.
+
+Naomi: if we have this binary then we need to figure out where that line is. what if I have an EPUB with video without captions would that make it inaccessible do we require WCAG-AA
+... , we have all ways to say this accessModes, hazards. What if you miss one thing is it now inaccessible?
+
+Avneesh: optimized publication it does not meet WCAG but is very accessible to a certain group eg. audio book
+
+Naomi: if we start qualifying this flag it becomes difficult to manage
+
+Madeleine: we are not here to decide to add more metadata, just ONIX has this right now.
+
+Naomi: I agree
+
+George: I agree with this and when we talk to folks from EU we may add it back depending on what they want. We do have optimized publications and Acessmode Visual.
+
+Tzviya: it is in our best interest not to include this and there is no way we would get this into schema.org
+
+Gregorio: we don’t' have a way that something is missing.
+
+MADELEINE: accessMode tells us if there are images in the book (ie. Visual)
+
+Luc: default won't be inaccessible anymore, by exception that one may be inaccessible.
+
+Gpellegrino: maybe as an issue
+
+Avneesh: we could keep it as a candidate (below the document) getting it implemented then we need to tighten the definition.
+
+George: is this a binary like WCAG, if you meet A then its accessible then if you don't meet A then it is inaccessible. without getting it into schema.org
+
+MADELEINE: maybe, this document doesn't say you can't add this metadata, like LIA wants a way to say that something is inaccessible, we are not recommending to the larger community that they should start using it.
+
+Avneesh: lets drop it for now, but maybe in the EU wants to include it we can review this.
+
+Bill: we are going to delete this from this document.
+
+Avneesh: Yes
+
+<Naomi> +1
+
+MADELEINE: I will delete this from the wiki
+
+Gregorio: I will remove it from the ONIX / Schema.org techniques.
+
+MADELEINE: All Accessibility Metadata
+... • Definition: It is a pointer to show the listing of all the accessibility metadata of the publication. It can be a hyperlink to another page or can be listed in HTML summary/details element. It should include metadata for accessibilityFeature, accessibilityHazard, accessMode, accessModeSufficient and all the accessibility metadata and conformance metadata listed above.
+
+• Rationale: A complete list of accessibility metadata is important for advance users who would like to know presence of specific accessibility features in the publication. This listing is also important for verification of the user friendly interpretation of the accessibility metadata.
+
+Madeleine: may want to do a pass to harmonize capitalization etc. By “user-friendly” this page right here, how can we say that more clearly?
+
+George: by using (self reference)
+
+MADELEINE: a11y metadata provided on (this page) What is the name of this document?
+
+Avneesh: principles?
+
+MADELEINE: provided according to this document.
+
+George: User experience guide?
+
+MADELEINE: Rationale: A complete list of accessibility metadata is important for advanced users who would like to know about the presence of specific accessibility features in the publication. This listing is also important for verification of the interpretation of the accessibility metadata provided according to this user experience guide.
+
+Luc: wondering, related to A11Y Summary?
+
+MADELEINE: A11Y Summary is a Human readable, this provides that but this is also including a data-dump of all the accessibility metadata.
+
+Luc: I don't understand what it contains Schema, ONIX, ?
+... , is this on some website?
+
+Avneesh: Vital Source was doing this and was dumping all the metadata into their web page.
+
+Luc: It could be something extracted from the ACE report.
+... yes that could true
+
+Luc: if we don't go down the line on how this should be coded it may not be useful to websites, or instead for advance users will they be able to read JSON LD / schema.org codes?
+
+Avneesh: first page is user friendly, this is a technical page for more details
+... , we can bring this example into this document.
+
+Luc: if I have a link to the metadata would be interesting.
+
+George: A different topic, in EPUB Accessibility specs, conformsTo in spec, if you have conformsTo then CertifiedBy is a required field.
+
+Avneesh: if someone is claiming WCAG-AA then we need to know who is saying that.
+
+Charles: Can you have the opposite, have a certifiedBy without conformsTo.
+
+Avneesh: I don't remember but may need to look at that closer next time we review the specification.
+
+Avneesh: Before we move to the next topic, what are the next steps. We have finalized the definitions and rationales, now we should move this content to principles document. Gregorio and Charles, you were working on the principles document, who will like to copy it to it?
+
+Gregorio: I will move the definition rationales from wiki to Principals document.
+
+Avneesh: There is another issue that we should discuss next time. The schema.org techniques document it includes EPUB techniques we should rename this document to be more in line with what’s in the EPUB.
+
+Topic: Google Search of accessibility metadata:
+
+Avneesh: Luc and I had a con call with Google search, Luc can you please summarize it.
+
+Luc: knowledge KB from Google, from all websites they are curating. they are not getting this from to many different places, they do have contracts from aggregators, from publishers, they get the onix feeds from publishers/aggregators one message, they don't have to reconcile from different sources, they want to add the a11y metadata, all the onix messages, they may not use everything right now, but they store all, they could use it in the future. When they build their Knowledge graph they are able to present from any title from any book a Knowledge card on right side with title / author with all the metadata, they have a module which links to where you can buy the book from resellers in the future if there is enough a11y metadata they could have a link to this data.
+..also said they will use the markup in the HTML page of the resellers not to feed the database but for usage when they crawl webpages Scripted HTML JSON but if they find HTML markup with schema.org if they find a11y metadata they may use it but in any case that would be a second thought because the KB is from the ONIX feeds.
+
+Avneesh: Some key points that we observed from the discussions:
+Natural language search on a11y metadata is not perfect, if there is schema.org metadata it would take the crawlers days or weeks to pull it up from the webpages and index. 
+better or more practical approach at this time is backdoor access, publishers, aggregators, retailers share ONIX metadata with Google. So, one should have ONIX metadata, and these entities must have a channel with Google.
+
+MADELEINE: do we know if publishers and retailers are putting this a11y metadata in their ONIX feeds?
+
+Luc: We are starting to do it, yes. soon as there is no issues in ACE then we convert from EPUB metadata to ONIX. In production in February.
+
+Avneesh: And big players like Ingram are already sharing ONIX with Google.
+
+Tzviya: Google may be the largest but there are more processors of schema.org than Google. we need to be cautious that we are metadata for google or for the world at whole.
+.. , want retailers to use this then we should continue to write our schema.org metadata and not just focus on ONIX.
+
+Gregorio: we do produce ONIX a11y metadata, books in print catalog we do send Google ONIX a11y metadata right now.
+
+George: request for search engines Google/Apple/Amazon. we are not just looking at Google
+... mention that they also use MARC and libraries, we are also starting to explore. is there a master list of Libraries.
+
+Luc: ONIX ebook distributions is done in ONIX for books we push everywhere for retailers for ONIX. very important.
+
+George: is Pearson Wiley, for Higher education
+
+Tzviya: its much harder for us to change ONIX metadata. 
+
+George: I know there are tools to go from ONIX to MARC
+
+Charles: ONIX metadata 2.1 doesn't really have a11y metadata but maybe this will change here in the US since Amazon will require 3.0 by the end of this year.
+
+Tzyia, we publish ONIX 3 for a few years but no one takes it.
+
+Avneesh: This was mainly for information, we can discuss it further in future calls. Lets move to next topic.
+
+Topic: Possibility of harmonization with MARC:
+
+Avneesh: https://docs.google.com/spreadsheets/d/e/2PACX-1vTBWK6YwcDNYQTjE5dodNsMaIqRDUWu9SLsNwiaAZIrGn3BKa7iVlnTM6Nw5aU_qFKMUBcThEXlQAds/pubhtml
+
+Avneesh: IFLA (International Federation of Library Associations and Institutions), DAISY Consortium is represented in IFLA, through Dipendra, who is responsible for work in developing countries in DAISY. He informed me about upcoming meeting of IFLA in March and asked for work items to propose. So, a proposal is submitted to harmonize schema.org / ONIX / MARC... , IFLA libraries are relying on MARC and they are starting this crosswalk, this work started from this.
+... there is a possibility that I would be speaking at this group in the future.
+
+George: LPD (Library Persons with Disabilities) if they will get into MARC that is great
+... , I need to get into this, IMLS work, and even in the Canadian A11Y summit.
+
+Madeline, I got this link from 2 different groups, it drew from the work I started but it misinterpreted some of it.
+
+Avneesh: when we can have our next meeting?
+... , next call on Feb 14, at 14 UTC.
+
+Original raw minutes:
+
+https://www.w3.org/2020/01/31-epub3cg-a11y-minutes.html
+
+
+
 ## Minutes of EPUB 3 CG Accessibility TF meeting held on, January 24, 2020, at 14 UTC
 
 Present:
