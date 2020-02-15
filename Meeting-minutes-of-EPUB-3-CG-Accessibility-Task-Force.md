@@ -1,6 +1,6 @@
 ## Minutes of EPUB 3 CG Accessibility TF meeting held on, February 14, 2020, at 14 UTC
 
-Present: Avneesh, Julian_Calderazi, tzviya, Naomi, laudrain, alexgrover, George, Bill_Kasdorf, Charles_L
+Present: Avneesh, Julian_Calderazi, tzviya, Naomi, laudrain, alexgrover, George, Bill_Kasdorf, Charles_L, MattG
 
 Regrets: Gregorio
 
