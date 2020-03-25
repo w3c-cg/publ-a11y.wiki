@@ -205,8 +205,8 @@ Thanks all!
 
 Summary of Action Items
 
-[NEW] ACTION: Avneesh to add a new issue to explore Low Vision Friendly 
-[NEW] ACTION: Madeleine to draft language for both techniques docs that distinguish book features from reading system features 
+* ACTION: Avneesh to add a new issue to explore Low Vision Friendly 
+* ACTION: Madeleine to draft language for both techniques docs that distinguish book features from reading system features 
 
 Original raw minutes:
 
