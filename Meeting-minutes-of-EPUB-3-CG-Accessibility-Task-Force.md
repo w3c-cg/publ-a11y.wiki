@@ -1,3 +1,218 @@
+## Minutes of EPUB 3 CG Accessibility TF meeting held on, March 24, 2020, at 14 UTC
+
+Present: Rachel Commerford, Luc Audrain, Avneesh Singh, Gregorio Pellegrino, Madeleine Rothberg, Bill Kasdorf, Matt Garrish, Charles LaPierre, George Kerscher
+
+Regrets: Tzviya
+
+Chair: Avneesh 
+
+Scribe: Madeleine_Rothberg
+
+Avneesh: For reminder, we are working on these documents 
+https://w3c.github.io/publ-a11y/UX-Guide-Metadata/ 
+
+Topic: Future of the documents when EPUB 3 CG will be closed in the favour of Publishing CG.
+
+Avneesh: Recently we had important decisions for consolidating publishing in W3C in less number of groups. One will be EPUB 3 working group, one will be publishing business group and one will be publishing community group. EPUB 3 CG will merge with Publishing CG. So, I had discussion with Ivan for possible options for our work.. When EPUB 3 CG will merge with Publishing CG, the EPUB 3 CG repository will be renamed and documents will be renamed automatically. The other option is to wrap up quickly before EPUB 3 CG goes away. Looking at our objectives, the work on harmonization of metadata formats will continue for a year or more. So, I do not think that we have option to wrap up quickly.
+
+Laudrain: EPUB 3 CG will be renamed to Publishing CG. Participants of EPUB 3 CG will be automatically included in the new Publishing CG group.
+
+George: Our work on metadata is far from over, we cannot rush and wrap up.
+
+Avneesh: So, the group’s consensus is not to wrap up, instead we will go with the flow of merging EPUB 3 CG with Publishing CG.
+
+Topic: Any issue in formatting the documents like other EPUB 3 CG documents
+
+Avneesh: Gregorio was formatting the metadata guidance documents like EPUB 3 specifications documents. Gregorio would you like to discuss anything with the group?
+
+Gregorio: There are three main docs plus index for linking them. Main docs edited with W3C framework. They are fine. 
+... The index file has no existing template so we used the EPUB3 spec style 
+
+Gpellegrino: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/ 
+
+Gregorio: that is the final public style of the index 
+
+Avneesh: Thanks to Gregorio and Charles for editing the documents, and thanks to Matt for providing the support.
+
+Topic: further improvements required on principles and techniques documents?
+
+Avneesh: There are some important issues filed which will need significant discussions.
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/10 
+
+Avneesh: This is related to displayTransformability. Madeleine, would you like to introduce it.
+
+Madeleine: issue is that our document does not discuss reflow -- when transforming text, it must stay in a single column for low vision readability 
+... where in the doc can we discuss this? Currently displayTransformability is only part of screen reader friendly but that's not the right spot for reflow issues 
+
+Bill_Kasdorf: font substitution for dyslexia as well? 
+
+George: We should separate reflow from Screen reader friendly. It is important for all readers who adjust font size 
+
+Charles: displayTransformability should mean reflowable, so should we add a section? 
+
+Avneesh: fixed layout can be screen reader friendly 
+
+MattG: DisplayTransformability is confusing for epub. It seems more oriented to Word docs. For EPUB, it is the reader tool that controls it, not necessarily the document 
+... a fixed-layout doc might allow change of fonts etc, so be transformable, but stay fixed in layout and not reflow. 
+
+Gpellegrino: +1 for "reflowable" features 
+
+MattG: Should we separate reflow from transformable? 
+
+Bill: displayTransformability for dyslexia fonts also -- not reflow 
+
+epub3cg-a11y: agree with Bill 
+
+Luc: There are other metadata that convey reflowable. In EPUB, if not marked "fixed" it is "reflow" 
+
+Charles: we have ways in both schema and Onix to look for metadata to say "low vision friendly" 
+... inside epub, look for not fixed layout and for displayTransformability. With those two things we can claim low vision friendly 
+... In ONIX there is similar 
+
+Avneesh: complex to combine this with screen reader friendly 
+
+Gregorio: use of fixed units like pixels creates problems with enlarging 
+
+Naomi: Agree with Gregorio. Most publishers are using flexible units like em, but some are still using pixels with "important". That causes a problem with relying on reflow 
+
+Bill: We are mixing assertions about the epub and assertions about who it is suitable for. We could assert separately for screen reader, low vision, and dyslexia 
+... How do we most usefully phrase for users? name each group 
+
+Charles: In Global Certified Accessible, we check for ems vs. pixels. That is important for low vision users. 
+... Agree with Matt's suggestion for new low vision section/reflow/whatever the term is 
+... it would include checking if pixels are specified and important 
+... and is there something comparable for ONIX about pixels? 
+... new schema.org value for this feature 
+
+Madeleine: Can we expect UI to pull info from EPUB itself about pixels vs need to create new Schema term? 
+
+Avneesh: Our scope is the metadata, not the epub file 
+
+George: it may be in epub metadata but not accessibility metadata and we should focus on that 
+... Dyslexia friendly is a nice term, but does it mean only font substitution? That is reading system feature and not book feature 
+... but dyslexic friendly must also include text to speech. 
+
+Bill_Kasdorf: also changing line spacing, letter spacing, etc. for dyslexic friendly 
+
+Gregorio: In ONIX, it is already defined as reflowable and doesn't need new term 
+
+Avneesh: We should separate displayTransformability for Screen Reader Friendly. 
+... We should consider adding Low Vision Friendly and Dyslexia Friendly 
+... We also have place to get complete metadata, and our UI is only the most important stuff. Are these two new sections important enough to add? 
+
+Charles: in ONIX, reflowable term doesn't necessarily support very large fonts such as some low vision users need 
+
+Gregorio: So we might also need another term 
+
+Avneesh: are these important 
+
+CharlesL: +1 Important to add this as a new item for Low Vision and Dyslexic if possible. 
+
+Madeleine: Yes, they are important and large groups of users 
+
+Luc: How can this be measured? What are success criteria for dyslexic friendly? 
+... Could be deceptive if we can't meet all needs in the range of dyslexia 
+
+Avneesh: If we can't get the info from Schema.org metadata and ONIX, then we shouldn't put it in the UI document 
+
+Bill: complex to define these two new terms. More practical might be to say if you are making assertions, you should say "there is nothing about this epub that is a barrier for users to transform" 
+... Not about what's present but what's absent 
+... and then the reading system has to act on it 
+
+Avneesh: We should stick to what is in the discovery info 
+
+Bill: Exactly 
+
+Matt: Focus not on importance but on our expertise and what we can do reliably. We don't currently have expertise on low vision or dyslexia 
+... In meetings for WCAG Silver, there is more information coming on these kinds of efforts 
+... They are looking at being able to score accessibility based on which checkpoint is met 
+
+Madeleine: ONIX takes the absence approach that Bill suggests -- if it doesn't say it is a pic of text, then it is real text 
+
+Gpellegrino: +1 open issue and wait 
+
+Avneesh: what should we do? Wait and update this doc later? 
+
+Charles: we have enough expertise to tackle low vision, and could get input from Wayne Dick. We may not have enough expertise on dyslexia 
+... suggest we explore low vision section and not dyslexia 
+
+George: if displayTransformability is true, do we believe reflow, font substitution and font resizing are included? 
+
+Luc: Schema also includes color choices 
+
+Avneesh: We should avoid getting into details today. Consolidating the discussion, we should not add new properties to UI document immediately, I should open an issue for discussing “Low vision friendly” where we should figure out if this information can be pulled out from existing accessibility metadata, and if it is feasible to add it to UI document.
+
+CharlesL: ACTION: Avneesh to add a new issue to explore Low Vision Friendly 
+
+Avneesh Next issue is about revision to the Note at the top of the Onix section
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/9 
+
+Madeleine_Rothberg: ONIX does not have an exact 1:1 mapping with EPUB accessibility metadata so unfortunately not all of the accessibility metadata found in an EPUB exists in ONIX at the time of this publication. There are plans to add this metadata to future versions of ONIX but no time frame has been announced. This EPUB to ONIX crosswalk outlines the current overlap in metadata which will get updated as these two specifications evolve. 
+
+Charles: Proposed: add Some Schema.org metadata properties, referenced in EPUB, are descriptions of reading systems and not individual books; this means they will not be appropriate for use in ONIX and will not have a crosswalk. This includes the property "bookmarks" which indicates the ability of a reading system to allow users to set and navigate to bookmarks. 
+
+Madeleine_Rothberg: I agree it may not need to be added. 
+
+Madeleine and Luc: not everything will be added 
+
+Madeleine: perhaps we should tone this down and not imply all will be added 
+
+Luc: why doesn't ONIX want to add things? like hazards? 
+
+Madeleine: Don't recall specifics but may be a concern about liability 
+
+Matt: Several of the schema metadata features are not EPUB features but reading system features 
+... Anything in epub COULD be in Onix, at least in theory 
+
+Bill: ONIX has a process and updates quarterly. Proposals come from groups like BISG. Not every proposal is accepted. 
+
+Avneesh: Do we want something like this text in the Onix techniques? 
+
+Gregorio: historically, this text is there because we started with Schema and added ONIX. but now they are two different documents. Maybe we don't need this 
+
+Madeleine: clarify that both epub and onix do not map all of schema metadata because some is about reading systems not books 
+
+mattg +1 
+Bill_Kasdorf +1 to Madeleine 
+laudrain +1 
+CharlesL +1 
+gpellegrino +1 
+Julian_Calderazi +1 
+
+Avneesh: So, madeleine should work on refinement of this text as per the discussions.
+
+Madeleine: I have action to draft language for both techniques docs that distinguish book features from reading system features 
+
+CharlesL: ACTION: Madeleine to draft language for both techniques docs that distinguish book features from reading system features 
+
+Avneesh: We do not have time for the last issue. I would like to provide you the link of the issue, matt has a nice proposal in it.  We can finalize it on issue tracker:
+
+https://github.com/w3c/publ-a11y/issues/4 
+
+Avneesh: When should we have next call?
+
+Luc: I will be there next week, then I will retire from Hachette and will join in personal capacity.
+
+Bill_Kasdorf: Thanks for staying involved, Luc!! 
+
+Luc: I am retiring from Hachette, but I will still be a consultant on accessibility 
+
+Avneesh: Let us have the follow-up call next week at the same time (14 UTC) to resolve remaining issues.. The time for Europe may change due to daylight saving.
+
+Thanks all! 
+
+Summary of Action Items
+
+[NEW] ACTION: Avneesh to add a new issue to explore Low Vision Friendly 
+[NEW] ACTION: Madeleine to draft language for both techniques docs that distinguish book features from reading system features 
+
+Original raw minutes:
+
+https://www.w3.org/2020/03/24-epub3cg-a11y-minutes.html
+
+
 ## Minutes of EPUB 3 CG Accessibility TF meeting held on, February 14, 2020, at 14 UTC
 
 Present: Avneesh, Julian_Calderazi, tzviya, Naomi, laudrain, alexgrover, George, Bill_Kasdorf, Charles_L, MattG
