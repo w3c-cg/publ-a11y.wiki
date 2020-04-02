@@ -1,3 +1,112 @@
+## Minutes of EPUB 3 CG Accessibility TF meeting held on, March 31, 2020, at 14 UTC
+
+Present: Avneesh, laudrain, AlexGrover, George, gpellegrino, wendyreid, Naomi, Bill_Kasdorf, Madeleine
+
+Chair: Avneesh
+
+Scribe: George
+
+Avneesh: This is a follow up call to resolve the issues which were left over in last week’s call.
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/9
+
+Madeleine: going through 9. I have not gone into specific details in the statements. We could be more specific about which issues we are talking about, or we could leave it vague.
+
+Avneesh: Broad statements are fine.
+
+Madeleine: Proposes that the language changes, "Inside the EPUB package."
+... I proposed a shorter paragraph about the mapping.
+
+Bill_Kasdorf: +1 to Madeleine's update
+
+Madeleine: read through the paragraph recommendation.
+
+Gpellegrino: +1
+
+Avneesh: There are no objections, approved.
+
+Gpellegrino: I will make the changes and close the issue.
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/4
+
+Avneesh: issue 4
+
+Avneesh: example is Accessibility conformance: EPUB Accessibility, WCAG A
+
+Luc: I like the two values, because it is more precise.
+
+Gpellegrino: +1 to Luc
+
+Bill_Kasdorf: +1
+
+Avneesh: There are no objections, approved.
+
+Gpellegrino: I will comment the issue with our thoughts. Then modify the document and close the issue.
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/11
+
+Avneesh: This is new issue that I created for discussion related to Low Vision Friendly field. Should we have discussion now, or should we discuss it on Github.
+
+Gpellegrino: Everyone interested in the issue is not in the call, so we can discuss it on Github.
+
+Avneesh: OK, it would be also better for people outside this group to interact on Github.
+
+Avneesh: Another issue related to low vision issue is: https://github.com/w3c/publ-a11y/issues/10
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/8
+
+Avneesh: Issue 8: The original topic of issue was about name of schema.org technique document. The document has techniques for schema.org as well as EPUB specific accessibility metadata, so it should not be named schema.org techniques. But later on the discussion evolved to whether we should have separate documents for techniques for each metadata format, or should we combine all the techniques in one document. Let us to resolve the question of multiple techniques documents vs single document first because it is moving towards conclusion.
+
+Gpellegrino: At first it was in one document. We then thought it should be split, because we could add other metadata standards.
+We also split it into principles and techniques. This way we would be able to update them independently.
+
+Avneesh: One way is to maintain status quo, maintain separate document for each metadata format techniques, and other way is to restructure the techniques documents and combine them. One comment on issue tracker says that even if we combine documents, then also we need to maintain separate documents, and then pull the content from these documents to summary/details in one document.
+
+Bill_Kasdorf: Most people only pay attention to the one they care about and so those won't go obsolete when a different one changes.
+
+Avneesh: There are no objections to maintaining status quo i.e. separate documents for techniques of each metadata format. So, we have the decision.
+
+Avneesh: Moving to other part of the issue, about the name, it currently says Schema.org, but it is a combination of EPUB and Schema.
+
+Gpellegrino: What about EPUB package metadata.
+
+Avneesh: In last call, most people objected to using package or embedded metadata.
+
+George: I think the only objection was using the EPUB metadata to infer information about the accessibility... this was in the transformability conversation
+... Most of the time people are going to grab the accessibility metadata we specify
+... Not grabbing the reflow statement from the EPUB, if we had to replicate that, it would be better than looking at other metadata
+... I thought the objection was about using the word "package"
+
+Avneesh: Yes, schema.org metadata is not confined to package, it can also be used on webpage of the book.
+
+Gpellegrino: +1!
+
+Madeleine: What about EPUB Accessibility metadata?
+
+Bill_Kasdorf: +1
+
+Wendyreid: +1
+
+Laudrain: +1
+
+Avneesh: Let's put this in the issue tracker, and give people time, if they want to object.
+
+Avneesh: Do we want to decide time of next call now, or should we work on issue tracker for some time and then come together on a call?
+
+Many members: Lets work on issue tracker, and then decide time of the call.
+
+Avneesh: OK, thank you everyone for today’s call.
+
+Summary of Action Items
+* Avneesh: add name of schema.org techniques document to the issue tracker.
+* Gregorio: Update the status of issues for the issues that we have resolved today, and update the user experience guide accordingly.
+
+Original raw minutes are at:
+
+https://www.w3.org/2020/03/31-epub3cg-a11y-minutes.html
+
+
+
 ## Minutes of EPUB 3 CG Accessibility TF meeting held on, March 24, 2020, at 14 UTC
 
 Present: Rachel Commerford, Luc Audrain, Avneesh Singh, Gregorio Pellegrino, Madeleine Rothberg, Bill Kasdorf, Matt Garrish, Charles LaPierre, George Kerscher
