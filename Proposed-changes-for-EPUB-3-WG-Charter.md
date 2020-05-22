@@ -4,7 +4,7 @@
 * Improve EPUB accessibility Specification by providing clarifications and reducing ambiguities.
 
 ## Deliverables ##
-EPUB Accessibility Specification 1.X
+### EPUB Accessibility Specification 1.X ###
 EPUB Accessibility defines discovery and content accessibility requirements for EPUB Publications. The specifications is built on WCAG 2.x and adds accessibility requirements specific to publishing.
 
 ## Timeline ##
