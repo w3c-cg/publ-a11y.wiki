@@ -1,3 +1,129 @@
+## Minutes of EPUB 3 CG Accessibility TF meeting held on, July 16, 2020, at 15:10 UTC
+
+Present: Avneesh, gpellegrino, Bill_Kasdorf, AlexGrover, Naomi,CharlesL, George, Madeleine
+
+Chair: Avneesh
+
+Scribe: gpellegrino
+
+Avneesh: Madeleine, are there updates from ONIX side?
+
+Madeleine: I have to check, I can check with Gregorio
+
+Gregorio: me too, I can help
+
+Madeleine: we can contact EditEUR and check
+
+Avneesh: Lets focus on the principles document. Do we need the landing page? Or the principle page is enough to act as landing page?
+... The links for techniques can be on the principles page.
+
+George: I agree
+
+CharlesL: maybe we should simply add the information in the principle document
+
+Gregorio: we decided to maintain documents independent from each other.
+
+Avneesh: it is not specification, so we would have no problems updating. Even if it is a specification, informative sections can be updated easily, by errata.
+
+CharlesL: would it be a note?
+
+Avneesh: Yes, a CG note
+
+Madeleine: would it be possible to add a link to the techniques index and say "at the time of this document the available techniques for metadata standards are..."
+
+George: yes, and maybe add items for consideration for future work
+
+Avneesh: we may have an issue tracker for future works
+
+Madeleine: from an UI it is not simple to understand which are links and which are static text
+
+Gregorio: I will check.
+
+CharlesL: in the title we do not say "Principles document", maybe we can add it for consistency
+
+Madeleine: we may edit all the titles to make them consistent
+
+Bill_Kasdorf: +1 to Madeleine
+
+George: maybe I disagree: the highest level document should be the principles of user experience guide, we may not need to explicitly say "principles".
+
+Madeleine: In techniques documents, it mentions technique in document, maybe we can use “Guide" instead of "Principles" and define in the introduction that these are the principles. 
+
+Avneesh: Yes. Other improvements?
+I have a list of items.
+
+... Rename "Schema.org" techniques document as "EPUB accessibility metadata", issue#8
+
+... In definition of conforms to, in the principles we should not jump directly to the links of conformance. The definition should be at abstract level. In dc:conformsto we have links but in ONIX codepage 196 we have codes.
+So, we should first give abstract description and then give examples of links or codes.
+
+CharlesL: I agree, also we have"idpf.org"
+
+Avneesh: I can open an issue and then we can refine the text.
+
+George: also when we'll have the ISO name approved.
+
+AlexGrover: I appreciate the document, I think that starting with principles makes a lot of sense instead of landing page with some links.
+
+CharlesL: for "All accessibilityMetadata" I think it's a little bit weak, where are we going to show all the different possible values?
+
+Avneesh: you are talking about values of Schema.org accessibility metadata, which is maintained on a wiki?
+
+CharlesL: https://www.w3.org/wiki/WebSchemas/Accessibility
+
+CharlesL: may we transform thiswiki page as a CG note?
+... Maybe we can publish it as an APA note?
+
+Avneesh: the question is: would it make it more difficult to edit this document?
+.. schema.org does not govern the values, they govern the properties. There is a reason for having string values which can be extended.
+... The objective is to have light weight governance, in the APA group, we will get into a heavy process, and also restrict it to full members, which can participate in WG.
+... I have another suggestion: in W3C we have CGs, which are free for participants, maybe we can create a new CG for maintaining these values.
+We can define the light weight approval process in the CG charter.
+
+George: are no other groups working on Schema.org?
+
+Madeleine: there should be a vocab-CG
+
+George: are we starting a new CG outside publishing, with all the web as scope?
+
+Avneesh: If we put it in any publishing group, it will create a perception that these values are specific to publishing. This is why we should keep it independent of publishing. This work is driven by mainly us, since 2014-15, so we can keep on driving it in a CG, and may be more people will join CG and participate.
+
+CharlesL: yes, I think it is more general
+
+Avneesh: we can define in the charter a process for editing the docs
+
+Bill_Kasdorf: what if we ask toSchema.org?
+
+Madeleine: they usually say they manage the properties, not the vocabularies
+
+CharlesL: If we move values from existing place, we have to ask the people who started this page.
+
+Madeleine: I think it's us, who started it.
+
+George: APA does horizontal reviews. May be they will consider CG reviews in the future.
+
+Madeleine: One Relevant page, not updated since 2013
+
+https://www.w3.org/2013/04/vocabs/
+
+Avneesh: Lets come back to main topic. If we are done with list of improvements, I would like to know if editors have time to improve the document in next month?
+
+Gpellegrino: I can help in editing
+
+Avneesh: Thanks to editors. We should try to release first iteration in early September.
+
+Avneesh: Follow-up comment after the call. We should keep registries in our radar for maintaining schema.org accessibility values.
+
+Summary of Action Items:
+* Madeleine and Gregorio to check if our proposed codes are added in ONIX
+* Editors to improve the documents as per our discussions.
+* Avneesh to open issue for improving text of conformsto definition.
+* Avneesh to come up with a suitable way to maintain accessibility values of schema.org
+
+Original raw minutes are at:
+http://www.w3.org/2020/07/16-epub3cg-a11y-minutes.html
+
+
 ## Minutes of EPUB 3 CG Accessibility TF meeting held on, March 31, 2020, at 14 UTC
 
 Present: Avneesh, laudrain, AlexGrover, George, gpellegrino, wendyreid, Naomi, Bill_Kasdorf, Madeleine
