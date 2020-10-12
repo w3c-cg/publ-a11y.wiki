@@ -37,3 +37,5 @@ With SMIL support on the Web never being fully realized, and now disappearing, a
 ### 6. Online v. Offline Reading
 
 It is expected that web publications will be available for both online and offline reading, but not all content will function correctly, or at all, when offline. The accessibility of the publication may depend on the reading state, in other words, although this may be true for all readers. Authoring techniques that avoid core content becoming inaccessible may be needed, as will user awareness that just because a publication can be taken offline doesn't mean it has been designed to be.
+
+For example, a publication might include quizzes that can only be evaluated when a student is online. If the student is not aware of this, they may lose time answering the quiz without being able to verify their results. If the quiz cannot be stored and submitted later, the work they do will be lost.
