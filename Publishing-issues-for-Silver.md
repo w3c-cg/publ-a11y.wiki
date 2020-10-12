@@ -1,6 +1,6 @@
 This document provides a general description of issues both current and future that impact on digital publishing accessibility and that may be useful to consider in the design and requirements for the W3C Silver accessibility guidelines.
 
-## Requirements for digital publications like EPUB 3
+## Requirements for digital publications in general (e.g. EPUB 3)
 
 ### 1. Accessibility Metadata
 
@@ -29,7 +29,7 @@ In some cases, this will be a non-issue (e.g., advertisements). In others, it sh
 It also may not be possible to take third-party content offline or to include it in a packaged version. If such content is packaged, does the author assume responsibility for ensuring it conforms?
 
 
-## 5. Media Overlays
+### 5. Media Overlays
 
 With SMIL support on the Web never being fully realized, and now disappearing, a means of providing synchronous audio and text playback is necessary (i.e., the ability to have prerecorded audio played back at the same time as text is highlighted). There are more than just the technical challenges of expressing the synchronization points, though. Navigation and features such as navigation skippability and escapability need to be defined to improve this kind of reading experience, and best practices need to be codified.
 ## Requirements specific to online publications
