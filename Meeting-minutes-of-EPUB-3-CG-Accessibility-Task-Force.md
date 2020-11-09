@@ -1,3 +1,225 @@
+## Minutes of Publishing CG Accessibility TF meeting held on, November 6, 2020, at 14:00 UTC
+
+Present: Avneesh, gpellegrino, AlexGrover, George, CharlesL, LauraB, mgarrish, zhengxu, lucaudrain, Bill_Kasdorf
+
+Chair: Avneesh
+
+Scribe: gpellegrino
+
+Avneesh: before user experience guide for accessibility metadata, there is another discussion raised by Makoto. It is for metadata for Ruby, we discussed it a little in 2016, when EPUB 3 was under IDPF.
+
+Avneesh https://onedrive.live.com/view.aspx?resid=4106E423DCEF597E!43617ithint=file%2cdocxauthkey=!AHOP3_-ELdQXvyQ
+
+Makoto: topic a11y metadata for ruby characters
+... I'm Chair of DAISY Japan technical committee; we have been discussing a11y metadata for the Japanese language
+... one is ruby, another is horizontal or vertical writing, last one is on adding space between words
+... the first document is about requirements for the discoverability of EPUBs containing ruby
+... we need both ONIX and Schema.org metadata for consistency
+
+https://onedrive.live.com/view.aspx?resid=4106E423DCEF597E!43617ithint=file%2cdocxauthkey=!AHOP3_-ELdQXvyQ
+
+Mokoto: VIPs really like ruby both general ruby and parallel ruby
+... Since para-ruby is so common in Japanese textbooks
+... Some users are very annoyed by ruby (e.g. dyslexic people)
+... an easy solution is to not display ruby
+... some users don't care (e.g. partially sighted users) are ok with ruby
+... so we need different status: no-ruby, ok with ruby, ...
+
+CharlesL: accessibilityFeature="rubyAnnotations" is currently available. Idea is to add more
+
+Mokoto: we're working on requirements docs, after that will propose metadata for Schema.org and ONIX
+
+mgarrish: we already have "ruby-notation" in Schema.org, is it enough?
+
+Makoto: we are discussing it, maybe we need more values
+
+Avneesh: Makoto you can send out the proposal for metadata when it is ready.
+
+... next topic: ONIX feedback on UX metadata guidelines
+
+Avneesh: I am providing the links to some issues which are straight forward, these were in agenda, you may have already gone through these links. I had summarized the conclusions in the issue tracker. If there are no objections to these, we can approve them collectively.
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/23
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/22
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/21
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/17
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/15
+
+Avneesh: brief overview #23 hazards, they have provided codes for different hazards
+... #22: certified by for displaying the certifier
+
+gpellegrino: I'm not sure we have "no hazards" in ONIX
+
+Avneesh: there are different codes "no flashing", "no sound", ...
+
+CharlesL: do we have to do the same for Schema.org? Telling "no flashing", "no sound hazard"...
+... maybe we can list both options in the crosswalk
+
+MadeleineRothberg: yes, it is a roundtrip ability issue
+... we could put a warning for now.
+
+Makoto: I support round-trip conversion.
+
+Avneesh: if we want to have a code for "none" in ONIX we need request it and it takes some months. Today, lets decide what we should do at current state. I think we can add existing hazards in ONIX to technique document with the warning that Madeleine mentioned.
+
+CharlesL: issue 22, I didn't realize we can have multiple certifiers
+
+mgarrish: I think the issue is on how ONIX can manage this field
+... I think we can make more specific in next EPUB version
+
+Avneesh: this discussion for EPUB Accessibility have to happen in the Working Group
+... I think that before asking ONIX we have to improve it in EPUB specs, then we can ask ONIX for adding these fields
+
+George: what is the goal here? Do we need multiple certifiers or do we want it to be unique?
+... maybe it depends from the jurisdiction
+
+CharlesL: I thought about it a lot, since publishers are improving their processes this may make sense
+... from a library o bookstore prospective it is difficult to understand which one to show
+
+lucaudrain: I agree we should define EPUB accessibility specs before ONIX
+... the publishing industry in France will self-certify their publications
+
+Avneesh: In today’s call our focus is on the ONIX code which are available and update the documents accordingly. We can definitely discuss further list of codes to propose in upcoming calls. Up to now we have not heard any objections to conclusions of #23, #22, #21, #17 and #15. So, finally, any objections for adding these issues to ONIX techniques?
+... no!
+
+CharlesL: We can do +1 in favor of adding or -1.
+
+Makoto +1
+
+CharlesL +1
+
+lucaudrain +1
+
+MadeleineRothberg +1
+
+Bill_Kasdorf +1
+
+mgarrish +1
+
+Avneesh +1
+
+LauraB +1
+
+George +1
+
+Avneesh: All approved. Now lets move to issues which may require some discussions.
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/20
+
+Avneesh: it looks simple
+
+gpellegrino: ok for me!
+
+CharlesL: onix feed is a group of records, so fine
+
+Avneesh: ok, we can approve it
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/19
+
+MadeleineRothberg: I added a propose with edit to merge last sentences
+... maybe we have to check it with EditEUR
+
+mgarrish: a think we have to change first sentence "EPUB or Schema.org" since EPUB doesn't have a11y metadata
+
+https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/epub-metadata.html
+
+gpellegrino: we have discussed for naming it "EPUB Accessibility metadata", may we name it?
+
+CharlesL: I think it is a good idea
+
+CharlesL: maybe in the future we can move this metadata from EPUB to Schema.org (in long-term)
+
+Avneesh: for now I think we need a link to explain people what do we mean by "EPUB Accessibility Metadata"
+... is it ok to link to the techniques? Or to the vocabulary page?
+
+mgarrish: I'm not sure, maybe we can link to accessibility metadata
+
+MadeleineRothberg: I'm not sure we can move all metadata to Schema.org, for political issues
+
+Avneesh: I agree, maybe we don't need everything in Schema.org
+
+mgarrish: Yes, I think it is something we have to discuss while writing specs, in the future
+
+Avneesh: the recommendation is to link to metadata in EPUB accessibility specifications and Matt will write a new text for ONIX people to review.
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/18
+
+Gpellegrino +1
+
+lucaudrain +1
+
+CharlesL +1
+
+Avneesh +1
+
+LauraB +1
+
+MadeleineRothberg +1
+
+jens +1
+
+Bill_Kasdorf +1
+
+George: I think the existing software that moves metadata from ONIX to MARC
+... but MARC is based on Schema.org
+
+George +1
+
+Avneesh https://github.com/w3c/publ-a11y/issues/16
+
+George: so it's a round-trip issue, but we don't have to manage it now
+
+CharlesL: I'm trying to understand what is the proposal
+
+Avneesh: It is for the definition of conformsto in the principle document. The definitions in principles document should be abstract, and then we go into specifics in techniques documents(ONIX and schema.org). But the text that George wrote in principles document was greatly tied to double core conformsto metadata, and gets into conformance links and other specifics. So I made it more generic
+
+gpellegrino +1
+
+MadeleineRothberg +1
+
+Bill_Kasdorf +1
+
+jens +1
+
+CharlesL +1
+
+George +1
+
+Avneesh: next topic: editing
+
+gpellegrino: I can do it..I won it!
+
+Avneesh: Matt will add the text in the issue tracker
+... do we need another call? In two weeks?
+
+Avneesh: maybe we don't need it
+
+George: when the documents will be updated, we can review it
+
+lucaudrain: when we will send it for review we can make it public
+... then may I refer to it as "public"?
+
+Avneesh: yes! 
+
+Avneesh: What should be timeline for updating ONIX techniques document and conformsto definition in principles document?
+
+Gpellegrino: 2 weeks. One dependency is to send note to ONIX people to review.
+
+Avneesh: 2 weeks is good timeline. Thank you very much for a productive call.
+
+Summary of Action Items:
+* Gregorio: Update the ONIX techniques and conformsto definition in principles document in next two weeks.
+* Matt: Add proposed text to issue #19.
+
+Original raw minutes:
+
+https://www.w3.org/2020/11/06-pcg-a11y-minutes.html
+
+
 ## Minutes of EPUB 3 CG Accessibility TF meeting held on, July 16, 2020, at 15:10 UTC
 
 Present: Avneesh, gpellegrino, Bill_Kasdorf, AlexGrover, Naomi,CharlesL, George, Madeleine
