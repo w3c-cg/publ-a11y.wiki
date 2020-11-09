@@ -1,6 +1,6 @@
 ## Minutes of Publishing CG Accessibility TF meeting held on, November 6, 2020, at 14:00 UTC
 
-Present: Avneesh, gpellegrino, AlexGrover, George, CharlesL, LauraB, mgarrish, zhengxu, lucaudrain, Bill_Kasdorf
+Present: Avneesh, gpellegrino, AlexGrover, George, CharlesL, LauraB, mgarrish, zhengxu, lucaudrain, Bill_Kasdorf, Makoto, Madeleine.
 
 Chair: Avneesh
 
