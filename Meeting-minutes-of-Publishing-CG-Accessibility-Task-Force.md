@@ -8,8 +8,6 @@ Scribe: Gregorio Pellegrino
 
 Meeting minutes
 
-Avneeshsingh: https://us02web.zoom.us/j/85396591844?pwd=dVROUFRSMjVpZkNvS2RBayszcFltQT09
-
 Avneeshsingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/
 
 Avneeshsingh: https://github.com/w3c/publ-a11y/issues/32
