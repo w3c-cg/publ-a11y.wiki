@@ -1,4 +1,152 @@
-## Minutes of Publishing CG Accessibility TF meeting held on February 5, 2021, at 14:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on August 23, 2021, at 15:00 UTC
+
+Present: Avneesh, Gregorio, John Folio, Madeleine, Charles and George.
+
+Chair: Avneesh
+
+Scribe: Gregorio.
+
+Topic 1: Finalize User experience guide for accessibility metadata: version 1.0 release.
+
+avneeshsingh https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/
+
+avneeshsingh https://github.com/w3c/publ-a11y/issues
+
+avneeshsingh: we fixed all issues for this release, there are others which requires more discussion we leave them for next release
+
+gpellegrino: we have to merge the branch for images
+… then I have to fix small errors on internal links and then we are ready from a formal point of view
+
+CharlesL: right
+
+JF: I don't know if it is the right call, I have concern about the conformsTo metadata 
+(and the issue that Avneesh raised about the tolerance)
+
+avneeshsingh: this document is about interpreting and displaying metadata, not on the metadata itself
+
+JF: I understand, but if I have a badge on the page telling that the ebook is conformant to WCAG and then it is not...
+
+avneeshsingh: I think it is out-of-scope for this document
+
+JF: maybe we can add a note near conformsTo telling that there is an open issue
+
+avneeshsingh: what do all of you think?
+
+Madeleine: I think that since there is a certifier we shouldn't have problems. Such inaccurate claims can be an issue for many metadata values, not just conformsto. Should why should we do something special for conformsto.
+
+CharlesL: maybe we can add a note telling that conformsTo may change in the future
+
+JF https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/#example-1
+
+George: I think that publishers can put something about the level of conformance in the accessibility summary
+
+JF: I pasted example 1, this example tells me that this book is fully compliant
+
+gpellegrino: I think the metadata is correct, the ebook in the example is fully conformant
+
+avneeshsingh: maybe having a generic note is fine. It can state that the document will be updated as the accessibility metadata will evolve.
+
+JF +1 to generic Editor's Note
+
+CharlesL: also this points to EPUB Accessibility 1.0, not 1.1 where we have relaxed the requirement for long descriptions
+
+avneeshsingh: ok, what about having a note?
+
+Gpellegrino: +1 to note
+
+JF: may we add an example of an accessibilitySummary telling that the ebook is not fully compliant?
+
+George: This is a live document, we can update it after some time.
+
+Avneeshsingh: Once EPUB Accessibility 1.1 goes to CR, near end of this year, we will need to update this document anyways.
+
+avneeshsingh proposal: release version 1.0 of user experience guide with editor's note that doc will be updated with update in metadata
+
+Gpellegrino: +1
+
+JF +1 to adding a note
+
+CharlesL +1
+
+Madeleine +1
+
+CharlesL George +1
+
+avneeshsingh resolved
+
+CharlesL: where do we want to put the note?
+
+gpellegrino: in the Principles
+
+CharlesL: maybe also in the EPUB techniques metadata. Another thing, I would be too busy in coming days, would Gregorio like to take over adding this note?
+
+gpellegrino: Yes, I can do it.
+
+avneeshsingh: ok, we can put in techniques also.
+
+CharlesL: I wonder how this issue of conformance can be addressed in ONIX. Good luck for that. 
+
+Avneeshsingh: This is why we need a thorough discussion on this topic.
+
+Topic 2: Planning for the release and promotion.
+
+avneeshsingh: maybe we can release early and promote after one-two weeks
+
+gpellegrino: I can work on this document this week
+
+George: what about on the 7th the release
+… and September 21st for launching the communication
+
+avneeshsingh proposed: release on sept 7, and start promotion on sept 21
+
+egrino:  +1
+
+CharlesL: +1
+
+Madeleine: +1
+
+CharlesL: this will be a CG report, correct?
+… do we need checks with the Community Group?
+
+avneeshsingh: no, we discussed it in CG call, and chaires made it clear that the decision making in publishing CG is de-centralized. Accessibility task force can go ahead when satisfied.
+
+Avneeshsingh: resolved
+
+Topic 3: communication
+
+Avneeshsingh: … we will need both internal and external
+… the target is mainly distributor, retailers and librarians
+… in W3C we'll announce in Publishing CG, EPUB 3 WG, Publishing Business Group and Publishing Steering Committee
+… do you think other groups are interested?
+
+George: I can tell about it in the chairs' call
+
+avneeshsingh: what about outside W3C?
+
+Madeleine: IMS Global and the libraries in Canada
+
+George: also Bennetech is really interested, Cristina in LIA and in DAISY Sarah and Richard
+
+… I have an IMS Global meeting tomorrow, I can tell them
+
+avneeshsingh: why not organize a call with people outside W3C?
+
+egrino: +1
+
+CharlesL: what about retailers that would implement them?
+
+George: they are target audience, but they wouldn't help with the communication
+
+avneeshsingh: George and I can take up responsibility of compiling the list of people outside W3C with whom we would like to engage and organize the call with them.
+
+avneeshsingh: Thank you.
+
+Original raw minutes:
+
+https://www.w3.org/2021/08/23-pcg-a11y-minutes.html
+
+
+# Minutes of Publishing CG Accessibility TF meeting held on February 5, 2021, at 14:00 UTC
 
 Present: AlexGrover, avneeshsingh, CharlesL, George, gpellegrino, laurent_, MadeleineRothberg
 
