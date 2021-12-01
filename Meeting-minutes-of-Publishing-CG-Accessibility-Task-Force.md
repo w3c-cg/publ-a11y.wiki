@@ -1,3 +1,160 @@
+
+## Minutes of Publishing CG Accessibility TF meeting held on November 30, 2021, at 14:00 UTC
+
+Present: Alex_, avneeshsingh, CharlesL, George, gpellegrino, JF, Madeleine, mgarrish, rickj
+
+Chair: avneeshsingh
+
+Scribe: gpellegrino
+
+
+avneeshsingh: welcome to Publishing CG a11y TF
+… the idea is to define an agenda for the next months
+… let's start from today's agenda
+
+Topic: Guidance for writing accessibility summary 
+
+(Raw document for starting point is at:https://github.com/benetech/AccessibilitySummaryEPUBMetadata/blob/master/AccessibilitySummaryAuthoringGuidelines.md)
+
+avneeshsingh: Guidance document for Accessibility Summary. it's a metadata for humans (non-machine-readable)
+… publishers are asking for guidance on how to create good accessibility summary
+
+George: we started with this guide at the same time of the UX guidelines for displaying metadata
+… the UX guide was more urgent, so we focused on it
+
+gpellegrino: what's the status of the document?
+
+avneeshsingh: it is an early draft
+
+JF: will it be published as a W3C note?
+
+avneeshsingh: it should be published as a Community Group note
+
+JF: I suggest to investigate in publishing as a EPUB WG note
+
+avneeshsingh: Accessibility summary metadata is not specific to EPUB 3, Audio Books, WP and other publishing specifications can use it, this is why we would not like to box it in EPUB 3.
+
+avneeshsingh: … CharlesL, can you move the document in ReSpec?
+
+CharlesL: yes, if mgarrish can help with the first transformation
+
+mgarrish: I can setup the document and respec.
+
+Madeleine: does this will enable issue tracking for this doc?
+
+avneeshsingh: yes
+
+CharlesL: accessibilitySummary is only text, we cannot have formatting there
+
+rickj: I think this could be useful also for other formats (like PDFs)
+
+avneeshsingh: Yes, it is independent of publishing formats.
+
+Topic: maintenance of the UX guide for metadata
+
+https://www.w3.org/publishing/a11y/UX-Guide-metadata/principles/
+
+avneeshsingh: there are some changes in the new EPUB Accessibility 1.1 specs, so we have to update Ux guide accordingly. Gregorio and I also had a call with EDRLab on their work in France
+
+gpellegrino: they're setting up a working group for displaying accessibility metadata of ebooks, really similar to our work
+… this work was requested by the French Ministry for Culture
+… they've set up a working group with publishers, librarians, ecommerce and end-users
+
+gpellegrino: they've translated the UX guide in French
+… and they've developed a mockup for displaying metadata
+… they'll test it with end users and give us feedback
+
+Madeleine: https://github.com/w3c/publ-a11y/issues
+
+rickj: I think it may be important to find a solution for accessibility metadata reconciliation (from different sources)
+… the problem is if they're conflicting
+
+gpellegrino: I think we can work on it in this TF, producing best practices
+
+avneeshsingh: Additional thing, for maintaining the Schema.org values we've created a specific community group led by Matt, Charles and Madeleine
+
+mgarrish https://www.w3.org/community/a11y-discov-vocab/
+
+https://www.w3.org/community/a11y-discov-vocab/
+
+CharlesL: we have a wiki page with the different values for EPUB accessibility
+… we have to clean them; some examples are outdated
+
+Madeleine: for now the group will work more on issues and posting rather than with meetings
+
+Topic: Document for explaining difference between audio books, audio sync with text and read aloud
+
+https://github.com/w3c/publ-a11y/blob/main/editorial-drafts/audio-playback/index.html
+
+avneeshsingh: people were confused on the difference between audiobooks, TTS, MO, etc.
+… The document is nearly finished, I think in the next meeting we can vote for publish it
+
+mgarrish https://w3c.github.io/publ-a11y/editorial-drafts/audio-playback/
+
+avneeshsingh: as a CG report. Please review it before our January 2022 call, and then we will ask for approval.
+
+Topic: Should we move ARIA roles and EPUB:type guide from IDPF to W3C?
+
+https://idpf.github.io/epub-guides/epub-aria-authoring/
+
+mgarrish: we have some IDPF documents that weren't re-published as W3C
+… the only document that is related to accessibility is the mapping between epub:type and DPUB Aria roles
+… it needs some updates
+… the question is: should we republish it under W3C?
+
+gpellegrino: I think it is important to update and re-publish it
+
+George: I'm a little bit concerned of too many documents... maybe we can add it to the DPUB Aria specs
+
+mgarrish: this is very much related to EPUB
+
+avneeshsingh: is a Community Report the right type of document? Since epub:type is specific to EPUB 3, it should be a WG note in EPUB 3 WG.
+
+mgarrish: yes, maybe it is something that may be transferred to the EPUB WG
+
+CharlesL: I don't even know if it is an "accessibility" document
+
+mgarrish: I'll open an issue in the EPUB WG for moving this document
+
+CharlesL: with the CG we have a broader audience, but the document is done, so we only have to update and publish it
+
+mgarrish: yes, when published everyone can give feedback, it is open
+
+avneeshsingh: Nothing stops us from discussing a EPUB 3 WG note in this group, to seek wider feedback.
+
+rickj: If something is specific to EPUB 3, then it goes to EPUB 3 WG, but if something is more generic to publishing then it is in Publishing CG. Is this how we decide?
+
+avneeshsingh: Yes, this is how we are doing it most of the time.
+
+JF: +1 to Rick
+
+JF: which is why I asked about making the accessibility statement document an actual w3c Note
+
+Topic: Further discussion
+
+avneeshsingh: are other tasks on which members want to work on?
+
+George: what about MARC technique for UX guide?
+
+pascal: We have a metadata group in the library focused in accessibility
+… we have some contacts in IFLA
+
+avneeshsingh: great!
+
+George: maybe we can open an issue on that
+
+CharlesL: there is a grant for libraries for developing accessibility metadata, training, etc.
+
+JF: https://epub.tools
+
+avneeshsingh: Since the load of accessibility work in EPUB 3 WG is reducing, I am hopeful that there will be regular calls of this group from beginning of next year.
+
+… thank you all for this co-planning of the next 7-8 months!
+
+Original raw minutes:
+
+https://www.w3.org/2021/11/30-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on August 23, 2021, at 15:00 UTC
 
 Present: Avneesh, Gregorio, John Folio, Madeleine, Charles and George.
