@@ -1,7 +1,37 @@
 
+## Minutes of Publishing CG Accessibility TF meeting held on December 3, 2021, at 3:00 UTC
+(Meeting at Japan/Australia friendly time)
+
+Present:Avneesh Singh, Jens Tröger, Charles_L 
+
+Welcome to Jens Tröger, Bookalope
+
+Avneeshsingh: There are only three of us in the call. How should we take it forward. Should Charles and I brief Jens about the discussions that we had in our planning call on November 30?
+
+jens: I have gone through the minutes sent by you.
+
+Charles_l: That’s great, so may be you can provide us the feedback and inputs.
+
+Jens: I do not have much to say. All looks good. Right now I am following up the work of the group, and would like to contribute also. In my company I am working on improving EPUBs by using AI. So, if you think that my experience can be useful in some work in the group, please inform me. I have been listening to these calls and also EPUB 3 calls.
+
+Charles_l: There are multiple groups for publishing in W3C. Sometimes it becomes confusing which work belongs to which group. Avneesh usually makes the judgement for accessibility work. May be we can explain the work of different groups.
+
+Avneeshsingh: Yes, so many groups make it confusing. Lets start from EPUB 3 WG. It is a working group for EPUB 3.3 specifications. This group produces the W3C Recommendations, and the participation is limited to the full members of W3C. Which also means that broad community may not be able to participate in all the meetings. The work which is specific to EPUB 3 goes to EPUB 3 WG, provided it is concrete and is not a work at incubation level. Then there is Publishing CG, where we can do the work related to publishing in general, it may be for Audio Books, Web Publications, EPUB 3 or some other formats. Since it is a community group, full membership of W3C is not required, which also provides opportunity of broader participation from publishing industry, for example the User experience guide for displaying metadata is independent of publishing formats, so we are doing it in Publishing CG. If you have an idea that you would like to incubate, Publishing CG is the group for it. Then we have created another group named as ACCESSIBILITY DISCOVERABILITY VOCABULARY FOR SCHEMA.ORG. This group has very specific objective to maintain and update the metadata values for schema.org accessibility metadata. The schema.org accessibility metadata has broader scope than publishing, so instead of boxing it in publishing groups, we have created a separate community group for it.
+
+Charles_l: Our work happens in the accessibility task force of EPUB 3 WG, Publishing CG and in the new schema.org accessibility metadata CG.
+
+Avneeshsingh: That’s not all, I should also mention couple of more groups. There is a publishing business group where business managers and production managers are interacting, but it also have technical people. And then there is a Publishing steering committee where chairs of all these groups come together for coordination.
+
+jens: Thanks for this overview. I think I would like to participate in the technical groups.
+
+Avneeshsingh: Anything else to discuss for now. If not, then we can end the call, and meet again in January 2022.
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on November 30, 2021, at 14:00 UTC
 
 Present: Alex_, avneeshsingh, CharlesL, George, gpellegrino, JF, Madeleine, mgarrish, rickj
+
+Welcome to new participants: Alex Grover (Penguin Random House), Pascal Calarco (University of Windsor), Raja Deiveegan (Apex CoVantage)
 
 Chair: avneeshsingh
 
