@@ -1,3 +1,158 @@
+## Minutes of Publishing CG Accessibility TF meeting held on January 27, 2022, at 16:00 UTC
+
+Present: Alex_Grover__, avneeshsingh, Bill_Kasdorf, GeorgeK__, gpellegrino, laurent_, mgarrish, Naomi, tzviya, zheng_xu, Madeleine
+
+Chair: avneeshsingh
+
+Scribe: zheng_xu
+
+Topic: Which are the more frequently used DPUB ARIA roles?
+
+Avneeshsingh: main issue:
+https://github.com/w3c/aria/issues/1643
+
+avneeshsingh hand over to mgarrish to the first agenda
+
+mgarrish basically it was raised in Aria about a number of issues related to Aria module
+… the dpub aria is to trying to improve dpub aria better than put role into aria
+… we can document better to help understand ARIA Authoring Practices Guide
+… there are about 37 roles but what is the most important roles for us to document
+… for this meeting, it's basically to narrow the larger roles to smaller list
+
+Avneeshsingh: one thing we wanted to notice is chrome including playbooks has large improvement on DPUB-aria support
+… the main objective of this meeting is to prioritize a set of DPUB ARIA roles which can be included in ARIA authoring practices.
+
+tzviya I think Apple is aligned in making books more accessible. and want to conform with technology such as JAWS and other
+
+GeorgeK my concern is once WebKit implement some of it, it may deprecate others.
+
+Tzviya: I think Apple is not refusing to implement it but their concern is that the Chrome implementation might be too much information overload for the users.
+
+Avneeshsingh: The principle of ARIA that Rich and Joanie  told us was that it is user agent’s responsibility to expose ARIA, it is up to AT to decide what to speak and how much to speak. ARIA WG do not mandate what to speak and how much to speak. Therefore information overload has to be handled by the AT.
+
+GeorgeK: Different people have different requirements. Screen readers provide verbosity settings to address it, it gives you option to choose how much formatting, punctuation  or semantic information you want to hear. In W3C we have super tech users. they process information differently from normal people. how can we satisfy both needs
+
+Avneeshsingh: https://docs.google.com/spreadsheets/d/1atUkcAbkHpS5eUJ1rdDCrQ3saY8HZEMTNtWkanASLo4/edit?usp=sharing
+
+Avneeshsingh: A subset of us came together and prioritized these DPUB roles to provide a starting point for today’s discussion. Interesting thing is that we ended up with more than half in critical + high importance. How can we narrow down further. We followed the principle that actionable roles should be of highest importance.
+
+tzviya: I think it's how we could sell this list to ARIA WG. Maybe we can group some of them but not suggest to remove yet. Suggest not start with importance of list items
+
+Avneeshsingh: Yes, it is a good way to present it to ARIA WG.  Should we go through high priority items one by one?
+
+CharlesL starting with items from top
+… most of items are Structural
+… doc-toc is the highest one obviously
+
+mgarrish just needed some clarification
+… is there any policy to define Critical, High and other level
+… so we could use the criteria
+
+CharlesL there is a lot of epubs that publisher is putting in. So we needed this to be clear that publisher could label book correctly
+… might need more publishers to help answer this
+
+GeorgeK there seems to be some items that is only used by publisher but not in other industry
+… such as doc-index and some of others
+
+Bill_Kasdorf some of the items are related to publisher's workflow
+… one thing is once it's published for example some section will always have the same header such as "Abstract", "Appendix"
+… how we could help reader to understand that
+
+CharlesL answering Paul's question. Good questions, Benetech and Daisy might need to survey end users
+
+avneeshsingh there is an issue that W3C does not really connect to end users and community is doing that
+… can we look at the list from end user perspective as well?
+
+pascal I think some of the items might also impact to end user a lot
+… the title of the section from end user perspective is to use it to determine if I should read the section.
+… I also think we could probably find end users through some organizations
+
+tzviya footnote and other types of notes might get higher priority but I understand it's not a lot books having hundreds of notes
+
+GeorgeK the critical items I think are some of these are blocking user from reading the book
+… for example so many notes that user cannot read the book
+… if any marks could help end user understand that then they can at least read the book
+… so, if any items could help user to read the book then should be critical
+… or for example page number might be very noisy for end user as well
+… since it was read aloud each page
+
+mgarrish when I look at the list I am thinking if any items one step below Critical it should be great help user to read the book
+… for example bibliography maybe should be Medium
+
+CharlesL let's review critical items
+
+… doc-backlink, any objection to have it in Critical?
+
+(no)
+
+… next biblioref, good
+
+… glossref, good
+
+… doc-index
+
+index, bibliography and appendix suggest to move to Medium
+
+next doc-noteref, keep
+
+next pagebreak and pagelist, keep
+
+GeorgeK does pagelist has to be a list of 1 to 800?
+
+CharlesL next doc-chapter
+
+should it be high?… I think could be Critical?
+
+tzviya if we don't consider it as Critical then we should leave a note there
+
+gpellegrino we usually split chapter to a different html file
+… I think it's probably high or medium
+
+GeorgeK I can see publishers might use a separate file for "chapter"
+… I think it should keep as high
+
+doc-conclusion move to Medium?
+
+CharlesL doc-conclusion move to Medium. all agree
+
+… next doc-endnotes
+
+GeorgeK I recommend to keep it as high
+
+CharlesL do we tie doc-endnotes to doc-chapter?
+
+Naomi endnotes is still a bit different from chapter
+
+CharlesL move endnotes to Critical
+
+… next, doc-example
+… it depends on what kind of book structure we have
+
+Naomi it could be a blocker for user to read the book
+… is it critical to say some items might be content specific item to be critical since it might be blocked in some type of books?
+
+CharlesL doc-example move to Medium
+
+Avneeshsingh: We are coming to end of the call.  Should we assemble again next week for this list?
+… let's have one more week of discussion on this. Let us meet again on Thursday, 3, 2022, at 16 UTC.
+
+Topic: Overview of the feedback received by EDRLab, France for User experience guide for accessibility metadata
+
+laurent_ for the a11y of epubs on each books, EDRLab we have a session of workshop coming soon
+… we presented some a11y guides to publishers such as onix and stuff
+… and we asked for feedback
+… one feedback is since the guide are provided by group of expert so when we put it to large audience they might not have much idea of certain items
+… so we did some proposal of different profile regarding to a11y for example certain profile for certain user group
+… there is also needs for search items
+… search accessibility contents
+
+Avneeshsingh: bottom line is once we got this priority of DPUB ARIA roles done, we need to come back to user experience guide and guidance for writing accessibility summary. So, very interesting work ahead. Thank you very much for the feedback
+
+… meet you all next week at the same time
+
+Original raw minutes:
+https://www.w3.org/2022/01/27-pcg-a11y-minutes.html
+
 
 ## Minutes of Publishing CG Accessibility TF meeting held on December 3, 2021, at 3:00 UTC
 (Meeting at Japan/Australia friendly time)
