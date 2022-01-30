@@ -136,6 +136,7 @@ CharlesL doc-example move to Medium
 Avneeshsingh: We are coming to end of the call.  Should we assemble again next week for this list?
 … let's have one more week of discussion on this. Let us meet again on Thursday, 3, 2022, at 16 UTC.
 
+
 Topic: Overview of the feedback received by EDRLab, France for User experience guide for accessibility metadata
 
 laurent_ for the a11y of epubs on each books, EDRLab we have a session of workshop coming soon
