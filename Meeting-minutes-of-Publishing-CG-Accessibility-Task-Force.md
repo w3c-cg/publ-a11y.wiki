@@ -1,6 +1,6 @@
 ## Minutes of Publishing CG Accessibility TF meeting held on January 27, 2022, at 16:00 UTC
 
-Present: Alex_Grover__, avneeshsingh, Bill_Kasdorf, GeorgeK__, gpellegrino, laurent_, mgarrish, Naomi, tzviya, zheng_xu, Madeleine
+Present: Alex_Grover__, avneeshsingh, Bill_Kasdorf, GeorgeK__, gpellegrino, laurent_, mgarrish, Naomi, tzviya, zheng_xu, Madeleine, Pascal Calarco 
 
 Chair: avneeshsingh
 
