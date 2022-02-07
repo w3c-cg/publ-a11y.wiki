@@ -1,3 +1,245 @@
+
+## Minutes of Publishing CG Accessibility TF meeting held on February 3, 2022, at 16:00 UTC
+
+Present: gpellegrino, Madeleine, Miia, CharlesL, Alex_Grover_, zheng_xu, Bill_Kasdorf, Naomi, Gautier_Chomel, laurent_
+
+Regrets: George, Tzviya, Matt_G
+
+Chair: avneeshsingh
+
+Scribe: gpellegrino
+
+Topic:  Continue identifying important DPUB ARIA roles 
+
+avneeshsingh: https://docs.google.com/spreadsheets/d/1atUkcAbkHpS5eUJ1rdDCrQ3saY8HZEMTNtWkanASLo4/edit?usp=sharing  
+
+avneeshsingh: doc-footnote  
+
+gpellegrino: I think it is important to identify since there is no clear heading for it  
+
+CharlesL: yes, not like glossary, ecc.  
+
+gpellegrino: it is important to identify them, because they are normally identified graphically  
+
+Alex_Grover_: yes, sometimes are at the end of the HTML file, other are on the end  
+
+avneeshsingh: important or critical?  
+
+CharlesL: for me critical  
+
+zheng_xu: what does it mean "critical" or "important" for reading systems?  
+
+avneeshsingh: The main target for us is user experience. There are some roles like footnotes for which reading systems do a specific behaviour(s), but here the objective is not to write reading systems guidelines, it is not in our scope.
+
+gpellegrino: those importance are for screen reader  
+
+CharlesL: yes, we are defining these different levels for assistive technologies and for the ARIA implementers  
+
+zheng_xu: thank you  
+
+CharlesL: doc-glossary  
+
+avneeshsingh: normally there is an heading for it  
+
+gpellegrino: maybe for me it can be a "medium"  
+
+avneeshsingh: we also have "index" in "medium"  
+
+CharlesL: good  
+
+avneeshsingh: any objections?  
+
+CharlesL: doc-introduction  
+
+gpellegrino: normally there is an heading for it  
+
+CharlesL: maybe we can move to medium  
+
+zheng_xu: what is the difference between high and medium?  
+
+avneeshsingh: we use "high" for identifying parts that cannot be understand differently (no headings, ecc.)  
+
+CharlesL: doc-notice  
+
+avneeshsingh: I think it is high... any objection?  
+
+CharlesL: doc-part... it is the same as doc-chapter  
+
+avneeshsingh: fine... any objection?  
+
+CharlesL: doc-prologue ... normally there is an heading for defining it...  
+
+gpellegrino: from me medium  
+
+Alex_Grover_: we have prologues without headings (for examples for fantasy)  
+
+Naomi: yes, for examples for novels (e.g. the heading may be "Six years ago")... I think it should be at the same level of doc-introduction  
+
+avneeshsingh: ok, medium  
+
+CharlesL: doc-pullquote  
+
+avneeshsingh: high  
+
+gpellegrino: yes, you can identify them only by their graphical layout  
+
+CharlesL: what about "critical"?  
+
+gpellergino: nope for me  
+
+avneeshsingh: ok high  
+
+CharlesL: doc-qna  
+
+avneeshsingh: it depends from the context  
+
+gpellegrino: I see some possible usage in webpages  
+
+CharlesL: we can keep it as "high"  
+
+avneeshsingh: any objections?  
+
+CharlesL: doc-subtitle  
+
+gpellegrino: for me is high, because it is "incorrect" to use <h2> for subtitles, since it seems a subsection... so high for me  
+
+Naomi: I think on the web there are several usage of things similar to subtitles, I think we should explicit the correct use of the role  
+
+avneeshsingh: ok, we update the comment  
+
+CharlesL: doc-tip  
+
+avneeshsingh: George thinks it is important for example in manuals  
+
+CharlesL: I think it is high  
+
+avneeshsingh: any objections?  
+
+CharlesL: doc-index... we decided it last week  
+
+gpellegrino: It is the only actionable that is not critical  
+
+gpellegrino: we now have the search function in reading systems  
+
+CharlesL: doc-appendix  
+
+... medium  
+
+avneeshsingh: any objections?  
+
+CharlesL: doc-bibliography... medium  
+
+avneeshsingh: any objections?  
+
+CharlesL: doc-bibliography  
+
+CharlesL: doc-conclusion... medium  
+
+avneeshsingh: any objections?  
+
+CharlesL: doc-example... we moved it last week  
+
+Naomi: I think the issue is that there is already the <figure> tag to which example is applied... sometimes it is enough  
+
+Bill_Kasdorf: A code example wouldn't be an image--would that still be in <figure>?  
+
+gpellegrino: as far as I remember doc-example can only be applied to figures  
+
+zheng_xu: maybe it can be an high  
+
+Ggpellegrino: https://www.w3.org/TR/dpub-aria-1.1/#doc-example  
+
+Bill_Kasdorf: does a code example inline can use doc-example?  
+
+Naomi: figure can contain also text  
+
+gpellegrino: https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-code-element  
+
+gpellegrino: you can use <code> tag  
+
+Bill_Kasdorf: I see, but for most publishers it is an example  
+
+CharlesL: I think that for reading system it would be useful to skip examples  
+
+avneeshsingh: ok we can add in the comment  
+
+CharlesL: doc-cover... medium  
+
+avneeshsingh: I think it is fine.. any objection?  
+
+CharlesL: doc-dedication  
+
+avneeshsingh: there are edge-cases, but most of the type are identifiable  
+
+CharlesL: I think it is fine to keep medium  
+
+Naomi: yes, in most of non-fiction books you don't have it  
+
+Bill_Kasdorf: and normally you use the word "dedication" in the text e.g. this book is dedicated to my__ 
+
+CharlesL: doc-epilogue... medium  
+
+avneeshsingh: any objection?  
+
+CharlesL: doc-foreword... medium  
+
+avneeshsingh: any objection?  
+
+CharlesL: doc-preface  
+
+avneeshsingh: same as doc-introduction?... medium  
+
+avneeshsingh: any objection?  
+
+CharlesL: doc-acknowledgments  
+
+avneeshsingh: It can be medium  
+
+Bill_Kasdorf: from a point of view of end users, acknowledgments normally are not expected to be read  
+
+Naomi: yes, sometimes they are very long: 4-5 pages  
+
+CharlesL: doc-afterword  
+
+Naomi: I would move it to medium... in non-fiction books they are normally appended some years after the publication  
+
+CharlesL: doc-colophon... medium  
+
+avneeshsingh: any objection?  
+
+CharlesL: doc-credit and doc-credits  
+
+Bill_Kasdorf: are similar to acknowledgements  
+
+Naomi: I think it is different, it is relative to copyright staff... but are not for end users. It can remain as low importance for end users.
+
+CharlesL: doc-epigraph... low  
+
+avneeshsingh: any objection?  
+
+CharlesL: doc-errata... low  
+
+avneeshsingh: any objections?  
+
+CharlesL: what is an errata?  
+
+Naomi: a quote at the top of a chapter  
+
+CharlesL: why not moving to medium?  
+
+Naomi: it is quite simple to understand it without roles: it is a quote right after the heading  
+
+Bill_Kasdorf: what about doc-cover as low, since we already have "cover" in the alt-text  
+
+avneeshsingh: yes, but in a webpage or in a website it is important where cover may be placed on a big web page with the text of web page below it.
+  
+Bill_Kasdorf: ok for keeping it as medium for these use cases  
+
+avneeshsingh: We have completed the list. Next steps?
+I will send out this list to Publishing CG for one week review, so that group members not available in today's call are able to comment. Then we need to group these roles for presenting them to ARIA WG. Charles, Gregorio, Matt, George  and Avneesh can work on the grouping for more appealing presentation.
+
+avneeshsingh: We also need to find out appropriate time for having regular Accessibility task force calls for Publishing CG as the load of EPUB 3 WG accessibility calls has reduced.
+
 ## Minutes of Publishing CG Accessibility TF meeting held on January 27, 2022, at 16:00 UTC
 
 Present: Alex_Grover__, avneeshsingh, Bill_Kasdorf, GeorgeK__, gpellegrino, laurent_, mgarrish, Naomi, tzviya, zheng_xu, Madeleine, Pascal Calarco 
