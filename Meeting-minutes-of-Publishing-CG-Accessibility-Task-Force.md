@@ -1,6 +1,6 @@
 ## Minutes of Publishing CG Accessibility TF meeting held on March 10, 2022, at 15:00 UTC
 
-Present: AlexGrover_, avneeshsingh, Bill_Kasdorf, CharlesL, Christopher_Carr, Gautier, GeorgeK, gpellegrino, MadeleineRothberg, Michelle_, Miiak, MURATA, tzviya, Chris Oliver, Miia Kirsi 
+Present: AlexGrover_, avneeshsingh, Bill_Kasdorf, CharlesL, Christopher_Carr, Gautier, GeorgeK, gpellegrino, MadeleineRothberg, Michelle_, Miiak, MURATA, tzviya, Chris Oliver, Kirsi 
 
 Chair: avneeshsingh
 
