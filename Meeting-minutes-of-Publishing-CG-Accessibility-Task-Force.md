@@ -33,7 +33,7 @@ George: Interest in Marrakesh means we should ask WIPO-ABC to add the metadata t
 
 Avneesh: that might not be needed for a little while yet. This step is after we have the mapping complete.
 
-Chris Oliver: LOC has announced they will use MARC fields. Vocabularies are also important. Also how to display to the user is important, as this group has been working on
+Chris Oliver: Library of Congress (LOC) has announced they will use MARC fields. Vocabularies are also important. Also how to display to the user is important, as this group has been working on
 
 Avneesh: Either this work goes on in another group and we collaborate with them, but if no one is doing it, we could start it in this group. What do people think?
 
