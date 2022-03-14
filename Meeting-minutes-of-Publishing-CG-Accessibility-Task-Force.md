@@ -21,7 +21,7 @@ Avneesh: we should have a liaison to that group
 
 Gautier: I will encourage them to join us
 
-Chris Oliver: Also on IFLA committee on standards. MARC reports to them. They will be interested and I can make a contact there
+Chris Oliver: Also on IFLA committee on standards. Permanent UNIMARC Committee reports to them. They will be interested and I can make a contact there
 
 Avneesh: Is the crosswalk for MARC21 also in progress?
 
