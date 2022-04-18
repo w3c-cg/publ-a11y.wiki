@@ -1,3 +1,135 @@
+## Minutes of Publishing CG Accessibility TF meeting held on April 14, 2022, at 14:00 UTC
+
+Present: Alex_, AvneeshSingh, Bill_Kasdorf, ccarr, CharlesL1, ChrisOliverOttawa_, Gautier, GeorgeK, gpellegrino, Madeleine, Michelle_, MURATA, Murata_, Naomi_.
+
+Chair: AvneeshSingh
+
+Scribe: Gautier
+
+Topic: Progress update on document for guiding, how to write good accessibility summary:
+
+AvneeshSingh https://w3c.github.io/publ-a11y/drafts/schema-a11y-summary/
+
+George: we have a draft we wish to finish. A small group of people raised hands for this work.
+
+Charles: started as a group at benetech & daisy, and now this document is moved to W3C, using kind of structure usable for respec
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/drafts/schema-a11y-summary/
+
+Charles: lot of publisher copy paste info for this summary. Making it of little use. Last discussion was is it useful to keep this summary? If done correctly it is beneficial.
+
+Makoto want to join the group redacting this summary guideline
+
+Michelle: will make it circulate to librarians so they can give their impression.
+
+Charles: Purpose of AccessibilitySummary: some info is present in other metadata. This is where publishers can indicate WCAG level and shortcomings (example : all images described)
+
+Charles: to be very informative. Some is potentialy automated (presence of video or alt text, etc.). Any automation could appear in SMART by Daisy.
+
+AvneeshSingh: SMART by DAISY is already providing suggestions for AccessibilitySummary, Matt would like to align SMART with this document.
+
+George: the idea is that professor selecting a title could easy determine if it meets needs. the same for any person wishing to read a book.
+
+George: it came from publishers willing to be able to describe freely in a human narrated way. (example: this book can be read with eyes, fingers and ears)
+
+George: some usecases also appeared where current metadata is not able to capture some important accessibility feature of a language. Example: there is ruby annotations in this book)
+
+Makoto: we need a way to indicate characters table used (China, Japan don't use unicode)
+
+Michelle: +1
+
+George: there is also a pronunciation guideline group working. Some question appeared about 500 characters limit
+
+gpellegrino: yes, it comes from ONIX, not a strong requirement but a suggestion. Some actors of the supply chain truncate so we need to speak with editeur.
+
+Michelle: there are characters limits in MARC too but usually so high it doesn't matter. This could make library system timeout. We need a research to make sure what technologies allows.
+
+Michelle: (the problem may come from library system more than metadata limit)
+
+Bill_Kasdorf: 500 limit works for me
+
+George: idea: a sub task force should meet next week same time to investigate this point
+
+George: i'll send an invitation to everyone, come who wants
+
+George: remember to use the issue tracker wisely : one question by issue.
+
+Topic: Update on extending crosswalk of schema.org accessibility metadata and ONIX to MARC:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/drafts/a11y-crosswalk-MARC/
+
+ChrisOliverOttawa_: From Hong Cui: The length limit for MARC field is 9999 octets max. https://www.loc.gov/marc/specifications/
+
+Gautier: describe table crosswalk
+
+Charles: one confusing think was to find ...
+
+Chris: not heard back from UniMARC committee
+
+Chris: on marc21 side we had a primary meeting and have a preliminary mapping. But need more discussion to make consensus.
+
+Chris: very practical  issue:i have GitHub edit rights, but find it hard to use. So, I would comment on issue tracker etc.
+
+Ccarr: https://www.loc.gov/standards/sourcelist/accessibility.html
+
+Christopher: we also need a controlled vocabulary. This table will make our work easier.
+
+ccarr: we used the docx document previously circulated. We would like to share but maybe not publicly yet
+
+Michelle_: https://github.com/w3c/publ-a11y/issues
+
+Michelle: the link that was shared in IRC is this the space for editing / commenting ? I have rights too, I can do this.
+
+https://github.com/w3c/publ-a11y/tree/main/drafts/a11y-crosswalk-MARC
+
+Charles: I'll break that table in multiple tables to make it easier to read
+
+Avneesh: who will lead this sub task force?
+
+Avneesh: any volunteer?
+
+ChrisOliverOttawa_: I can volunteer to help lead
+
+Ccarr: I can co-lead
+
+Madeline: I’ll provide schema help
+
+Charles: me too
+
+Georges: Michelle said once this group do the work we have to take it to a wilder audience. Does that mean MARC community ?
+
+Bill_Kasdorf: I think that was Michelle
+
+ChrisOliverOttawa: yes
+
+Georges: the goal is to have a strong draft for a wider review.
+
+Georges: we have to keep people informed to invite them join in
+
+ccarr: there are discussions underway at PCC but actually we can't add accessibility notes.
+
+ccar: you can't say file format or drm presence actually.
+
+ChrisOliverOttawa: Marc advisory committee has a full agenda. This would come in the next meeting (June). We may offer to add this mapping to this meeting.
+
+Bill_kasdorf: from a publisher point of view. we not use marc commonly. it's coming and may be but book publishers don't use so much marc but they all use ONIX.
+
+Michelle: ONIX will help for transformations
+
+Michelle: automated transformation
+
+Avneesh: A practical question, how would the leads want to take forward the work, through emails, issue trackers, con calls etc? Do you wish to discuss it first among yourself?
+
+ChrisOliverOttawa_: maybe make sure we have all email. we need a meeting just focusing on marc.
+
+Any other business
+
+Original raw minutes:
+
+https://www.w3.org/2022/04/14-pcg-a11y-minutes.html
+
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on March 24, 2022, at 14:00 UTC
 
 Present: AlexGrover, avneeshsingh, Bill_Kasdorf, CharlesL, Gautier, GeorgeK, gpellegrino, MadeleineRothberg, mgarrish, Michelle_, MURATA, Naomi_, pcalarco, Yasmine, Hong, Chris
