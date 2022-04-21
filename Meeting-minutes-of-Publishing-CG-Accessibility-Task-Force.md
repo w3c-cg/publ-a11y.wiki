@@ -34,7 +34,7 @@ George: it came from publishers willing to be able to describe freely in a human
 
 George: some usecases also appeared where current metadata is not able to capture some important accessibility feature of a language. Example: there is ruby annotations in this book)
 
-Makoto: we need a way to indicate characters table used (China, Japan don't use unicode)
+Makoto: we need a way to indicate characters table used (China, Japan don't use ALL CJK idegraphic characters in unicode)
 
 Michelle: +1
 
