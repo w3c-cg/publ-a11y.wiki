@@ -138,13 +138,13 @@ George: The mode of operating will be:
 * Fill out the large features table, which I think is section 5.
 * Include examples that follow the guidelines.
 * Include examples in CJK.
-* MARC and ONIX experts to check the maximum character limit for accessibilitySummary.
 
 AvneeshSingh: next call May 12th.
 
 Summary of action items
 * Charles to add a github issue for multiple conformsTo statements and how to display them in our UI guide
 * gpellegrino to add an issue for adding the lang attribute to the accessibilitySummary
+* MARC and ONIX experts to check the maximum character limit for accessibilitySummary.
 
 Raw original minutes:
 
