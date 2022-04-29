@@ -130,7 +130,14 @@ CharlesL: issues regarding multiple conformsTo and how it is displayed and our g
 
 AvneeshSingh: Gregorio and Charles can take actions for creating issues on this topics, which we should address in next revision of User experience guide.
 
-George: Scribe missed out capturing George’s comment. George will send email of missing pieces.
+George: The mode of operating will be:
+* Calls on the off weeks of the main A11y TF.
+* Review the draft document and make corrections and additions.. GitHub will be used to control the document changes.
+* Work on section 4 with the list of items to include in the summary.
+* Use the issue tracker for all issues that come up.
+* Fill out the large features table, which I think is section 5.
+* Include examples that follow the guidelines.
+* Include examples in CJK.
 
 AvneeshSingh: next call May 12th.
 
