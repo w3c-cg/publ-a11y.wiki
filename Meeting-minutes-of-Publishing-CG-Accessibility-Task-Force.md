@@ -132,12 +132,12 @@ AvneeshSingh: Gregorio and Charles can take actions for creating issues on this 
 
 George: Scribe missed out capturing George’s comment. George will send email of missing pieces.
 
-
-
 AvneeshSingh: next call May 12th.
 
 Summary of action items
+
 Charles to add a github issue for multiple conformsTo statements and how to display them in our UI guide
+
 gpellegrino to add an issue for adding the lang attribute to the accessibilitySummary
 
 Raw original minutes:
