@@ -113,7 +113,7 @@ mgarrish: the specs doesn’t allow markup in the package document
 
 AvneeshSingh: we should be independent from the format. We should figure out a statement which is neutral from the formats and then have links to EPUB specs, Audio Books specs etc.
 
-GeorgeK: ok, for me it is fine if we add a line telling that there should be only one accessibility summary, then we can merge with the main document
+GeorgeK: ok, John please open the issue. Regarding language issue, for me it is fine if we add a line telling that there should be only one accessibility summary, then we can merge with the main document
 
 JF: ok, for my points I'll file an issue
 
@@ -139,7 +139,7 @@ Michelle_: if we can get datapoints - customers who complain get things changed.
 AvneeshSingh: great call, great inputs, and looking forward to continued discussions on the issue tracker.
 
 Action items:
-John Folio (JF) to create an issue for adding a note for technical guidance in accessibility summary document.
+* John Folio (JF) to create an issue for adding a note for technical guidance in accessibility summary document.
 
 Raw original minutes:
 
