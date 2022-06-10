@@ -52,7 +52,9 @@ GeorgeK: next work is creation of examples
 
 Topic: Update from MARC cross walk sub task force:
 
-ChrisOliverOttawa: had a meeting with Marrakesh implementation metadata group. Crosswalk is important for them. Description of vocabulary (accessibility summary) is very important for Librarians. We have a big meeting on June 15, so there will be More feedback by next week
+ChrisOliverOttawa: had a meeting with Marrakesh implementation metadata group. Crosswalk is important for them. Description of vocabulary (accessibility summary) is very important for Librarians. We have a big meeting next week, so there will be More feedback by next week
+
+Hong: Just want to add to what Chris said, we have meeting on June 15, and we will get more feedback.
 
 George K.: Why accessibility summary is so important for you?
 
