@@ -13,11 +13,11 @@ Avneesh: a lot of discussion happening on this issue. One thing is pretty clear 
 
 GeorgeK: textual,auditory vs textual (no comma) auditory meaning different things is very confusing. not having comma separated value would help (not possible in schema.org but may be in our recommendation.
 
-mgarrish: comma is the only way it works unfortunately.
+mgarrish: comma is the only way it works when there are multiple modes unfortunately. epub's metadata isn't capable of handling lists of values
 
 Madeleine: schema.org does not apply only to epub. We may be the only place where we document this but those metadatas can be used in other places than epub. This feature may be irrelevant to epub but need in other contexts. Anyway meeting the need of epub is high priority
 
-mgarrish: this is to be documented in epub accessibility technique. make sure we don't influence the vocabulary (for others contexts). One way can be to emphasize the use of single values.
+mgarrish: the epub-specific changes we're discussing are only to be documented in epub accessibility techniques and display guides. we aren't changing the schema.org vocabulary (for others contexts). One solution is to emphasize the use of single values for sufficient access modes. those are the modes most users looking for an alternative to the defaults are after. Rare that someone wants an alternative with mixed modes.
 
 AvneeshSingh: Yes, short term solution can be to emphasize single values. AccessModeSufficient = textual or accessModeSufficient = auditory means that a person with visual challenge can read it. AccessModeSufficient = textual or AccessModeSufficient = visual means that a hearing impaired can read it. Are we missing out something? Are there any risks if we follow this approach?
 
@@ -27,7 +27,7 @@ Madeleine: it's "each entry should be one single line"
 
 CharlesL: use case a book with undescribed picture will get "textual visual" (need the two sense to be consumed).
 
-Mgarrish: AccessModeSufficient is not mandatory, it is recommended. We do not stop people for using dual values. We emphasize single values, so that users can know if there is a single access path that suits their accessibility needs. 
+Mgarrish: AccessModeSufficient is not mandatory, it is recommended. We do not stop people from expressing multiple values, but we emphasize single values, so that users can know if there is a single access path that suits their accessibility needs. We can recommend not specifying AccessModeSufficient if the only value is going to repeat the access modes.
 
 Madeleine +1 to Matt
 
