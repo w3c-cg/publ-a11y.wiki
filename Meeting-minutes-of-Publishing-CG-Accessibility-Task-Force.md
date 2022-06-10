@@ -1,3 +1,87 @@
+## Minutes of Publishing CG Accessibility TF meeting held on June 9, 2022, at 14:00 UTC
+
+Present: AlexGrover, AvneeshSingh, Bill_Kasdorf, CharlesL, g_pellegrino, gautier, GeorgeK, Madeleine, mgarrish, Michelle_, MURATA, Naomi__, zheng_xu, ChrisOliverOttawa, LarsW
+
+Chair: AvneeshSingh
+
+Scribe: gautier
+
+Topic: How can we improve the understanding of AccessModeSufficient: Issue #117
+AvneeshSingh https://github.com/w3c/publ-a11y/issues/117
+
+Avneesh: a lot of discussion happening on this issue. One thing is pretty clear from the comments that we do not want to work on changing the name of AccessModeSufficient property.
+
+GeorgeK: textual,auditory vs textual (no comma) auditory meaning different things is very confusing. not having comma separated value would help (not possible in schema.org but may be in our recommendation.
+
+mgarrish: comma is the only way it works unfortunately.
+
+Madeleine: schema.org does not apply only to epub. We may be the only place where we document this but those metadatas can be used in other places than epub. This feature may be irrelevant to epub but need in other contexts. Anyway meeting the need of epub is high priority
+
+mgarrish: this is to be documented in epub accessibility technique. make sure we don't influence the vocabulary (for others contexts). One way can be to emphasize the use of single values.
+
+AvneeshSingh: Yes, short term solution can be to emphasize single values. AccessModeSufficient = textual or accessModeSufficient = auditory means that a person with visual challenge can read it. AccessModeSufficient = textual or AccessModeSufficient = visual means that a hearing impaired can read it. Are we missing out something? Are there any risks if we follow this approach?
+
+LarsW: epub that do need multiple modes for being sufficient exists.
+
+Madeleine: it's "each entry should be one single line"
+
+CharlesL: use case a book with undescribed picture will get "textual visual" (need the two sense to be consumed).
+
+Mgarrish: AccessModeSufficient is not mandatory, it is recommended. We do not stop people for using dual values. We emphasize single values, so that users can know if there is a single access path that suits their accessibility needs. 
+
+Madeleine +1 to Matt
+
+AvneeshSingh: we have a short-term solution, emphasizing single values for AccessModeSufficient. We can do it in EPUB accessibility techniques instead of schema.org. For a longer-term solution we need to discuss it further, in upcoming calls. Lets move to other topics now.
+
+mgarrish https://www.w3.org/TR/epub-a11y-tech-11/#meta-002
+
+Topic: Update from accessibility summary guidance document sub task force:
+AvneeshSingh https://w3c.github.io/publ-a11y/drafts/schema-a11y-summary/
+
+zheng_xu https://w3c.github.io/publ-a11y/drafts/schema-a11y-summary/#accessibility-features
+
+GeorgeK: 4.4 is a big table. We should remove some items.
+
+CharlesL: we should specify that accessibilityFeature = 'index' means there is a linked index useful for navigation thru screen reader
+
+zheng_xu: for accessibilityFeature = 'latex' we may wait for a use case. (I do latex but it's converted to HTML).
+
+GeorgeK: Removing bookmarks, ChemML, none, reading order, tactile object, unlocked
+
+GeorgeK: next work is creation of examples
+
+Topic: Update from MARC cross walk sub task force:
+
+ChrisOliverOttawa: had a meeting with Marrakesh implementation metadata group. Crosswalk is important for them. Description of vocabulary (accessibility summary) is very important for Librarians. We have a big meeting on June 15, so there will be More feedback by next week
+
+George K.: Why accessibility summary is so important for you?
+
+ChrisOliverOttawa: Accessibility Summary is very important as it stands and communicates the Publisher efforts while file and other metadata can be modified by the vendors. It's easy to grab and display. So, librarians will value this accessibility summary.
+
+Michelle_: there is a growing danger of lawsuits in universities and their libraries for accessibility non-compliant publications.
+
+Topic: Next call:
+
+Avneesh: I am booked fully in the week of June 20 to 24, so it would not be possible to do our call on June 23. This is an exception, should we meet again on last Thursday of the month, June 30? Luckily we have 5 Thursdays in this month.
+
+Madeleine June 30 is fine for me
+
+GeorgeK.: Better for me, it will give me time to work.
+
+Avneesh: I see no objections. So, lets meet again on Thursday, June 30, at 14 UTC (same time as today)
+
+zheng_xu: I added issue for latex here btw https://github.com/w3c/publishingcg/issues/37
+
+Action items:
+* Matt: Emphasize the use of single values of AccessModeSufficient in EPUB accessibility techniques.
+* George: Remove the identified items from table 4.4
+* Matt, Madeleine, Charles: Refine the confusing AccessibilityFeatures values in schema.org a11y 
+metadata CG
+
+Original raw minutes:
+
+https://www.w3.org/2022/06/09-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on May 26, 2022, at 14:00 UTC
 
 Present: AlexGrover, AvneeshSingh, CharlesL, chiaradm95_, ChrisOliverOttawa, GeorgeK, gpellegrino, JohnFolio (jf), mgarrish, Michelle_, Murata_, Naomi, zheng_xu_
