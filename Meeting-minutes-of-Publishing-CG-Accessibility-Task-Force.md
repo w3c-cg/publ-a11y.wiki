@@ -92,8 +92,8 @@ Maybe a call on the fourth week of July
 I'll send the calendar invite
 
 Action items:
-Chris Olver and Cristopher Car: Update the google docx for MARC crosswalk and inform Gautier for moving it to GitHub.
-Gautier: Port the Google docs to GitHub as HTML file, when it is ready.
+* Chris Olver and Cristopher Car: Update the google docx for MARC crosswalk and inform Gautier for moving it to GitHub.
+* Gautier: Port the Google docs to GitHub as HTML file, when it is ready.
 
 Raw original minutes:
 
