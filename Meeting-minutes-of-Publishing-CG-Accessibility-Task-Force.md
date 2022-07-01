@@ -29,9 +29,7 @@ Gautier: I think it is inconsistent with the UX guidelines for display accessibi
 … I think we have to be more clear on this topic, it somewhat undermines the importance of user experience guide for accessibility metadata. in my view we should push to adopt the UX display guidelines
 
 GeorgeK: very good point, we should encourage to display all the accessibility metadata
-… but I have concerns about the industry implementing our guidelines. at the same time accessibility summary can add some information that cannot be expressed in other metadata
-… for example the presence of the extended description is something that should be added in the accessibility summary
-… I have to work on the table in the document and maybe remove the sentence that Gautier cited
+… but I have concerns about the industry implementing our guidelines. at the same time accessibility summary can add some information that cannot be expressed in other metadata. for example the presence of the extended description is something that should be added in the accessibility summary. I have to work on the table in the document and maybe remove the sentence that Gautier cited
 
 ccarr: we think that the accessibility summary is important for libraries so that we get the information from one field and not have to check in different places
 
@@ -58,7 +56,7 @@ Naomi_: thinking about the backlist, thousands of ebooks, I think that creating 
 
 GeorgeK: this document aims to provide the guidelines to publishers on what to put in accessibility summary. I think there are marketing opportunities in this free text metadata. 
 
-Chrisolver: Accessibility summary is very important for libraries. I think one concern on the library staff is the correctly wording of accessibility summary.
+Chrisolver: Accessibility summary is very important. I think one concern on the library staff is the correctly wording of accessibility summary.
 
 AvneeshSingh: Thanks for all the inputs. We are in CR stage, so we should invite inputs of as many people as we can. I'll copy-paste this minutes in the issue tracker and ask send email to EPUB 3 WG to invite more feedback.
 
@@ -3924,4 +3922,3 @@ Avneesh: Great. And after TPAC we will do a pole for our next call.
 
 Original minutes:
 https://www.w3.org/2019/09/04-epub3cg-a11y-minutes.html
-
