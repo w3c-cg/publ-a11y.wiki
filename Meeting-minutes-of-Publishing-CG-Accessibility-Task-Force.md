@@ -58,7 +58,7 @@ Naomi_: thinking about the backlist, thousands of ebooks, I think that creating 
 
 GeorgeK: this document aims to provide the guidelines to publishers on what to put in accessibility summary. I think there are marketing opportunities in this free text metadata. 
 
-Chrisolver: I think one concern on the library staff is the correctly wording of accessibility summary.
+Chrisolver: Accessibility summary is very important for libraries. I think one concern on the library staff is the correctly wording of accessibility summary.
 
 AvneeshSingh: Thanks for all the inputs. We are in CR stage, so we should invite inputs of as many people as we can. I'll copy-paste this minutes in the issue tracker and ask send email to EPUB 3 WG to invite more feedback.
 
