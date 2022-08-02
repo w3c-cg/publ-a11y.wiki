@@ -95,7 +95,7 @@ AvneeshSingh: for approach we will make issue tracker available to let WG commen
 ... we will make accessibilitySummary as recommended field that publisher can put it
 ... it's a recommendation from CG
 
-<MURATA> +1
+MURATA: +1
 
 CharlesL: To be clear accessibilitySummary we suggest changing from a *MUST* to a *SHOULD* be included from the CG
 
