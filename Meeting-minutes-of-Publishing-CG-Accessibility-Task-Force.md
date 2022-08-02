@@ -106,6 +106,9 @@ AvneeshSingh: Gautier has given a pull request for MARC cross walk, would you li
 
 Gautier: https://github.com/w3c/publ-a11y/pull/125/files
 
+Gautier: Thanks to Chris Oliver and Chris Carr, the updated draft for a A11Y metadata crosswalk including MARC21 references and definitions of properties is available for review at https://w3c.github.io/publ-a11y/drafts/a11y-crosswalk-MARC/index.html
+Adding the definitions makes the tables larger but also helps the understanding. Usability of the whole set will have to be discussed.
+
 Raw original minutes:
 
 https://www.w3.org/2022/07/28-pcg-a11y-minutes.html
