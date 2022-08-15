@@ -1,3 +1,121 @@
+## Minutes of Publishing CG Accessibility TF meeting held on August 11, 2022, at 14:00 UTC
+
+Present: AvneeshSingh, ccarr, CharlesL, Gautier, GeorgeK, gpellegrino, Jeff_, Madeleine, Michelle_, Naomi, MURATA
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL
+
+Topic 1: Organizing meeting with APA group in TPAC:
+
+AvneeshSingh: APA meeting?
+
+GeorgeK: Pronunciation TF - emotion / poetry cadence etc. would require more work
+… , could be done in separate steps. It could be a topic for discussion.
+
+AvneeshSingh: WAI-adapt
+
+AvneeshSingh: https://www.w3.org/WAI/adapt/
+
+CharlesL: gave an explanation of ADAPT
+
+AvneeshSingh: Interlinear Text. (e.g. Opera parts). What do we think about this from publishing context?
+
+Naomi: having a text academic - presented like a footnote on every line,
+
+George: Like margin annotations.
+
+Naomi: its not secondary, it goes along the main
+
+GeorgeK: when a teacher marks up for grammar notes etc.
+
+MURATA: this is used a lot in Japan. Ruby is a good example of this CJK characters. Over use of interlinear Text is a debate between the older generation and younger.
+
+AvneeshSingh: APA may want our perspective of this.
+
+GeorgeK: Unrelated to this topic, informing the W3C accessibility community about the wins in EPUB 3.3 is important. Some people in WAI W3C staff are quite interested in EU accessibility directive.
+
+MURATA: We should invite the China publishing working group to this APA meeting. I have his email address. What is status of SSML?
+
+AvneeshSingh: we will get an update on this from APA.
+
+gpellegrino: Are DPUB aria roles under APA or not?
+
+AvneeshSingh: DPUB roles are under ARIA working group instead of APA. Charles will get in touch with James Craig during TPAC.
+
+gpellegrino: I will be also going to TPAC and will help Charles with that meeting with James
+
+AvneeshSingh: APA proposed the 13th but we have our own meetings then. 15th of Sept looks better.
+
+AvneeshSingh: 15th sounds like good and in the morning would be best for me and Gregorio.
+
+Topic: Feedback for MARC crosswalk:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/drafts/a11y-crosswalk-MARC/index.html
+
+AvneeshSingh: review of MARC, thanks to Christine and Christopher for leading this work and thanks to Gautier for your work on transforming the Google Docs to GitHub HTML page. As discussed in previous call, we will keep the review open for some months for giving time to library community to respond.
+
+Madeleine: I have not read through it. Chris is there parts of it which need feedback on? Or do you have a good handle on it.
+
+Chris Car: EPUB and schema.org metadata could be converted to ONIX and then into MARC21
+… , we would need to add subfields to hold a URL ?
+
+gpellegrino: there is a ReSpec issue in the JSON. to fix this so it can be loaded completely. Is there respec for tables as this is a known problem. I don't have knowledge of MARC. for conformance not change to URL we may change it to a simple string. so new epubs
+
+Charles: I don't see URLs being required.
+
+Michelle_: ONIX to MARC who would do this. Libraries wouldn’t do this.
+
+Chris Car: no that would happen upstream. ProQuest could do this for example.
+
+gpellegrino: workflow you are expecting would be important to highlight at the beginning of the file.
+
+Charles: Likes this idea
+
+Chris Car: the last published crosswalk between ONIX and MARC is over a decade old. last one was the previous ONIX standard. We can check to see if they will be updating the crosswalk to the latest version of ONIX.
+… , what one thing would identify "Screen Reader Friendly".
+
+Gpellegrino: https://www.w3.org/publishing/a11y/UX-Guide-metadata/techniques/epub-metadata/index.html#screen-reader-friendly
+
+Gpellegrino: https://www.w3.org/publishing/a11y/UX-Guide-metadata/techniques/onix-metadata/index.html#screen-reader-friendly
+
+Madeleine: if you conform to WCAG-A or AA if accessmodeSufficient of textual alone.
+
+Chris Car: accessModeSufficient of textual would be enough? - Yes.
+
+Madeleine: "Screen Reader Friendly" is a part of our recommendation to how to present this to users. Screen reader friendly is not a metadata by itself.
+
+GeorgeK: OCLC does a crosswalk, do they also provide a transliteration? - No just the documentation
+… , is everyone writing their own software to do this?
+
+Hong Cui: We haven't done any ONIX MARC request to OCLC - news release they accept ONIX data, OCLC members can send ONIX we should content them on how they do that.
+
+Michelle_: any collaborative software conversion. There is not. ONIX is considered proprietary format, in any conversion is handled by the publisher. if there is something can be done open source, but would take a lot of publishers to bring their ONIX but would be great if we can do it.
+
+gpellegrino: I am sure we could do something that is not proprietary.
+
+Topic: Guidance document for accessibility summary:
+
+AvneeshSingh: https://github.com/w3c/epub-specs/issues/2116
+
+GeorgeK: the issue got raised to the EPUB WG I have only seen +1 to that proposal.
+
+AvneeshSingh: we have given 2 weeks so we can resolve this and close this so accessibilitySummary will be a SHOULD not a MUST anymore. Matt will update the language in the CR.
+… , I will add specific action items.
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/drafts/schema-a11y-summary/
+
+GeorgeK: that will trigger a complete rewrite of this document. accessibilitySummary now is only supplementary vs. inclusive as was done in the 1.0. spec. We can discuss it further in a call, could do the 18th at this same time. Charles and Gautier can make it. I can do a first crack at this (framework).
+
+Topic: Any other business:
+
+AvneeshSingh: lets meet on Aug 25th.
+
+Raw original minutes:
+
+https://www.w3.org/2022/08/11-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on July 28, 2022, at 14:00 UTC
 
 Present: AvneeshSingh, gpellegrino, GeorgeK, zheng_xu, Gautier, CharlesL, chiaradm, Naomi, ChrisOliverOttawa_, ccarr, Michelle_, MURATA
