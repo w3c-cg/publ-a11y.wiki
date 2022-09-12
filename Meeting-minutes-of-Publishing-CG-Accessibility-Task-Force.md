@@ -1,5 +1,5 @@
-## Minutes of Publishing CG Accessibility TF meeting held on September 8, 2022, at 14:00 UTC
 
+## Minutes of Publishing CG Accessibility TF meeting held on September 8, 2022, at 14:00 UTC
 Present: AvneeshSingh, CharlesL, gautier, GeorgeK, gpellegrino, MadeleineRothberg, mgarrish, Naomi, Bill_Kasdorf, ChrisOttawa, Hong
 
 Chair: AvneeshSingh
@@ -98,7 +98,6 @@ AvneeshSingh: Looking forward to see the use cases on the issue tracker. Safe tr
 Raw original minutes:
 
 https://www.w3.org/2022/09/08-pcg-a11y-minutes.html
-
 
 ## Minutes of Publishing CG Accessibility TF meeting held on August 11, 2022, at 14:00 UTC
 
