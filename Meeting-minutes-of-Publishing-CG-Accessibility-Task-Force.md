@@ -1,6 +1,6 @@
 ## Minutes of Publishing CG Accessibility TF meeting held on October 13, 2022, at 14:00 UTC
 
-Present: AvneeshSingh, Bill_Kasdorf, Bill_Kasdorf_, CharlesL, chrisoliverottawa, gautier, GeorgeK, gpellegrino, mgarrish, Naomi
+Present: AvneeshSingh, Bill_Kasdorf, CharlesL, chrisoliverottawa, gautier, GeorgeK, gpellegrino, mgarrish, Naomi
 
 Chair: AvneeshSingh
 
