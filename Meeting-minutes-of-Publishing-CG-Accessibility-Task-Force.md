@@ -1,3 +1,75 @@
+## Minutes of Publishing CG Accessibility TF meeting held on October 13, 2022, at 14:00 UTC
+
+Present: AvneeshSingh, Bill_Kasdorf, Bill_Kasdorf_, CharlesL, chrisoliverottawa, gautier, GeorgeK, gpellegrino, mgarrish, Naomi
+
+Chair: AvneeshSingh
+
+Scribe: gautier
+
+Meeting minutes:
+
+Topic: Guidance document for accessibility summary:
+
+https://htmlpreview.github.io/?https://github.com/w3c/publ-a11y/blob/main/drafts/schema-a11y-summary/index.html
+
+avneesh: let start with accessibility summary
+
+GeorgeK: what I did was put in some values in the features table so there's simple language about what you should be doing and why...
+… do we want to continue with that approach?
+
+GeorgeK: more example’s are needed in the table (ruby annotations, hazard, etc.)...
+
+gpellegrino: the second column title (suggested summary) may be changed for a more clear title
+
+Bill_Kasdorf: I suggest "Example summaries"
+
+gautier: I have a use case for feature braille, the CBFU (French braille code)
+
+gautier: in that case more information could be done for type of braille.
+
+<Bill_Kasdorf_> Benetech/Bookshare routinely provides described math
+
+CharlesL: describe Math is for images of math with alt text
+
+Naomi: display Transformability I have use cases : reflowable epub with titles as images or table as image should indicate that display transformability is not fully possible (even if they are accessible by alt text)
+
+Bill_Kasdorf: I have a client who puts Latex in their EPUBs
+
+gautier: longdescription could indicate how they are implemented (details/ annexes, etc.)
+
+George: mathML should detail if it's all math included as mathml (or only partial)
+
+avneesh: if mathMl is used for chemistry, it should also be stated
+
+Bill_Kasdorf: Another common distinction: Display math is provided as MathML, in-text math is plain text.
+
+Bill_Kasdorf_: I have seevral use cases, and i recommend them to say plain text math instead of ASCII or UTF8 that is expert language
+
+gpellegrino: i suggest to add some style to this table.
+
+CharlesL: let discuss the other features by email
+
+AvneeshSingh: tactile related values can be removed from this table, we can put it back when we have devices for reading tactile from EPUB.
+
+Topic: Further Feedback for MARC crosswalk:
+
+CharlesL: https://w3c.github.io/publ-a11y/drafts/a11y-crosswalk-MARC/index.html
+
+chrisoliverottawa: i don't see activity on the immediate future. We've discussed with other experts, we want to keep in touch. We're preparing a position paper for more granularity of marc21. Someone from CELIA done a survey on accessibility metadata use and needs. She'll probably share it soon...
+… we see different push on the subject, we'll comeback on the agenda if we see some modifications to do in the crosswalk
+
+chrisoliverottawa: it's fine to have this crosswalk still as a draft. Many persons have seen it, it brings discussions but in the library world there are many things actually. There will surely be movement in the coming year...
+
+AvneeshSingh: can we make it a candidate report? (this mean it's better to not have too much changes after)
+
+chrisoliverottawa: it will take a couple of years to move. We will use the crosswalk to support discussion papers. It may become more granular, so changes will be + not less.
+
+Avneesh: It is time for this week. Thank you.
+
+Raw original minutes:
+
+https://www.w3.org/2022/10/13-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on September 22, 2022, at 14:00 UTC
 Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, Gautier, GeorgeK, gpellegrino, Madeleine, mgarrish, MURATA, Naomi, Tzviya, Bill_k
 
