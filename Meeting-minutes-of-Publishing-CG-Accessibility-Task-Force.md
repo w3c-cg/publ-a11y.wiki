@@ -1,3 +1,91 @@
+## Minutes of Publishing CG Accessibility TF meeting held on December 8, 2022, at 15:00 UTC
+
+Present: AvneeshSingh, Bill_Kasdorf, ChrisOliverOttawa, Gautier, GeorgeK, gpellegrino, JamesY__, JF, Madeleine, Naomi, Tzviya
+
+Chair: AvneeshSingh
+
+Scribe: Gautier
+
+Topic: Further discussion on the feedback for User experience guide for displaying accessibility metadata:
+
+Avneesh: https://github.com/w3c/publ-a11y/issues/136
+
+https://github.com/w3c/publ-a11y/issues/137
+
+https://github.com/w3c/publ-a11y/issues/138
+
+AvneeshSingh: the main issue is 136 and more issues are related: 137, 138 and 139
+
+gpellegrino: we talked about levels, and we hired a designer to make mockups, starting by visual approach was useful to get what place it takes, etc. I can share drafts with you...
+… on the screen you see 2 product pages, one on desktop and one on a phone screen...
+… it is to understand how the levels organization could fit in a web page...
+… in the space  we have a logo near the title that claims compliant with EAA... We think this is the more important information... Then we have a list of 6 tabs grouping information’s as accessibility properties, navigation, non textual content, visual adjustments, audio and hazard. This is our second level... Certifier information is third level presented on the right of the page...
+
+Madeleine: it looks good as a first look, and good job. My concern is that there is a lot of energy going into the accessibility summary too. And it looks that we are doing a difficult job of trying to make all kind of users happy with one approach.
+
+JF: iconography is a very high level information. my concern is related to the requirements of the EAA, is it the same as 501 in US? How to render multiple requirements?
+
+JF: we address global market, it's difficult to localize differently. There are multiple conformances possible, how to address that?
+
+Tzviya: it's a good point, but make sure we are not overloading.
+
+Gautier: French publishers says they need more information and reflexion about inferring EAA conformity from EPUB accessibility
+
+Georges: local legislations should be the first priority. Also about use of level we maybe should just prioritize information’s and says this must be displayed and this is supplementary. Just rank all metadata.
+
+JF: +1 George
+
+Gpellegrino: +1 George
+
+James_: i agree too much information will be ignored. we have to simplify. What is important is the user...
+… for legal aspect, technical standards are probably the best way to express conformity
+
+JF: pointing to technical standards is the goal and legal requirements don't point at standards. Having 2 reporting values is needed (one for each)
+
+Naomi: many books don't pass conformance, a user may buy a book partially passing but corresponding to his needs. And the two levels thing helps with that. If there is nothing at first level, then let seen what's in second level. It address intermediary period
+
+Bill_Kasdorf: +1 to Naomi
+
+James__: +1 to Naomi
+
+Bill_Kasdorf: publisher need is can I sell this book vs user need is can I read this book?
+
+Bill_Kasdorf: even if it's not conformant details may tell me it fits my needs.
+
+James: technical and legal changes every time and may not change in the same direction. How do we maintain that in time?
+
+Tzviya: +1 to JamesY__ maintaining compliance badges is going to be complicated
+
+JF: 508 explicitly point to WCAG2.0, not 2.1 or 2.2. If any future WCAG is not compatible with 2.0 it's regulator problem, not our.
+
+gpellegrino: what we envision here is similar to other European legislation (example is products with CE mark).
+
+AvneeshSingh: there are so many users over the world and so many needs. When we started this document we had two objectives : provide a guidance to interpret and display machine readable information and how to prioritize the information? We should refactor the document and focus mainly on the first goal of guiding retailers in interpreting and displaying the interpretation of machine readable accessibility metadata. For the second goal we should use softer approach, instead of providing detailed guidance, we should provide three or four examples, one may be for European market, and some other for other markets. The retailers can then themselves make a choice which of these approaches suits their market.
+
+Gpellegrino: +1 to Avneesh to how to interpret metadata
+
+Bill_Kasdorf: +1 to Avneesh
+
+GeorgeK: it clearly needs to be revised, and we should also look at the language proposed (screen reader friendly don't work in French ), I wonder if we could have a localization table in our recommendations.
+
+AvneeshSingh: editors of the document will meet to start the writing.
+
+Gautier: I would also like to contribute as editor.
+
+Topic: Next steps for accessibility summary guide:
+
+GeorgeK: https://htmlpreview.github.io/?https://github.com/w3c/publ-a11y/blob/main/drafts/schema-a11y-summary/index.html
+
+GeorgeK: i went thru the document and fixed everything. from my perspective it's done. I expect that when refactoring principles and techniques this will trigger more changes needs to the accessibility Summary.
+
+Topic: Should we have meeting on December 22?
+
+All: skip it, meet next year
+
+Avneesh: so next meeting will be on January 12, 2023.
+
+Raw original minutes: https://www.w3.org/2022/12/08-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on November 24, 2022, at 15:00 UTC
 
 Present: AvneeshSingh, chiaradm, Gautier, gpellegrino, Hadrien, JF, mgarrish, MiiaK
