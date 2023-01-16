@@ -1,4 +1,4 @@
-## Minutes of Publishing CG Accessibility TF meeting held on January 12, 2022, at 15:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on January 12, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, Bill_Kasdorf, cdm95, CharlesL, chrisoliverottawa, gpellegrino, Hadrien, JamesY, Madeleine, Tzviya, Laurent, MURATA,
 
