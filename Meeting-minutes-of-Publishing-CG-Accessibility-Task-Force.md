@@ -1,3 +1,118 @@
+## Minutes of Publishing CG Accessibility TF meeting held on February 23, 2023, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL3, ChrisOliverOttawa, gautier, GeorgeK, gpellegrino, Hadrien, tzviya, wendyreid, Jonas, Miiak_, paulgilius,
+
+Chair: AvneeshSingh
+
+Scribe:  gautier
+
+Meeting minutes
+
+Topic: Accessibility Summary authoring guidelines. It was in review period:
+https://w3c.github.io/publ-a11y/drafts/schema-a11y-summary/index.html
+
+gpellegrino: I’ve sent private feedback to George with suggestion, i can try to find it or open issues. On the abstract we could start saying the name is misleading (rewrite the abstract) ; second issue on tables. presenting a11Y feature in first columns does not help understanding. The risk is repeating information already present in machine readable metadata.
+
+gpellegrino: we could convert this table in questions. We think, this document as standalone may not help. It should be linked from some other documents also.
+
+AvneeshSingh: we shall wait for George to discuss issues (as he is main editor of this document)
+
+CharlesL3: thanks for this feedback. I think they are all good ideas.
+
+AvneeshSingh: Gregorio you can put this on the issues tracker. so that it can be discussed with George.
+
+Topic: Discussion on grouping of the relevant accessibility metadata for user experience guide for accessibility metadata:
+
+gpellegrino: we still have 3 issues open. tagged PDF; reading mode audio / non visual ; accessibilityFeature None. There are also 2 new issues raised re-looking at the document I found that there are missing points in the Display Guide: accessMode is not present (only accessModeSufficient) ; book feature group is a long list of confusing terms we may create sub groups.
+
+Gpellegrino: https://docs.google.com/spreadsheets/d/1rUCXkVE0bFeXf0hJvyPkKkIBeBHIGPYUFWKrQqLJHl8/edit#gid=0
+
+Gpellegrino: w3c/publ-a11y#151
+
+AvneeshSingh: tagged pdf is not a norm or conformance, more a feature.
+
+gpellegrino: maybe similar to structural navigation
+
+tzviya: there are few metadata’s related to specifics formats, this is the case of tagged as well a large Print for example.
+
+CharlesL3: large Print could be used for Fixed Layout or PDF
+
+proposed: tagged PDF should be moved to generic metadata
+
+gpellegrino: +1
+
+Jonas: +1
+
+Tzviya: +1
+
+CharlesL3: +1
+
+Paulgilius: +1
+
+Gpellegrino: so we leave it where it is :)
+
+resolved
+
+gpellegrino: w3c/publ-a11y#148
+
+WendyReid: we have to take care of respect content creator here. Is he capable do determine his content can be read non visually?
+
+gpellegrino: the question to solve from user point of view is does this content fits the needs?
+
+wendyreid: content creator can say "we have done nothing to block non visual reading". On retail side I prefer to display what is available. Non visual reading will depend on RS possibilities.
+
+AvneeshSingh: Since this is non-visual reading, Gregorio, I think that the main issue to solve is to have a term to indicate that the content enables reading system and assistive technology to provide non-visual reading experience. We mainly need a good term for it, as reading mode is more of reading system capability. Let us get back to GitHub and settle on a good user oriented term.
+
+Hadrien: screen reader friendly is too technical, we decided to say readable through synthetic voice or text to speech
+
+Gpellegrino: w3c/publ-a11y#150
+
+AvneeshSingh: accessibilityFeature: None ; we need a way to indicate a publication is inaccessible. It's clear in ONIX (196-09), not so clear in schema.org
+
+gpellegrino: in Europe we will need more metadata to indicate why it is not accessible (microenterprise ; burden or other exemptions cases). But it is a separate discussion.
+
+CharlesL3: it's unlikely an EPUB has zero accessibility feature. The interest is to be able to indicate that something is missing clearly, not to say that we just don't know.
+
+gpellegrino: I agree, it's strange to say there is no accessibility feature at all.
+
+AvneeshSingh: so we can't use accessibility feature none to say it is non accessible.
+
+GeorgeK: something else in conformance statement may be needed. You still get basics EPUB accessibility for free.
+
+wendyreid: reflowable will always have display transformability. I agree we will never have no accessibility feature in an EPUB. We don't want to say there is nothing. I don't have the good answer but we need a way to express partial accessibility.
+
+AvneeshSingh: My proposal is move this to feature  group from the conformance group and get back to schema CG for exploring metadata for saying that publication is not accessible.
+
+CharlesL: I like the idea of having a way to express partial accessibility (instead of presuming there is no accessibility at all).
+
+Hadrien: it's possible to have an EPUB with no accessibility, reflowable with bad CSS blocks display transformability. There are also fxl with only images. I think one can produce non accessible epub unfortunately. With those epubs we also won't see any accessibility metadata inside.
+
+GeorgeK: the need is something to alert a school that a document don't meet minimum requirements.
+
+gpellegrino: it is a rare case where we express thing in a negative way.
+
+Hadrien: general principles is if anything is not present it is unknown. We need in some context to be able to express negatives (no pagination for school use is an issue). I don't expect publisher's to include this info but a platform selling to schools I need to be able to express that. This missing is an issue.
+
+proposed: move accessibilityFeature=none to book features from conformance
+
+gpellegrino: +1
+
+Miiak:_ +1
+
+Wendyreid: +1
+
+Jonas: +1
+
+CharlesL3: +1
+
+resolved
+
+AvneeshSingh: we'll take up the remaining issues in next call and meanwhile on GitHub.
+
+Raw original minutes:
+
+https://www.w3.org/2023/02/23-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on February 9, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, chiara_de_martin, ChrisOliverOttawa, Christopher_Carr, gpellegrino, Hadrien, jamesY_, JF, Madeleine, wendyreid, Jonas, MiiaK, Naomi
