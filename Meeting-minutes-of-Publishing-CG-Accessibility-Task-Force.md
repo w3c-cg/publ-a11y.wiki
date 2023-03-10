@@ -197,6 +197,7 @@ GeorgeK: on 23rd should try to get as much done on the Summary. should I try to 
 Hadrien having mic issues, and asks: I don't have an invite for the 23rd
 
 AvneeshSingh: In case I am not able to make the 23rd and I will inform the group in advance. I will send out the invite due to DLS time
+
 Original raw minutes:
 
 https://www.w3.org/2023/03/09-pcg-a11y-minutes.html
