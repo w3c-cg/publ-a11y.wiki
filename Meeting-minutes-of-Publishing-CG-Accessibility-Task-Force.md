@@ -1,3 +1,71 @@
+## Minutes of Publishing CG Accessibility TF meeting held on April 25, 2023, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, Chris, gautier, GeorgeK, gpellegrino, Hadrien, jeffrey_griggs, JF, Madeleine, mgarrish, wendyreid. 
+
+Chair: AvneeshSingh
+
+Scribe: Gautier
+
+Meeting minutes
+
+Topic: Proposal from editors' for refactoring the principles document of User experience guide for accessibility metadata:
+
+https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/
+
+https://docs.google.com/spreadsheets/d/1rUCXkVE0bFeXf0hJvyPkKkIBeBHIGPYUFWKrQqLJHl8/edit?usp=sharing
+
+gpellegrino: (sharing the screen), it's a draft of the document. We mentioned we'll focus on section 4 where we have Metadatas to be displayed. We will create headings for each category mentioned in the spread sheet. For each category group : we will have a definition, a rational, and then examples of user facing terms which are mapped to accessibility metadata. And then a link to implementation. These are only placeholders for now...
+… in the implementation section there will be link to how to extract information’s. Only one example is written to see if it works. It is "enable reading without sight". The draft will be pushed online after this call...
+… we changed the wording "screen reader friendly" as non visual reading may be not only thru a screen reader. Currently we focus on the high level structure of the document. Wording will be improved in a second time.
+
+GeorgeK: should we put English wordings identified to facilitate localizations? We want to make sure other languages can set up a translation based on definition.
+
+Hadrien: we struggle while implementing the previous version of this document. We quickly realize not everyone does not know what a screen reader is. This is accessModeSufficient: textual, it addresses also TTS. we had people in schools that made no difference between media overlay and TTS. Telling people what it does is more efficient than trying to define the technology.
+
+Avneesh: This is important, after finalizing the structure we need to work on really user understandable examples.
+
+wendyreid: the user is not thinking about the source, TTS and media overlays are viewed the same, screen reader users know what they need..
+
+JF: interesting discussion because there are many different end users. I see multiple group with different needs. The structure of the document is fine.
+
+Gautier: For me screen reader is not just the reading, but it's also navigation, other features. Screen reader will get different information as well
+... structure is quite good, the sub-headings with the definitions as a question seems to be important
+I wonder if the current definition, as a question, should also have a use case
+I wonder if we could add definition and use case
+
+wendyreid: definition of TTS, MO, screen reader maybe useful in glossary. This document will also help publisher's understand what they have to inform.
+
+GeorgeK: interesting point, it will help publisher's. In the beginning, we designed it for distribution systems. The scope of this documents is migrating.
+
+CharlesL: primary focus is distributors, but it is useful for publisher's and vendors because it allows them to see what will happen when they add a metadata.
+
+gautier: Agree with Charles, yes the focus is distribution, but clearly the publishers can benefit from how it is displayed.
+
+AvneeshSingh: any objections on following this structure? No? ok, let's resolve it. editor's will go forward and we'll have nice discussions about wording.
+
+Madeleine: +1
+
+Chris: +1
+
+GeorgeK: +1
+
+Gautier: +1
+
+Topic: Next call on May 25:
+
+AvneeshSingh: There are a lot of DAISY and W3C meetings in week 8 to 12 May. So, we will meet again on May 25. The editors’ will work on restructuring meanwhile. 
+
+Topic: Any other business:
+
+Chris: briefly, we at Editeur are working on the code list and wording (196 but also other related code lists). not exactly a 1 to 1 mapping with schema but we are looking to a clearer mapping. I will share as soon as I have something sufficient.
+
+AvneeshSingh: Thank you!
+
+Raw original minutes:
+
+https://www.w3.org/2023/04/27-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on April 13, 2023, at 14:00 UTC
 
 Present: AvneeshSingh, CharlesL, GeorgeK, gpellegrino, jamesY_, JF, mgarrish, Bill_Kasdorf, Chris, JonasL
