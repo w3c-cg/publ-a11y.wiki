@@ -1,3 +1,6 @@
+Warning: The content of this page is outdated.  In 2023, the only option for creating and ISO/IEC standard for EPUB 3.3, EPUB 3.3 RS, EPUB A11Y 1.1 is the PAS procedure.  Option 2, 3, 4, and 5 are no longer relevant.
+
+
 This wiki provides an overview of four possible options for creating International standards or Technical Specifications in  ISO/IEC JTC1 from EPUB 3.2/3.0.1 and EPUB accessibility.   Options 4 or 5 can be combined with the other options.
 
 ## Option 1 (EPUB 3.2 PAS): Creating W3C recommendations and then creating ISO/IEC standards via the PAS-submission procedure
