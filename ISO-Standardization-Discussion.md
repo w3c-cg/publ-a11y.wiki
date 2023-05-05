@@ -1,3 +1,5 @@
+Warning: The content of this wiki page is very outdated.
+
 I am creating this page as a placeholder for the discussions.
 
 # Goals
