@@ -1,4 +1,66 @@
-## Minutes of Publishing CG Accessibility TF meeting held on April 25, 2023, at 15:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on May 25, 2023, at 15:00 UTC
+
+
+Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, gautier, gpellegrino, Hadrien, jamesY, jeffrey_griggs, Madeleine, Naomi, GeorgeK
+
+Chair: AvneeshSingh
+
+Scribe: gautier
+
+Topic: Proposal from editors' for refactoring the principles document of User experience guide for accessibility metadata:
+
+https://htmlpreview.github.io/?https://github.com/w3c/publ-a11y/blob/ux-guide-new-versoin/UX-Guide-Metadata/draft/principles/index.html
+
+https://labs.w3.org/spec-generator/?type=respec&url=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fpubl-a11y%2Fux-guide-new-versoin%2FUX-Guide-Metadata%2Fdraft%2Fprinciples%2Findex.html&file=#navigation
+
+gpellegrino: This is the link with respec. We worked the Navigation Section.
+
+AvneeshSingh: we are categorizing the metadata’s to make them manageable then explaining and proposing example’s of display. We have to deal with a lot of information. Writing in a user friendly and implementable way is challenging.
+
+gpellegrino: we've worked collectively, Avneesh, Charles, I, George and Gautier... the wording may change but we are proposing a structure to apply to each key information’s. We started with Navigation. First paragraph is a definition, second one is refining the definition (was rationale before). Then examples provided as extended (multiple sentences) or compacted (one sentence)...
+… each sentence of the extended example is related to one metadata. We are interested on your feedback before writing other key information’s.
+
+CharlesL: The example Landmark is a great one of what is missing in metadata.
+
+AvneeshSingh: Indeed landmark should be reported in Accessibility Summary because there is no machine readable metadata in which this information can be provided.
+
+GeorgeK: we have description that can be used to understand how to translate / localize wordings. Two different implementation examples because diversity of realities.
+
+AvneeshSingh: we want to know from the group if we are on the good way.
+
+Naomi: I like the structure, it's pretty understandable. I'm just not sure of the Implementation subtitle related to ONIX / Schema.org techniques. It should probably be "technical set up to trigger examples" but to be simplified to be a heading.
+
+GeorgeK: the concatenated sentence is nice but also the most complicated to elaborate. We have to think of absences and partial presences. Would it be: there's no navigation tool provided? Do we say no Index?
+
+gpellegrino: implementation could be called techniques as it refers to the names of the documents as announced in the introduction...
+… on concatenated phrase I think we can find an easy way.
+
+Naomi: +1
+
+Madeleine: implementation I was thinking about Metadata techniques.
+
+AvneeshSingh: we can reserve one more week to give a chance to implementers who are not on this call to give a feedback.
+
+GeorgeK: when we think about localization, the items to localize are examples.
+
+gpellegrino: localization is expected for all examples, but localization implementers may use some flexibility in translating terms to their language. Here. I prefer separated examples so we can refer to each sentence separately even in separated sentences example. To check how ReSpec can handle a good presentation.
+
+Hadrien: just pointing out during implementation we struggled with finding the metadata. We have a better view of market provided and file provided metadata’s, we see a massive impact on this discussion. Will be presented in Madrid readmagine, at least about the work done on Spanish market. To be done for other markets, we hope to have it for September. This will give us an idea of what in the display guide is actually possible to show.
+
+Naomi: we are about a week away from using onix to epub mapping table produced by this group. Any file newly produced will have ONIX accessibility. Thank to everyone who did this mapping work, it has been crucial for us.
+
+AvneeshSing: it's good to see real life implementation. Thank you very much!
+
+Chris: we are updating ONIX code lists and we plan to send the proposal to that group. It's going to be a big update. If there is agreement of national groups it should be published in July. No deprecation. It's about adding details and precisions. It does not affects only list 196 but also 81 and others.
+
+AvneeshSing: very nice information’s, see you in 2 weeks.
+
+Raw original minutes:
+
+https://www.w3.org/2023/05/25-pcg-a11y-minutes.html
+
+
+## Minutes of Publishing CG Accessibility TF meeting held on April 27, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, Chris, gautier, GeorgeK, gpellegrino, Hadrien, jeffrey_griggs, JF, Madeleine, mgarrish, wendyreid. 
 
