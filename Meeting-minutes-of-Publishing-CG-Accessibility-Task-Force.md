@@ -180,7 +180,9 @@ Topic: Schedule for July and August?
 
 AvneeshSingh: Should we have one more call in July? 13th of July then take a break for a month, and then  meet in 4th week of August.
 
-… next call July 13th.
+Several participants: yes
+
+AvneeshSingh: next call July 13th.
 
 AvneeshSingh: George you can add a github issue with the examples asking for more feedback.
 
