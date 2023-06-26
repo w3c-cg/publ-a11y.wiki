@@ -1,3 +1,193 @@
+## Minutes of Publishing CG Accessibility TF meeting held on June 22, 2023, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, gautier, GeorgeK, gpellegrino, Hadrien, laurab, Makoto, mgarrish, Naomi, Chris, Tzviya
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL
+
+Topic: Proposal for refactoring the principles document of User experience guide for accessibility metadata:
+
+Gautier: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+AvneeshSingh: 4 sections the editors have worked on.
+… Visual Adjustments
+
+gautier: As Nav section, quick definition, and some examples.
+… Visual adjustments one key info vs. Nav with multiple.
+… 4.2 Visual Adjustments
+
+A Yes/No/Unknown answer to the question "Can a user change the aspect of textual contents".
+
+Indicates if the appearance of the text and the page layout can be modified according to the possibilities offered by the reading system.
+
+Readers with visual impairment or cognitive disabilities rely on the ability to change color of background and texts, font family and font size as well as spaces between letters, words, sentences or paragraphs.
+
+The reflowable information alone is not sufficient to make sure that modifications operated will not result on text overlaying or unreadable colors.
+… See the 4.2.1 Examples
+
+gpellegrino: this information, we don't use only the positive information
+… what would be there if one cannot change the appearance of the text.
+… text on visual and we don't have displayTransformability.
+… we can say the User can not change the display of the content.
+
+Naomi: if displayTransformabiltiy is present then we can use the first example. We do save text as images, and if the lack of metadata would imply a fixed layout and close to the print version.
+
+George: you aren't putting in displayTransformability in your EPUBs?
+
+Naomi: No because there are text overlayed as an image but a manuscript or poem we would put in the image. Highly designed titles does happen. so we don't use that accessibilityFeature.
+
+gautier: I agree DisplayTransformability is for all reflowable files because parts may not be.
+… many books will get an unknown value. which is not good for communication / selling books
+
+Hadrien: did a presentation where extracted numbers for Spanish markets 160K EPUB files only 200 of them had DisplayTransformability. I have partial data for other markets.
+… we are seeing DisplayTransformability is used that much. We see that this is missing.
+… this is tricky. default situation if there is nothing its unknown. FXL or PDF we would assume that No DisplayTransformability would be implied.
+… this one is hard to infer.
+
+Charles: Add an AccessibilitySummary if there are images with text but keep DisplayTransformability
+
+gpellegrino: if most of the main content can be transformed then include that metadata and make a note in the summary.
+
+George: I agree as long as the image has proper alt text this is fine.
+
+Avneesh: Principals document there were no negative comments. Most of the comments are for interpretation and if the metadata is common or not.
+
+Charles: I think there are too many examples?
+
+gpellegrino: At least Yes/No and Unknown. we can discuss in editors call
+
+AvneeshSingh: Charts, Diagrams and Formulas
+
+gpellegrino: this wasn't present in excel file, this info was in big group of book features. We needed to subdivide it into smaller set of features.
+… important info of Charts, Diagrams, and Formulas in STEM.
+… 4.4 Charts, Diagrams and Formulas
+
+This group of metadata is used to indicate to end users the presence of formulas and complex graphs, charts and diagrams within the title and whether or not these are usable in accessible format: for example, whether formulas are navigable with assistive technologies, or whether extended descriptions are available for complex images.
+
+This group should be displayed only if the metadata indicates the presence of formulas or charts and graphs within the title, otherwise it can be hidden.
+… see 4.4.1 Examples
+
+… I can express these schema.org values, but same information in ONIX
+… metadata accessMode ChartsOnVisual, etc. MathML or describe Math, longDescriptions can create this output from that info.
+
+George: It is important to point out that these can be determined depending on the metadata present same for other groups. important to point out in principals that it may require more than 1:1 mapping and it’s a combination
+
+gpellegrino: we have two positive values describedMath and MathML can be used with Formulas, but if those are present only. Charts and Graphs can only be provided if Charts/DiagramsONVisual but longDescriptions must also be present
+
+AvneeshSingh: Conformance
+
+George: 4.7 Conformance
+
+The conformance group provides the assertions made concerning the accessibility of the publication. The language should be simple and report if accessibility recommendations are being met or if the publication is below suggested recommendations. At a minimum, the specification which it conforms to and the party doing the certification must be provided. It is also possible to determine if the certification is done by a third party. If the publisher and the certifier property are different, then this indicates the certification was done by a third party. The credentials of the certifying party and the date of the evaluation will be of interest and should be provided. If there is a link to a report of the evaluation, that can also be provided.
+
+Conformance Statement
+
+Identifies the accessibility specification and the conformance level to which the publication assertions are made. When the publication conforms to more than one specification, additional conformance statements may be provided.
+
+Certifier's name
+
+This provides information about the organization providing the certification review or process for certification. Having third party certification is of high interest and should be provided. Third party certification can be determined by comparing the name of the publisher and name of the certifier. If the values are different, then third party certifications are true. This can be provided as a parenthetical expression, i.e., inside pa
+
+Certifier's Credentials
+
+If the certifier has a badge or a credential, then the text is provided. If there is a link to their credential, then this can be provided as a link.
+
+Certification date
+
+If the date of the certifiers evaluation is provided, then this would be of interest. This is normally associated with the certifier.
+
+Certifier's Report
+
+If a link to a report is provided, this may be of interest.
+
+see 4.7.1 Examples
+
+George: some countries may have A as the standard but others at AA, but the 1.1 specifies AA.
+… we talked about not being so technical to understand what WCAG is.
+
+… Example 1: • This publication meets accessibility recommendations and reports (EPUB Accessibility 1.1 and Web Accessibility Content Guidelines (WCAG) 2.1 Level AA.)
+
+… Example 2: • This publication falls below the accessibility recommendations and reports (EPUB Accessibility 1.1 and Web Accessibility Content Guidelines (WCAG) 2.1 Level A.)
+
+Next example is a combination of all this information in a paragraph form.
+
+George: I think this paragraph can but generated automatically depending on the metadata provided.
+
+Charles: the date of the certification is a new concept using a new metadata / refines property.
+
+AvneeshSingh: If it is not there in current version of EPUB accessibility 1.1 then we can remove it and add back when we have it in EPUB Accessibility.
+
+gpellegrino: instead of falls below we should make this a more positive spin.
+
+George: I used below but suggested this. how to inform the user but its at a single WCAG-A not AA
+
+gpellegrino: WCAG itself states A is the minimum. that would be easy if A was our minimum. but AA meets the recommended conformance level.
+
+gautier: minimum is a good idea as WCAG states this as well.
+
+George: are we going in the right direction?
+
+Hadrien: I think its a bit much. we have implemented the previous guidelines and the conformance section is confusing for people. This publication is "Fully Accessible" (loaded term)
+
+Tzviya: +1 to Hadrien
+
+Hadrien: book retailer will be difficult to display this information. Things will get lost.
+… too much of a massive info dump.
+
+Charles: that’s where GCA / LIA certification would be is needed if present.
+
+tzviya: What happens for those not 3rd party certified? we need something more simplified use-case
+… something more meaningful for other publishers. I am trying to figure this out for Wiley.
+… lets think about how this works in the real world, assume folks don't have GCA or small publishers. easy to use.
+
+Chris: from the Library point of view have no expertise in this area at all. We could just rely on this metadata if it meets the standard.
+
+Hadrien: When we tested this metadata we had users who didn't even know what EPUB is or what a certification program / WCAG is. could be a blocker / opportunity.
+… users don't know that an EPUB with Fixed layout you can't modify the text in the book.
+… we need to use this line of thinking with those who don't have this expertise. I think we can make this an opportunity.
+
+gautier: standard accessibility conformance reached. might be something
+
+AvneeshSingh: We can take this up in the editors call to flesh this out.
+
+George: meets the recommendation or minimum recommendation.
+… seems like what that short paragraph needs to be clear and says it either meets or doesn't meet the specification, but what about self-certification vs. 3rd party.
+
+tzviya: I like example 17, but I would simplify it more "This publication meets the accessibility recommendations" if there is a report link to that.
+
+AvneeshSingh: we can create a GitHub issue.
+
+Hadrien: boils down to trust. international organizations different countries will do things a little differently. may not be a one size fits all cross borders.
+
+AvneeshSingh: these are examples and can update it as those countries see fit.
+
+George: appropriate publisher provided certification, multiple things are provided. ie. "Certification information is provided" which can then be viewed in greater detail upon request.
+
+Hadrien: that info is useful when you don't trust.
+… if you recognize some certification program thats when it becomes more useful. could vary from publisher to publisher etc.
+
+tzviya: in the world of a11y a certification report has been established. university / libraries may require some certification. populating this metadata before it becomes a requirement. is smart
+
+George: is self-certification meeting recommended standard and if that is self-certified would you say that. only put "Certified" if its 3rd party certified.
+… agreement on meeting requirements, but do we put in "certify" if its 3rd party vs. self-certified (gets to the trust thing).
+
+tzviya: I will think certify if it comes from a 3rd party, vs. something internal
+
+Topic: Schedule for July and August?
+
+AvneeshSingh: Should we have one more call in July? 13th of July then take a break for a month, and then  meet in 4th week of August.
+
+… next call July 13th.
+
+AvneeshSingh: George you can add a github issue with the examples asking for more feedback.
+
+Raw original minutes:
+
+https://www.w3.org/2023/06/22-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on May 25, 2023, at 15:00 UTC
 
 
