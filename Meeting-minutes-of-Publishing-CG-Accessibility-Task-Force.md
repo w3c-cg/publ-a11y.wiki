@@ -1,3 +1,198 @@
+## Minutes of Publishing CG Accessibility TF meeting held on July 13, 2023, at 15:00 UTC
+
+Present: AvneeshSingh, Bill_Kasdorf, CharlesL, Chris, gautier, George, gpellegrino, jamesY, kersc, mgarrish, Naomi, wendyreid
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL
+
+Topic 1. Proposal for refactoring the principles document of User experience guide for accessibility metadata:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+AvneeshSingh: Overview - editors finished their edits and Matt cleaned up and harmonized everything. The recent changes include:
+
+… Two new sections 4.1 Supports NonVisual reading.
+
+… 4.2 Pre-recorded audio
+
+… simplification 4.7 Conformance
+
+… improvements to 4.6 Hazards
+
+… then added 4.8 Accessibility Summary.
+
+gautier: support nonvisual reading,
+
+… Indicates whether all content required for comprehension can be consumed in text and therefore is fully available to assistive technologies and reading system text-to-speech functionality.
+
+This field answers whether nonvisual reading is possible, not possible, or unknown.
+
+Digital publications with essential content included in non-textual form (such as graphs, tables or equations presented as images, videos, etc.) must include textual alternatives to ensure that users reading with other senses than sight (mainly auditory and tactile) have access to the same information as visual readers. These textual alternatives can include extended descriptions, transcripts, captions, etc. depending on the nature of
+
+the nonvisual content.
+
+… examples:
+
+… The examples are provided as lists of possible descriptive and compact explanations for flexibility of adoption.
+
+George: Matt harmonized the language. In conformance I have single statements on each aspect then I have a paragraph style where things are concatenated. We should be consistent between compact / descriptive.
+
+AvneeshSingh: This seems to be editorial changes which we can address in an editor’s call.
+
+gautier: new section added between computer generated vs. human pre-recorded audio.
+
+… 4.2 Pre-recorded audio
+
+… Indicates the presence of pre-recorded audio and specifies if this audio is standalone (an audiobook), accompanies text (embedded audio and video clips), or represents an alternative to the text (synchronized text-audio playback).
+
+Audiobooks created for mainstream use provide important access for many users with disabilities even though they are not accessible to all. As they grow in popularity, audiobooks may provide more accessibility options in the future.
+
+Some publications provide audio (including video) in addition to text. In this case, it is important that the user gets informed as they may not be able to access all contents of the book.
+
+Some publications provide pre-recorded audio with text synchronization. They are known for providing rich accessibility as pre-recorded audio normally has fewer pronunciation errors than computer-generated speech. Users with hearing impairments still can access the full content of these books.
+… https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#example-descriptive-explanations-0: Descriptive explanations
+
+• Audiobook with no text alternative.
+
+• Contents available as complementary audio and text.
+
+• All the content is available as pre-recorded audio synchronized with text.
+… https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#example-compact-explanations-0: Compact explanations
+
+• Audio only.
+
+• Complementary audio and text.
+
+• Synchronized audio and text.
+
+gpellegrino: added 4.6 Hazards
+
+… Identifies any potential hazards (e.g., flashing elements, background sounds, and motion simulation) that could afflict physiologically sensitive users.
+
+Unlike other accessibility properties, the presence of hazards can be expressed either positively or negatively. This is because users search for content that is safe for them as well as want to know when content is potentially dangerous to them.
+
+This group should always be displayed. Indicate that no metadata is provided if that is the case.
+… https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#example-descriptive-explanations-4: Descriptive explanations
+
+… https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#example-compact-explanations-3: Compact explanations
+
+Naomi: auto identification, of huge # of titles. assets without audio its easy. For titles with audio there is no "Unknown" is there
+
+… how do you adjust specific flashing vs. unknown audio sound hazards etc.
+
+Charles we do have NoFlashingHazard and NoMotionSimulationHazard and not including sound hazard should be the same as "unknown" for sound.
+
+AvneeshSingh: Should we add a specific example for Naomi's issue here on whether something has a sound hazard or not.
+
+Naomi: We don't include a lot of multimedia. but we may need to have something to listen to everything. which is time consuming and costly.
+… the spec doesn't give guidance on this at all. for an unknown state.
+
+George: Could a processor go through and determine if there is a loud sound.
+
+Charles: I think it’s possible to pre-scan content for hazards with AI for publishers.
+
+Matt: we don't have a standard for audio hazards too big of an unknown.
+
+AvneeshSingh: Yes thats true EPUB 1.1 no definite way to define. This guide is to interpret the metadata. Little bit of guidance.
+
+Charles: the accessibilitySummary could augment this "Where this SoundHazard occurs".
+
+Matt: This metadata is very vague. maybe something for the editors to dig into.
+
+gpellegrino: 4.8 Accessibility summary
+
+… Free text.
+… Provides a description of the accessibility that complements, but does not duplicate, the other discoverability metadata.
+
+It is a free-form field that allows authors to describe additional information to the accessible properties of the resource.
+
+Due to its nature, no specific processing of the content is required; it is sufficient to extract the text from the metadata and display it to end users.
+… https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#example-an-example-accessibility-summary: An example accessibility summary
+
+Charles: editor note making the examples titles consistent not just "Compact Example" for all the various flavors.
+
+George: 4.7 Conformance
+
+… Conformance info was too complicated. A/AA WCAG EPUB etc. make a real simple statement.
+… EPUB accessibility 1.0 or 1.1 either conforms to the recommended AA, or it conforms to the specification leave out "At the Recommended Level".
+
+gpellegrino: Identifies whether the digital publication meets internationally recognized conformance requirements for accessibility.
+
+Conformance metadata often uses terminology that most people will not understand, and therefore https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#conf-statements should be provided when EPUB accessibility and WCAG levels are identified.
+
+If a publication identifies that there are accessibility problems, the statement should indicate that there are known accessibility limitations. If the publication does not include a conformance claim, the statement should indicate that conformance could not be determined.
+
+In many cases, people will want to know more about the conformance and certification of the publication. The detailed conformance and certification information should be included within the "https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#additional-accessibility-information."
+
+George: Tricky thing. with EAA there are exceptions if there is a small company / undue burden, ONIX will get fields for this. If the publisher is not bound the accessibility requirements what this note covers.
+
+gpellegrino: 4.7.1 Conformance statements
+… The following list explains the meaning of each recommended conformance statement.
+
+This publication meets accepted accessibility standards.
+
+The publication contains a conformance claim that it meets WCAG 2 Level AA, but no evaluator information is provided.
+
+This publication meets minimum accessibility standards.
+
+The publication contains a conformance claim that it meets WCAG 2 Level A, but no evaluator information is provided.
+… see https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#conf-statements for the entire list
+
+gpellegrino: do you all agree with "meets accepted accessibility standards.", "is certified to meet accepted accessibility standards"
+
+Matt: does this get to self-certified the difference between.
+
+George: with you are 3rd party certified then this would be "certified"
+
+Matt: certified one is when there is 3rd party. We need to update those definitions then.
+
+George: I have inserted examples an expandable HTML details then it lists in a compact form each feature of conformance. then I concatenated this all into a paragraph which is more readable then in the AAE as the final example.
+
+https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#example-additional-accessibility-information-shown-as-individual-statements: Additional Accessibility Information shown as individual statements
+
+Bill_Kasdorf: +1 looks useful
+
+https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated#example-unknown-accessibility-conformance: Unknown accessibility conformance
+
+Naomi: We have examples for meets and self-certified, and micro publishers. This file should be one for no info
+
+Mgarrish: CharlesL: how are we going to get the information about a micro-publisher? is that in the summary? seems like it should be in a note because we won't have that information
+
+Charles: where does this information come from about micro publishers not needed about a11y
+
+George: this is now in the new ONIX fields.
+
+gpellegrino: Numbers are correct, this is request for the Federation of European publishers since there may be fines. So it will be important to tell this info to the end user.
+
+Naomi: In addition to pub size, what about book types Children's pictures books.
+
+gpellegrino: we checked this to the exemption, micro enterprise, and others like comics, children's those publications should be done at State of the art not part of the codes.
+
+Charles: we need to make clear that this information can only be displayed if you also have the ONIX feed. could be included in the a11y summary.
+
+Mgarrish: w3c/epub-specs#2569
+
+AvneeshSingh: ONIX it is already there, in EPUB metadata we will see if we can add it.
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues
+
+Topic 2. We will meet again on August 24, 2023:
+
+AvneeshSingh: Editors will have at least one call to improve it before out next meeting.
+
+<mgarrish> w3c/publ-a11y#175
+https://github.com/w3c/publ-a11y/issues/175
+
+Matt: folks to have a look at Publications that don't meet accessibility requirements #2569, and Define EU conformance exemption metadata #175
+
+AvneeshSingh: please provide more feedback.
+… thanks all.
+
+Raw original minutes:
+
+https://www.w3.org/2023/07/13-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on June 22, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, gautier, GeorgeK, gpellegrino, Hadrien, laurab, Makoto, mgarrish, Naomi, Chris, Tzviya
