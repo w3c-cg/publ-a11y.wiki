@@ -1,4 +1,3 @@
-
 ## Minutes of Publishing CG Accessibility TF meeting held on August 24, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, Chris_ED_, gautier, gpellegrino, jamesY, GeorgeK., Madeleine, Naomi_, Tzviya, Ted Van Der
@@ -85,10 +84,10 @@ Topic: Any other business.:
 
 AvneeshSingh: next call 28th of September (because TPAC in the meanwhile).
 
+
 Raw original minutes:
 
 https://www.w3.org/2023/08/24-pcg-a11y-minutes.html
-
 ## Minutes of Publishing CG Accessibility TF meeting held on July 13, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, Bill_Kasdorf, CharlesL, Chris, gautier, George, gpellegrino, jamesY, kersc, mgarrish, Naomi, wendyreid
