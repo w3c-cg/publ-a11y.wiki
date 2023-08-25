@@ -1,3 +1,93 @@
+## Minutes of Publishing CG Accessibility TF meeting held on August 24, 2023, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, Chris_ED_, gautier, gpellegrino, jamesY, GeorgeK., Madeleine, Naomi_, Tzviya, Ted Van Der
+
+Chair: AvneeshSingh
+
+Scribe: gautier, gpellegrino
+
+Meeting minutes:
+
+Topic: Feedback for refactoring the principles document of User experience guide for accessibility metadata.:
+
+AvneeshSingh: we hope to receive more feedback on the rewriting of the display guide.
+
+https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+Ted Van Der Togt: I have a couple of things from KB (library of the Netherlands. I feel it's too much about the info book page, the accessibility journey starts before, Is there a possibility to add guidance about filters and facets? The other think is pure audiobook, I would prefer see them well separated from eBooks’. Also I would like a MARC technic document if some people from the library world could help.
+
+Ted Van Der Togt: I work as a researcher for the KB. We have to do a lot about library services. Some people have met me before as I've been working at Dedicon.
+
+GeorgeK.: We have had people who are working on MARC join us on this call.
+
+AvneeshSingh: yes it's in our goals to have techniques for MARC. But the MARC crosswalk is not finalized yet. It is in review. We intend to add techniques document for MARC.
+
+gpellegrino: the filtering part is very important, but it's still not that simple to establish how to determine a facet. It's difficult to just say it's accessible or not, that's why we stopped there. If you have proposals we will add, them because yes it's strategic.
+
+gautier: the comment from Ted on audio I think is pertinent
+… first section was only about audio
+… we extended it with audio-synchronized
+… but I think it makes sense to move "pure-audio" in the general information
+… (right now we have a placeholder in the document)
+
+AvneeshSingh: yes, we'll work on the general information section
+
+AvneeshSingh: In next revision of EPUB Accessibility we will be addressing the EAA requirement of exemptions. Please see the following PR
+https://github.com/w3c/epub-specs/pull/2571
+
+gpellegrino: for the EAA (European accessibility act), they are exemptions (micro enterprise, dis-appropriate  burden, substantial alteration).
+
+GeorgeK.> Will pure audio books be exempt because of fundamental alteration?
+
+gpellegrino: it's important for publishers to be able to indicate they are not accessible because of legal exemptions. ONIX started to add dedicated codes, the EPUB accessibility metadata had to propose a way. This is the case described in this issue.
+
+Ted Van Der: even if a publisher is exempted, as a library we want to tell the user about accessibility, a simple book could be accessible event if the publisher is exempted. We want to make sure we can tell as much as possible, even in case of exemption. Concerned that making it too easy to claim exemption may lead to less information.
+
+jamesY: I understood that the accessibility has to be reevaluated each 5 years.
+
+gpellegrino: the federation of European publisher's (FEP) also want this metadata for statistics. This information make sense in that way too. the FEP also have a task force about determining exemption limits and understand how they fit publishing business.
+
+AvneeshSingh: looking at James comment, we should open an issue to get more information about it.
+
+gautier: for how the EAA is written it asks every publisher to the best it can to make accessible publications
+… for what Ted told, there are some tools able to infer accessibility metadata (like Readium go toolkit)
+… for sure we have to push publishers to do the best they can
+
+GeorgeK.: A publisher may have an exception, but they should not be exempt from inserting the accessibility metadata.
+
+gautier: we see a lot of eBooks’ in France that are quite good, but have no metadata on accessibility
+… so first step is to remediate metadata
+
+GeorgeK.: we could have a fully accessible metadata + exemption metadata on the same book.
+
+GeorgeK.: accessmodesufficient auditory should be the trigger for audiobooks.
+
+Naomi_: small publishers, it's not only about lack of resources to make accessible books, it's also lack of resources to learn about it. there's a knowledge problem has an important part.
+
+Avneesh: Good discussion. Let us move to the next issue:
+
+Have 3rd Party Certification on Main Accessibility Page #181: https://github.com/w3c/publ-a11y/issues/181
+
+CharlesL: we've been helping publishers make accessible books thru GCA certification. The information of certification should be up in the information section.
+
+gpellegrino: position of LIA is we agree, at least in Italy users trust our work. We think it's important in the front space.
+
+jamesY: I agree as a publisher who has this certification, I want it displayed immediately.
+
+gpellegrino: the choice of displaying stays up to the distributor.
+
+gautier: There are countries where there would not be a 3rd party certification. Publishers would be doing it themselves. If we want to put it in main space, then we should think about companion document to explain what certification is. As there are only two private players on the field today.
+
+Avneesh: Let us have this discussion in the editors’ call, and figure out the text that adds 3rd party certification on the main space and also addresses Gautier’s concerns.
+
+Topic: Any other business.:
+
+AvneeshSingh: next call 28th of September (because TPAC in the meanwhile).
+
+
+Raw original minutes:
+
+https://www.w3.org/2023/08/24-pcg-a11y-minutes.html
 ## Minutes of Publishing CG Accessibility TF meeting held on July 13, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, Bill_Kasdorf, CharlesL, Chris, gautier, George, gpellegrino, jamesY, kersc, mgarrish, Naomi, wendyreid
