@@ -1,4 +1,4 @@
-## Minutes of Publishing CG Accessibility TF meeting held on October 3, 2023, at 15:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on September 28, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, ChrisOliverOttawa, gautier, gpellegrino, Madeleine, mgarrish, Naomi, shadi, GeorgeK, 
 
