@@ -1,3 +1,83 @@
+## Minutes of Publishing CG Accessibility TF meeting held on October 3, 2023, at 15:00 UTC
+
+Present: AvneeshSingh, ChrisOliverOttawa, gautier, gpellegrino, Madeleine, mgarrish, Naomi, shadi, GeorgeK, 
+
+Chair: AvneeshSingh
+
+Scribe: gautier, gpellegrino
+
+Meeting minutes:
+
+Topic: Feedback for refactoring the principles document of User experience guide for accessibility metadata:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+avneesh: Good news is that VitalSource and lia Foundation have stepped up to implement the guidance and provide us feedback for evolving the guide further. Let us hear from them.
+
+(epagine too, in France :) example : https://www.epagine.fr/ebook/9782072935459-le-cas-malaussene-ils-m-ont-menti-daniel-pennac/#targetAccess
+
+gpellegrino: we certify and have a catalog. we started with our designer to rethink. (showing screenshot). we started in month of May. The idea of the designer was to present categories in boxes...
+… each box has heading and icon and explaining of metadata . The guidelines have changed since we started, so we updated the mockup in PowerPoint at this moment. We end up with 9 boxes, one for each key information in the guidelines.
+
+gpellegrino: feedback is that there is a lot of information to display and process. We think about a more concise way. If no information is provided, the box disappear, this visual is the case of all metadata are present. Prerecorded audio box will certainly not appear often...
+… we might see generally 4 or 5 boxes. Our proposal is changing the order to display the information. (showing another visual with only 6 boxes starting by conformance). We also changed the text for conformance. In reading mode we included prerecorded audio information. A tooltip presents the full information...
+… we merged in a new Content Detail box Navigation, Charts and (?)... We also propose simplification of some texts...
+… we added a bullet point for presence of image description to be more explicit (even if already mentioned in reading mode)...
+… to summarize we suggest: new order, box merging and some rewordings...
+
+AvneeshSingh: there are some metadata that must appear even if they are empty, i.e. conformance. We should go to the groups and mark which ones must be always present.
+
+georgesK: agree, we should clarify that point. Also alt text emphasis looks good to me.
+
+gpellegrino: I agree we should define what to do if no metadata is present.
+
+Madeleine: hazards, very few books have hazards, always displaying no or unknown hazard is a question.
+
+gautier: It's fine for me, most of feedbacks is similar of what we received in France
+… I would like to highlight that also a French operator is implementing the guidelines and we'll have a feedback soon
+… we're still waiting for users feedback, but may arrive late for this work
+
+AvneeshSingh: it would be nice to have an example section in the document which shows such implementations.
+
+georgesK: so far we have examples of wording, not of real life implementation. So we might create a new section pointing to implementation samples.
+
+gpellegrino: since we finalized this mockup on PowerPoint we are working on a static html sample.
+
+AvneeshSingh: we have an action item here. How should we discuss that?
+
+gautier: what about timing problem? I would like to get the feedback from Italy on HTML implementation
+… same from France
+… but I know we would like to close the work on this document by the end of this year
+
+georgesK: rick also mentioned he anticipates feedback from students and teachers filtering and searching for files. He was trying to figure out how to do that. He provided me some feedback on conformance section.
+
+AvneeshSingh: let discuss the conformance. We should just say this is certified by and let user understand if it is third party or inhouse.
+
+gautier: for me this is related to the missing part of what is a "certification"
+… I don't think we need a complex spec
+… only some guidelines on what we intended by certification
+… I see that a lot of certifiers will appear right before the European Accessibility Act implementation
+
+AvneeshSingh: good point. it should be a separate document. Here, what can we do to specify the type of certification (inhouse or tier). My opinion is that it is complex to address from our place, should it be left to the market. Let's create a github issue for that.
+
+AvneeshSingh: back to identifying always visible groups of metadata, I suggest we open a github issue.
+
+georgeK: the conformance section has a different structure with an extra heading level. I wonder if it is for being more complex section and it's ok or should I find the way to flatten the structure?
+
+AvneeshSingh: I think it's ok as the section is more complex. We can discuss in the editor's call or open an issue.
+
+AvneeshSingh: ok, we have action items for opening GitHub issues. Gregorio to propose which metadata group should be present even if there is no information provided, Gautier to propose text to highlight that AltText is provided for images and George to propose how self certification and 3rd party certification is presented (ideally we should not say if something is self certified, user should determine it)
+
+Topic: Any other business:
+
+georgeK: rick mentioned that we should change the introduction, even if quick and dirty so the first implementers can figure out better.
+
+AvneeshSingh: Ok, one more action item for editor's call.
+
+Raw original minutes:
+
+https://www.w3.org/2023/09/28-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on August 24, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, Chris_ED_, gautier, gpellegrino, jamesY, GeorgeK., Madeleine, Naomi_, Tzviya, Ted Van Der
