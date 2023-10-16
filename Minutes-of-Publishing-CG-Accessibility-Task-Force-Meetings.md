@@ -68,7 +68,7 @@ JonasLillqvist: displayTransformability can be difficult to understand.
 
 JonasLillqvist: yes, sometimes displayTransformability is used to divide reflowable from fixed layout
 
-<Naomi> This is the a11y-discov-vocab ticket I was referring to: w3c/a11y-discov-vocab#74
+Naomi: This is the a11y-discov-vocab ticket I was referring to: w3c/a11y-discov-vocab#74
 
 Bill: how broadly are you considering displayTransformability?
 
