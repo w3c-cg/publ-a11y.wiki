@@ -1,3 +1,125 @@
+## Minutes of Publishing CG Accessibility TF meeting held on November 28, 2023, at 16:00 UTC
+
+Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, cristina, gautierchomel, George, jgriggs_prh, Madeleine, mgarrish , Miiak , JonasLillqvist
+
+Regrets: Rick, Gregorio.
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL
+
+Meeting minutes:
+
+Topic: Further improvements in principles document:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+Avneesh: we have been making many edits to the document with implementing feedback from multiple people. Any other improvements?
+
+George: will add the word "claims to meet" instead of just "meets xyz" in the Conformance section.
+
+Charles: agrees.
+
+Charles: I have multiple editorial issues, but was thinking MathML should be called out in the Charts Graphs and Formula section.
+
+Avneesh: if you have more feedback please include it in GitHub.
+
+Topic: What approach should we use for techniques documents?
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/217
+
+Avneesh: we need to start working on the techniques document as the Principals document is getting close to being finalized.
+
+… there are two ways: XLST provides advantage that implementers can just use it, or the other approach is to use Pseudo code. It makes it more readable and you can create multiple implementations in Java, XLST, java script etc. How should we proceed?
+
+George: do you know if Gregorio made the pseudo code from the Xslt file himself.
+
+JonasLillqvist: I comment on the issue in favor of pseudo code. programming language agnostic.
+
+gautierchomel: Last version of the techniques I don't see any pseudo code. I am not sure. We need to written form of what we want. This is what we should first offer.
+… Then we can include examples, but we need to make sure we don't get overloaded. I think 2 voted for pseudo code.
+… I still like XLST, we could have an implementation section.
+… , showing what triggers in the example one XLST doing everything in the document. could be beneficial.
+
+Madeleine: No code just examples of the metadata itself. We may need to check multiple sources of metadata so implementation examples ie. schema.org and ONIX, and could be MARC. We will need multiple XLST for each of these implementations.
+… pseudo code is more readable and what others have said but coders would love the XLST which they can just then grab and use. can this group maintain this and make sure it is bug free. Do we have the capacity to do this? If we have to prioritize one I would go with pseudo code.
+… XSLT should be a stretch goal.
+
+Avneesh: maintenance can be a big challenge. To summarize, Pseudo code is first preference but XSLT could be an advantage and could maybe use XSLT to create the pseudo code via ChatGPT potentially.
+
+Topic: Approach for supporting localization of descriptive sentences which retailers and distributors will display:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/190
+
+George: We have many strings that explain the accessibility of the document. That are generated from the metadata. We are trying to get it right in English. The meaning of these different strings, we need more than a translation. We must have it localized that the meaning is equivalent not just the translation. We would like to make these translations available to everyone to reduce duplication, but we don't want to say its an official translation but just a suggestion, and others may want to contribute to localization. May end up with multiple for any given language. So we need to get the strings defined in English and then set up a mechanism to gather other language conversions.
+
+Avneesh: table of multiple translations is not practical. We were thinking of a repository and set up a control system maintained by volunteers. Community groups can review and approve / modify these before it gets included in the repository.
+
+George: Rick has offered to translate into 37 different languages.
+
+gautierchomel: 2 aspects: maintaining a list, not sure if we can be the judge of one over another.
+… , asking for volunteer providing the translation, is it from one organization or done via a project like we have done in France.
+… , have a table of translations we can see if it has been done from a company vs. an organization, so we don't make judgements.
+… , first guide asking for feedback, which we have done in France, organizing workshops getting the feedback. What we got a true understanding from all the actors.
+… , we now have an implementation in France,
+
+Madeleine: if we are approving translations wouldn't we need an expert in that language? So Gautier's approach will be more scalable by providing who did the translation.
+
+George: I agree. W3C has a formal process for WG's this is a Community Group, we don't have the resources / language expertise. Identifying the organization they did it and process they used will help people to decide if they want to use the translations.
+… , Rick might say this was done by VitalSource and had localization experts do the translation. English should be used and go from that to another language always. that would be the recommended process.
+
+Miiak: I agree, as a speaker of a European language
+… , some of these languages may be hard to find. Complicated to get organization for smaller languages.
+… , I have seen many translations into my language have multiple errors.
+… , We can help with the Finnish language
+
+Avneesh: Thanks, we will finalize the process in the next Editors call.
+
+Topic: Please comment on issue on search and filtering. We will discuss it thoroughly in our December call:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/196
+
+Avneesh: this is important, having guidance on filtering and discovery. Filters are dependent on the audience. We are trying to find out some least common denominators, and can expand for specific audiences.
+… , looking pretty complex, we can discuss today if anyone has some ideas.
+… , otherwise we can defer to Dec 14th.
+
+George: Would a library / retailer provide a prepopulated type of search? Or if I did a google search of accessible books in EPUB format what would I get. Unclear how this will work. But love the idea of finding accessible books.
+
+gautierchomel: you can search for a word, but list of books. searching for "moby" then get a list of facets, then you can filter on "EPUB" to reduce the list then can further reduce with other facets like supports non-visual reading.
+
+Avneesh: is the filtering criteria is prepopulated.
+
+gautierchomel: the facets are pre-populated.
+… , you may have 100 facets, but this could be unwieldly.
+
+<gautierchomel> q§
+
+cristina: What do you mean about filtering. I am not sure how easy this will be. Advance search could be very different depending on the bookstore etc.
+… , will there be some kind of search for all math books that are accessible?
+
+Avneesh: Yes that is what we are trying to solve.
+
+Gautierchomel: w3c/publ-a11y#196
+
+Madeleine: I think we need to say something about filtering, and encourage sites to do filtering, every site does filter differently
+… , current thought minimum filtering that is needed the most then expand. not all sites will have an accessible math filter. Some facets might not appear depending on the site and their audience.
+… , I am in favor of a minimum filtering set then expand.
+… , helpful to know what the minimum is is needed would be helpful.
+
+AvneeshSingh: Madeleine, it would be great to have your comments on minimum set.
+
+Madeleine: Sure I will think about that.
+
+George: if you can add a comment, this would be great.
+
+Avneesh: Any other business? 
+
+Avneesh: Thanks everyone. Next call is on Dec 14th, last call of the year.
+
+Original raw minutes:
+
+https://www.w3.org/2023/11/30-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on October 26, 2023, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, gautier, George, jgriggs, Madeleine, Naomi, rickj, Chris_EDI, Bill_Kasdorf, Gregorio.
