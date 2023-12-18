@@ -1,3 +1,167 @@
+## Minutes of Publishing CG Accessibility TF meeting held on December 12, 2023, at 16:00 UTC
+
+Present: AvneeshSingh, CharlesL1, ChrisOliverOttawa, gautier, George, gpellegrino, Hadrien, mgarrish, Naomi, miiak, JonasLillqvist.
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL1
+
+Meeting minutes
+
+Topic: Further editorial changes done in the principles document of User experience guide for accessibility metadata. (For information purpose) 
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+AvneeshSingh: Editorial changes to principles Doc. Charles added some editorial improvements in a PR.
+… for any other improvements please open an issue.
+
+Chris: there is a closed group, ask permission to post a draft.
+
+AvneeshSingh: Comments are welcome.
+
+Topic: Approach for techniques documents and localization:
+
+AvneeshSingh: Here are two relevant links
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/217
+ 
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/190
+
+AvneeshSingh: , for techniques we discussed using pseudo code vs XSLT in previous call, and group members pointed out that Pseudo code is more understandable, and we should try to make it understandable for people who are not developers. In editor’s call we discussed the feedback further and decided that we should make it even simpler by using plain English statements for explaining the decision tree. Gregorio has given a pull request for ONIX techniques to provide an example. If we have time and resources we will also provide XSLT for developers to use, but primary deliverable will be these plain English statements for techniques.
+
+Gpellegrino: https://raw.githack.com/w3c/publ-a11y/gregorio-updates/UX-Guide-Metadata/draft/techniques/onix-metadata/index.html#visual-adjustments
+
+Avneesh: Let us talk about Localization process. The localization should be from English reference sentences. In version 1.0 of principles document we provided terms, but now we are providing descriptive sentences for explaining accessibility metadata in the publications. The retailers can use these descriptive sentences. the localization should use these descriptive text in English as reference. For example, there should be English   to French, English  to Italian localization, instead of going from French to Italian. We should have a separate repository for localizations, where we should also highlight the individual, company, organization, or group which has done the localization, so end users can make decision for how trustworthy the localization is.… , v1 well defined English terms and the localization of 
+these terms. But in this version we are providing descriptive text, which is non-exhaustive list of sentences. Coming up with a huge list with all permutations is not feasible. So, the reference sentences in English will be a non-exhaustive list. We would like to extract this list of descriptive sentences while we work on the techniques, because these sentences are likely to change while working on techniques. This is the plan.
+
+George: we want to identify in this repo template who has submitted the work, description of how it was developed, governmental group, or whatever process, the language that is used and expect each entry would get an ID to be referenced. so when they produce their Italian version and LIA worked say with 10 people, and it is in Italian, and the ID of that Entry in English Version produced.
+… , always has an ID that can be referenced.
+
+Charles: +1
+
+JonasLillqvist: +1
+
+Miiak: +1
+
+Topic: We are converging on the approach for Search and filtering:
+
+AvneeshSingh:  https://github.com/w3c/publ-a11y/issues/196#issuecomment-1843300918
+
+AvneeshSingh: It looks like we are settling on the last post of Rick Johnson on this issue. It is saying that we should have two sets, one is  minimum   set which everyone should display, and other is extended metadata, which is adapted according to your users. 
+
+Minimum set includes supports visual adjustments, non visual reading and show publications with any metadata reported. the extended set includes support for MathML, extended descriptions etc. 
+Let us go step wise. First proposal is if all of us are fine with presenting two sets, minimum set and the extended set of metadata? Please do +1, 0 or -1 for this proposal.
+
+JonasLillqvist: +1
+
+Miiak: +1
+
+AvneeshSingh:  approved.
+
+RESOLUTION: Using the Minimum / Extended Metadata for Filtering
+
+Avneesh: Next step is to discuss if we are OK with the three pieces proposed in the minimum set?
+
+gautierchomel: Minimum set - 3 metadata (discovery of any accessibility metadata provided. one search option any title with accessibility metadata. main information ways to read: search titles non-visual reading, and visual adjustment. Any title with a11y metadata, nonvisual and visual adjustments are the 3 main metadata set.
+
+AvneeshSingh: What about Conformance? Should it be added if your local legislation need it?
+
+gautierchomel: this is currently in the extended set. this can become mandatory depending on the regional requirements.
+
+George: is conformance going to be required for EAA?
+
+gautierchomel: from French authorities, currently just require the accessibility metadata
+
+George: any implementer can always display / filter on any of the metadata.
+
+gautierchomel: there can be 50/60 items to search by, but if we just elements about minimizing other facets. we want to have a min set that should be implemented everywhere.
+
+Charles: wasn't there a requirement for 3rd party certification for conformance?
+
+gautierchomel: not to my knowledge, the legalization can always change so it’s not up to us.
+
+AvneeshSingh: there is CMARK for the products, and EPUBs are in the services.
+
+… , maybe Gregorio can send out an email to us if this is not the case.
+
+JonasLillqvist: discovery of all titles with accessibility metadata, what about accessibility Feature "unknown" or "none"
+
+AvneeshSingh: We can add a note to this.
+
+Hadrien: for this filtering capability if we push for more a11y metadata there is a lot of volume with TOC, page navigation. There may be 1/2 of this in a very large number of books, does this defeat the goal of this? is it useful if we know if a publication has a TOC and that is all?
+
+AvneeshSingh: Good question, any thoughts?
+
+George: I know Internet Archive only has 1 entry with a TOC
+
+Hadrien: OVER 90% have a TOC.
+… , TOC 92% actual numbers, Print Pagination 15%
+… , lot of books with just those two and nothing else.
+
+George: when a11y metadata is unknown that there is only TOC for accessibility that a11y metadata is absent?
+
+gautierchomel: not a lot of folks will document unknown or none. but through inferences we could get minimum set, but should that be displayed? We don't have the ability to say documented vs. inferred. could get it from ONIX few publishers are not capable, could extract the metadata from the OPF or inferred by looking inside the book.
+
+AvneeshSingh: Inferred is out of scope at this stage.
+
+gautierchomel: we must address this in the future. this document is not only for Europe.
+… , EAA this will increase these facets as accessibility metadata will be required in 1-3 years this will grow due to the new legislation. It will be great when we need to revisit this since all the books in Europe have this metadata.
+
+Hadrien: aside from what the filter returns what is missing is expression of the need.
+… , ex. I need publication which supports non-visual reading or enlarge the font size.
+… , the need for any accessibility at all -expression of need, maybe smaller subset.
+
+JonasLillqvist: I think Hadrien has a point. but only the min set of 3 that are displayed I am not sure it will be useful to find / filter on the first facet.
+
+Charles: used in conjunction with other filters to reduce the list size.
+
+gautierchomel: I understand this better now.
+
+gautierchomel: , stick with 2 minimum facets and add a note about accessibility metadata include it with which context may be interesting.
+
+AvneeshSingh: proposed: minimum set of accessibility metadata should include Titles that support non visual reading and Titles that support visual adjustments.
+
+JonasLillqvist: +1
+
+Hadrien: +1
+
+Charles_l1: +1
+
+Miiak: +1
+
++1 George
+
+AvneeshSingh: resolved
+
+gautierchomel: Discovery of a title where very view titles have any accessibility metadata to find them. we hope that vast majority with accessibility metadata it won't be very useful.
+… , could result in a false positive.
+… , complex to achieve you can't say any ONIX 196 code is present then we assume we have accessibility metadata. I am pretty sure achieving a facet to view 40 + metadata properties.
+
+AvneeshSingh: we will bring this to the editors call.
+
+Hadrien: In our case, AccessMode Sufficient for auditory the entire text is pre-recorded audio. this is interesting there is a very large group of users where this would be very useful.
+… , having entire publication as audio.
+
+AvneeshSingh: the decision here is not carved in stone, we can revisit any of this in the future. I like your point it is very important.
+… , prerecorded is a very strong use-case is this for all parts of the world or not is the question. Let us focus on approach for Extended set of metadata. We should provide 4-5 examples for different kinds of user segments.
+… , we can do this in an incremental way. A continuous process.
+
+AvneeshSingh: Any objections?
+
+RESOLVED
+
+Topic: Any other business.
+
+George: Acknowledgments are incomplete. I suggest multiple people should be added. Folks can send your names for Acknowledgments.
+
+AvneeshSingh:  Please send to kerscher@montana.com
+
+AvneeshSingh: Thanks everyone and Happy Holidays. We will meet again on January 11, 2024.
+
+Raw original minutes:
+
+https://www.w3.org/2023/12/14-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on November 30, 2023, at 16:00 UTC
 
 Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, cristina, gautierchomel, George, jgriggs_prh, Madeleine, mgarrish , Miiak , JonasLillqvist
