@@ -1,3 +1,71 @@
+## Minutes of Publishing CG Accessibility TF meeting held on January 11, 2024, at 16:00 UTC
+
+
+Present: AvneeshSingh, Bill_Kasdorf, CharlesL, ChrisOliverOttawa, gautierchomel, George, gpellegrino, Naomi, rickj_, Romain
+
+Regrets: Chris Saynor
+
+Chair: AvneeshSingh
+
+Scribe: gautier.chomel
+
+Meeting minutes
+
+Topic 1. Further editorial changes done in the principles document of User experience guide for 
+accessibility metadata. (For information purpose
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+AvneeshSingh: reviews and comments on the principle document are welcome. Editors are still doing some fine tuning here, no major changes.
+
+Topic 2. Editors are making progress on techniques.:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/pull/223
+
+AvneeshSingh: we have a proposal for the techniques documents.
+
+gpellegrino: before the end of year break we agreed to use a pseudo code approach. I made some proposals in the ONIX techniques document on how to present the instructions. Among editors we agreed with a syntax (IF, AND etc.). We are searching for the best HTML markup to provide a nice reading experience in visual and non-visual reading. We are near to a good result but still need some tweaks. As soon as we are ready we'll make a proposal.
+
+George: we are also trying to maintain a common approach for both ONIX and Schema techniques.
+
+Topic 3. Discussion on localization workflow.
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/190
+
+AvneeshSingh: we need to discuss how to make it practically work, where is the folder for localization, what is the workflow for volunteers. Gautier, would you like to brief the discussion happening on the issue.
+
+gautierchomel: three question : where do we store the localizations, in which format and which workflow (pull request or help from a service like Transifex or git localizations)?
+
+George: English is the main source. We should have it in the main repo. Then PR can be proposed by anyone with a GitHub account. We should not judge the quality of the proposed vocabulary.
+
+rickj_: we first need the canonical set.
+
+romain: in epubcheck we use transifex service, it provides an UI to people translating. All strings are stored in properties files java specific format which is synchronized by transifex. The service also synchronized back to GitHub. Different similar services exists and most may have free service for open source projects. There are details to check but it's very simple for the user.
+
+Romain: https://help.transifex.com/en/collections/3519116-file-formats
+
+romain: some tools may propose custom language codes allowing for variants of one language
+
+George: may we imagine having different localizations of the same language for different segments of users?
+
+rickj_: may happen. It is possible that we use little different sentences for higher ed, than others.
+
+rickj_: we can start by creating the structure (the canonical file)
+
+rickj_: FWIW - we do everything in UTF-8 no BOM
+
+CharlesL1: using a tool will also help to avoid encoding errors and language codes classification.
+
+Romain: as for Weblate, here the supported input formats: https://docs.weblate.org/en/latest/formats.html
+
+AvneeshSingh: gautier will share a JSON file with the editors and in the issue tracker..
+
+AvneeshSingh: let the discussion follow in the same issue w3c/publ-a11y#190
+
+Raw original minutes:
+
+https://www.w3.org/2024/01/11-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on December 12, 2023, at 16:00 UTC
 
 Present: AvneeshSingh, CharlesL1, ChrisOliverOttawa, gautier, George, gpellegrino, Hadrien, mgarrish, Naomi, miiak, JonasLillqvist.
