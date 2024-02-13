@@ -1,4 +1,4 @@
-## Minutes of Publishing CG Accessibility TF meeting held on February 13, 2024, at 16:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on February 8, 2024, at 16:00 UTC
 
 Present: AvneeshSingh, Bill_Kasdorf, CharlesL, ChrisOliverOttawa, gautierchomel, gpellegrino, Hadrien, Naomi, rickj, wendyreid, GeorgeK
 
