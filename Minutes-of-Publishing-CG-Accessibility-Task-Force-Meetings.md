@@ -1,4 +1,117 @@
-## Minutes of Publishing CG Accessibility TF meeting held on March 14, 2024, at 16:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on March 28, 2024, at 15:00 UTC
+
+Present: AvneeshSingh, Bill_Kasdorf1, ChrisOliverOttawa, gautierchomel, George, gpellegrino, Hadrien, Madeleine, CharlesL, Chris_ED
+
+Chair: AvneeshSingh
+
+Scribe: gpellegrino
+
+Meeting minutes:
+
+Topic: Review of in-progress techniques documents:
+
+AvneeshSingh: we had a lot of merges in the last week
+
+George: I worked in the principles document, based on Madeleine comments
+
+Gautier.chomel: https://www.w3.org/WAI/EO/wiki/Minute_Taking_Tips
+
+George: do I have to add unknown for all principles?
+
+gpellegrino: no
+
+AvneeshSingh: if there is no metadata for hazards I think it is better to hide it in display.
+
+George: if there is the information it will be explicit
+
+Topic: Proposal for ONIX technique for Charts, diagrams, and formulas:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/pull/257
+
+Chris_ED: the proposal we check if there are charts or diagrams in the publication
+
+Gautier.chomel: https://rawcdn.githack.com/w3c/publ-a11y/1abe0943cbc2bbfe3d35c88b90f0125f383336dc/UX-Guide-Metadata/draft/techniques/onix-metadata/index.html
+
+Chris_ED: I also check if there are Math formulas and chemistry formulas
+… if some of these are present I check if there are alternatives (extended or data)
+… if formulas are present I checked if they are in accessible formats
+
+gpellegrino: we have the last instruction for telling when there is a formulas or chart or chem, but not the accessible way to express it
+… is it ok for you?
+
+Madeleine: yes, I think it is ok to have all them together at the end
+
+Chris_ED: I think it is the most used way in ONIX
+
+gpellegrino: the statements we check if there are formulas and if they are accessible
+… maybe there is no need to double check if there are formulas in the EPUB
+
+Chris_ED: in ONIX we have a way to say that chem can be expressed both in ChemML and MathML
+… we are developing a validator for checking that if you say that you have accessible formulas, you also have to say that you have formulas in EPUB
+
+Madeleine: yes, maybe we may have some records saying that there are accessible formulas, without saying that there are formulas at all
+… so maybe as Chris suggested we may change the first four instructions to check only for presence of accessibility metadata
+
+AvneeshSingh: I would prefer the simplified version
+
+George: I'm afraid that publishers think they have to do extra work for accessible math (apart from MathML)
+
+Chris_ED: "accessible math" is displayed only if we have MathML or LaTeX
+
+AvneeshSingh: I'm aware of ChemML ... never seen it used for accessibility.
+
+Chris_ED: Yes, we have it, but not used
+… a lot by publishers
+
+gpellegrino: I'll update the PR
+
+Topic: Any other business:
+
+AvneeshSingh: I think some developments happened in IFLA?
+
+ChrisOliverOttawa: It started as an initiative last summer
+… the idea is to have the whole library community onboard
+… libraries would like to leverage on the work done in the W3C
+… in the libraries we have to manage born accessible, remediated, printed books
+… so we had the idea to start a network within IFLA
+… it should be approved in April
+… there is already a lot of interest, with over 60 people
+… a lot of them have IFLA affiliations, but 30% of them are from the disabilities associations
+… Gregorio joined the network
+… we're creating working groups, there will be a crosswalk working group
+… 4 working groups: general principles, mapping and crosswalk groups (to reuse metadata), best practices and display, vocabulary
+… for sure the work done within W3C (mapping, display guidelines) would be a starting point for our work
+
+AvneeshSingh: I think that having a sync between our principles document and the IFLA one is important
+
+gpellegrino: I think the scope of the two documents are slightly different
+
+ChrisOliverOttawa: right, it's more high level, also political, but for sure having a sync is important
+
+ChrisOliverOttawa: we have representative from different stakeholders, normally when we publish document than it is reviewed by people from all over the world
+
+who is interested can join the Basecamp group
+
+AvneeshSingh: you have done a great work with the MARC crosswalk. Will you start with that?
+
+ChrisOliverOttawa: we'll use that as a starting point, we'll also have people form UNIMARC
+
+Bill_Kasdorf1: at the end of your work, will this implementation be on the side of libraries or of vendors?
+
+ChrisOliverOttawa: the work should push this idea: if the accessibility metadata is stored, then they should be displayed
+
+we have two use cases: metadata from publishers and local metadata for remediated files
+
+Bill_Kasdorf1: I'm going to work on an NISO WG for defining metadata about remediation
+… we'll use what is already available, so not to reinvent the wheel
+
+AvneeshSingh: the important thing is to be in-sync.
+
+Raw original minutes:
+
+https://www.w3.org/2024/03/28-pcg-a11y-minutes.html
+
+## Minutes of Publishing CG Accessibility TF meeting held on March 14, 2024, at 15:00 UTC
 
 Present: AvneeshSingh, Bill_Kasdorf, CharlesL, ChrisOliverOttawa, George, Hadrien, Madeleine, naomi, MattGarrish
 
