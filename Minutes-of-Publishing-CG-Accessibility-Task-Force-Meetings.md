@@ -1,3 +1,75 @@
+## Minutes of Publishing CG Accessibility TF meeting held on May 9, 2024, at 15:00 UTC
+
+Present: AvneeshSingh, Bill_Kasdorf, ChrisOliverOttawa, gautierchomel, GeorgeK, gpellegrino, Madeleine, rickj, Chris
+
+Chair: AvneeshSingh
+
+Scribe: gautier.chomel
+
+Meeting minutes
+
+Topic: How to facilitate discussions for helping implementors?
+
+AvneeshSingh: we start with agenda 3. How to facilitate discussions for helping implementors? as rick has to leave later.
+
+AvneeshSingh: do we want to take time to discuss with implementers? Out of these call.
+
+AvneeshSingh: what is the best way forward to monitor and help implementors.
+
+gautierchomel: in France, one implemented for book shops, one is to do it by September (that covers bookshop portals). Libraries we have no date yet.
+
+rickj: As implementers we may want to discuss during this meeting, with all of you. Maybe the process is to clearly schedule agenda items. I would prefer to avoid to have separate meetings.
+
+AvneeshSingh: OK. The implementors should open GitHub issues or send an email. Then we will figure out which of the questions should be discussed in this broader group meetings and which can be taken in editors’ meetings.
+
+Rickj: +1
+
+GeorgeK: How to convey this information to implementers.
+
+AvneeshSingh: I can send an email to Publishing CG. But, for the implementors who are not in Publishing CG, we need to rely on our contacts to reach out to them.
+
+Gpellegrino: +1 to George: make a call for implementers
+
+gpellegrino: we can create an issue to ask for feedback so we can have a list of implementers and questions. Still they can create a new issue, but we can have a main issue to track things.
+
+gautierchomel: we'll probably diversify feedback collection, including information webinars when the documents are publics and direct contacts.
+
+Topic: Further updates to the principles document for issue #262
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+GeorgeK: this are clarifications for cases where an implementer want to always display something for all information and other edge cases related to unknown values because metadata are missing.
+
+GeorgeK: I think we can still do things a bit better for Hazards. the rest in in good shape.
+
+rickj: what if we have claims being made in key information, but not sufficient metadata to be sure (example, some claims about navigation but not sufficient to be sure of the statement).
+
+rickj: I will write it up as an issue so we can discuss.
+
+Topic: Review of in-progress techniques documents
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/techniques/onix-metadata/index.html
+
+gautierchomel: the Navigation (4.5) is now published. Chris is working on Additional accessibility information and we keep Conformance for the end.
+
+Chris: I am note sure about the level of detail to inform for additional information.
+
+Rickj: I have to leave the call. Thank you for adjusting the agenda to accommodate my schedule.
+
+
+Chris: I'll create an issue for that so we can discuss and have a feedback from the group.
+
+GeorgeK: do we envision we can remove the less important, non used or implemented?
+
+AvneeshSingh: We need further feedback to achieve it. The accessibility metadata that we felt is important is already placed in their respective categories.
+
+AvneeshSingh:We have covered all the agenda items, let's continue discussions and work thru the GitHub.
+
+Raw original minutes:
+
+https://www.w3.org/2024/05/09-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on April 25, 2024, at 15:00 UTC
 
 
