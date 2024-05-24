@@ -143,7 +143,7 @@ AvneeshSingh: you can do a PR George that is fine. we can update issue tracker
 
 Topic: Issue#265: Clarifying the term "pagelist" for end users
 
-AvneeshSingh: [https://github.com/w3c/publ-a11y/issues/26](https://github.com/w3c/publ-a11y/issues/266)5
+AvneeshSingh: [https://github.com/w3c/publ-a11y/issues/265](https://github.com/w3c/publ-a11y/issues/265)
 
 gpellegrino: PageList is the technical element in EPUB to the print page number. but PageList might not be understandable by end users. the effect of the page list "goto print page" as suggested by Matt, Reference to print pages by Gautier, and others as suggested in the issue.
 
