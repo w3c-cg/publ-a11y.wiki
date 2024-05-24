@@ -1,3 +1,177 @@
+## Minutes of Publishing CG Accessibility TF meeting held on May 23, 2024, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, gautierchomel, George, gpellegrino, Hadrien, Simon_Mellins, ccarr, JonasLillqvist, James_Y
+
+Regrets: Madeleine, Chris, Christine.
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL
+
+Meeting minutes:
+
+Topic: Further updates to the principles document for issue #271:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+George: annotation appears a couple times "Ruby" should be Markup.
+… should lang of document be en-us?
+… MS word suggests a dozen edits, commas etc.
+… will make those edits after this call.
+… took out repeated section in Conformance.
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/271
+
+George: , unknown examples added, and metadata not present.
+
+… pending question about 3rd example publisher would want this info about exemption to a11y.
+
+Avneesh: Gautier has an outstanding action item to talk to publishers about this issue.
+
+gautierchomel: I think we should put en-us for the language. Should ask Ivan. as most documents are just "en"
+
+Avneesh: we can ask Matt
+
+George: problem with using "annotations" does the book contains annotations in the text. we don’t' want to refer to those like "Annotations - Alice in Wonderland" we are not talking about that. Ruby Markup is just as clear as Ruby Annotations.
+
+Avneesh: Any Japanese colleagues on the call? Maybe Ruby-Annotations perhaps is more widely known?
+
+Gregorio: Discoverability Metadata has schema.org and in the crosswalk.
+… Full Ruby Annotations is the term. From the other documentation.
+
+4.2.7.1 fullRubyAnnotationsIndicates that ruby annotations [JLreq] are attached to every CJK ideographic character in the content. Ruby annotations are used as pronunciation guides for the logographic characters for languages like Chinese or Japanese. They make difficult CJK ideographic characters more accessible. If some but not all CJK ideographic characters have ruby annotations, use the rubyAnnotations value.
+
+George: should I do Ruby-Annotations to link it together?
+
+Avneesh: I think that could help.
+
+Topic: Review of further progress in techniques documents:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/techniques/onix-metadata/index.html
+
+gpellegrino: there are no huge updates on ONIX side, small fixes, solving issues raised.
+… conformance section is PR we have a draft we are refining as it is complex. and additional accessibility Info with help from Chris. which metadata should go in this section and all metadata is present in our techniques.
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/techniques/epub-metadata/index.html
+
+Charles: In EPUB metadata, mirroring the ONIX techniques just a couple steps behind.
+
+George: Chem on Image then chemical formula is displayed on image to make accessible, alt text , long description
+… if it is MathML markup and chemistry then they wouldn't have chemOnImage
+
+Charles: We don’t yet have that there is Chemistry defined using MathML in the EPUB Schema.org metadata.
+
+George: Is this an issue for that community group?
+
+Avneesh: Yes, please file that with the Vocabulary group.
+
+George: Ok I will do that.
+
+Topic: Issue #269 : Additional accessibility information - level of detail in Display Techniques:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/269
+
+gpellegrino: in this section this is a catchall for all metadata not previously represented. Chris is starting this work to find what is missing.
+… question is: How much we want to go into detail. How much is this metadata used in publishing? should we substructure this section or just list them?
+… Chris proposed some structure
+
+gpellegrino: would be nice to know about tactile Graphic, TactileObject etc. since meaningful metadata should be present in the other sections.
+
+Charles: the new EBraille format for braille format will be using that metadata.
+
+AvneeshSingh: EBraille will be used by libraries serving people with print disabilities, at least for now.
+
+gautierchomel: we should not over engineer this, but we have to keep in mind more specific info will be needed. France National Library to have all the born accessible EBooks and collection for copyright exemption. There will be need to extend this work. Stick to what is on the display guide with short list of additional metadata.
+… not specific to a specialized collection.
+
+Avneesh: could be a huge list if we keep everything that is in ONIX
+… could add a few examples for each section, not the entire list.
+
+George: some of the ONIX codes are embossed braille / paper Braille. Should we put a note in the principals that some additional metadata described below are libraries serving people with alternative content and those context but don't expect to be used in mainstream distribution?
+
+Avneesh: proposed a generic note if there is metadata is needed for your specific audience then you can add this, but it would be up to the implementer to determine what is important for their customers.
+
+gpellegrino: not for special edition and not for paper books, we need to keep this in mind. I think we already wrote something in the introduction, so it should not be needed in the additional metadata section
+
+Avneesh: we can provide updates in this Issue since Chris is not in the call. to keep it simple and let the implementers figure out what is needed for their audiences.
+
+Topic: Issue #266: Clarifying the term "structured navigation" for end users
+
+AvneeshSingh https://github.com/w3c/publ-a11y/issues/266
+
+gpellegrino: two issues: structured Navigation that is not a great term for non-technical users. what would be a better term? to navigate through semantic elements.
+… Matt suggested navigate by Headings, and Avneesh added, pages, lists, figures etc.
+… Others have added additional suggestions in that issue.
+
+George: Structured navigation is it clear "book Navigation?"
+
+gautierchomel: structure as a sighted user does not mean anything. how assistive technology will interpret the book and allow for logical flow.
+… like saying for a paper book that the pages are in the normal order. so we should try to define this concept.
+
+gautierchomel: book will be correctly interpreted by a Reading system.
+
+gpellegrino: correct reading order is a separate feature.
+
+ccarr: Structural Navigation is that the same term in ONIX or are they using "structured" it’s the same term
+
+JonasLillqvist: https://ns.editeur.org/onix/en/196/29
+
+JonasLillqvist: Next Previous Structural navigation
+
+ccarr: structural navigation was chosen as it is the most broad.
+
+AvneeshSingh: so we should leave it as it is.
+
+George: maybe change to "Structural" not "Structured"
+
+gpellegrino: Examples should be given, by headings, pages, etc.
+
+George: Book navigation by book constructs, table of contents, we don't know how often we get list of tables, figures.
+
+gautierchomel: action is performable, by a screen reader.
+
+AvneeshSingh: not only defined by screen readers, read-aloud
+
+gautierchomel: user agent is the correct term but not understandable by average user.
+… book element can be identified and accessed by AT or RS.
+
+AvneeshSingh: We should be careful about AT / reading system  features and the capabilities enabled by the content, we can wordsmith in editors call.
+
+George: Should I give a PR and we can refine it there?
+
+AvneeshSingh: you can do a PR George that is fine. we can update issue tracker
+
+Topic: Issue#265: Clarifying the term "pagelist" for end users
+
+AvneeshSingh: [https://github.com/w3c/publ-a11y/issues/26](https://github.com/w3c/publ-a11y/issues/266)5
+
+gpellegrino: PageList is the technical element in EPUB to the print page number. but PageList might not be understandable by end users. the effect of the page list "goto print page" as suggested by Matt, Reference to print pages by Gautier, and others as suggested in the issue.
+
+George: page list enables goto page. but is also a link to that spot. it is content.
+… it is exposed by the reading system. so goto print page number.
+
+James: I would say goto page number because it may be virtual.
+… A page list enables users to coordinate their reading with a statically paginated version."
+… we do have pagebreakMarkers as an accessibility feature already
+
+George: I think "Go To Page" is the key point here.
+
+gpellegrino: saying only page navigation is not enough. You have pages and you go from one to the other. the actual issue here is synchronization is a substitute of the print version. we need to provide this information.
+
+JonasLillqvist: string used in the techniques Navigation by ... feature for this is page list. my suggestion was to use maybe "static page numbers" or page numbers. so we get the navigation and page numbers and should be understandable.
+
+AvneeshSingh: issue with pages two kind of pages, the reading system will show "screens" as pages only page navigation or goto page is ambiguous are we referring to page makers or screens.
+
+George: we don't have navigation by screens, only by page list virtual or print book synchronized. that is what the content provides.
+… Term I got Enables navigation by page numbers.
+
+AvneeshSingh: any downside?
+
+Charles: works for me.
+
+AvneeshSingh: provide this term in the issue tracker. we can wait for comments. people like "Page Numbers" so this looks good. 
+
+AvneeshSingh: Thank you everyone. Let us meet in 2nd week of June, June 13.
 ## Minutes of Publishing CG Accessibility TF meeting held on May 9, 2024, at 15:00 UTC
 
 Present: AvneeshSingh, Bill_Kasdorf, ChrisOliverOttawa, gautierchomel, GeorgeK, gpellegrino, Madeleine, rickj, Chris
