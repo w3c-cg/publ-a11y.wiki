@@ -1,3 +1,102 @@
+## Minutes of Publishing CG Accessibility TF meeting held on August 22, 2024, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, Chris_edit, ChrisOliverOttawa, gpellegrino, Madeleine, rickj, SimonM, Graham, Hadrien, MiiaK, 
+
+Regrets: Gautier, George
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL
+
+Meeting minutes:
+
+Topic 1. Approval for releasing the first public working draft:
+
+AvneeshSingh: ready to publish our first public working draft. We need feedback on the EAA exceptions etc.
+
+AvneeshSingh: Principles: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+AvneeshSingh: ONIX metadata techniques: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/techniques/onix-metadata/index.html
+
+AvneeshSingh: EPUB metadata techniques: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/techniques/epub-metadata/index.html
+
+AvneeshSingh: want to propose publishing these as First public working draft.
+
+rickj: is the crosswalk also being published?
+
+AvneeshSingh: that is not the responsible of this group but we can request it as they are part of this group :)
+
+AvneeshSingh: proposed: publish first working draft of the above three documents for user experience guide for accessibility metadata
+
+Gpellegrino: +100
+
+Rickj: +1
+
+Madeleine: +1
+
+CharlesL: +1
+
+Chris_edit: +1
+
+Hadrien: +1
+
+MiiaK: +1
+
+Rick: there were some issues with synchronizing the principles & techniques.
+
+AvneeshSingh: I think we should have this done as part of this larger review process.
+
+gpellegrino: We are taking on this work on strong synchronization. We set up a spreadsheet to cross check between the principals, techniques, and JSON for translation.
+
+AvneeshSingh: resolved
+
+AvneeshSingh: Congratulations everyone! For all your participation and contributions, huge improvement from the original version.
+
+Topic 2. "refines" clarification: issue #374
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/374
+
+rickj: we came across the issue with refines, in techniques there is only one refines around the date. in the principals document there are used but not reflected in the techniques, but in the EPUB specs anything could have the refines.
+
+CharlesL: Gave explanation of use of refines, how it can be helpful.
+
+rickj: this is kind of, like additional information that maybe we should display like the accessibility summary
+
+AvneeshSingh: some of these refines may be for the supply chain.
+
+rickj: it is impractical to see if it’s useful, we need code for the case for what the publisher could do for the future. Since any metadata could have a refines and we should just show it and show how it is linked to another meta data field.
+
+Hadrien: we felt what was common and useful. Readium does not expose EPUB metadata as is, we refine it "standardize" the output. a Japanese name and then refines with a different language for example.
+
+The user experience would not be great if you showed everything.
+
+AvneeshSingh: can you send a list of which refines you prioritized.
+
+rickj: thanks that would be great.
+
+CharlesL: Here is Benetech's GCA metadata
+
+<meta property="dcterms:conformsTo" id="conf"> EPUB Accessibility 1.1 - WCAG 2.1 Level AA </meta> <meta property="a11y:certifiedBy" refines="#conf" id="certifier">xyz</meta> <meta property="a11y:certifierCredential" refines="#certifier"> xxx</meta> (Optional date metadata can also be included.) <meta property="dcterms:date" refines="#certifier"> yyyy-mm-dd </meta>
+
+Topic 3. Any other business.
+
+Rickj: Are we announcing first public working draft only on this group or externally also?
+
+AvneeshSingh: We plan to publish sometime next week and announce on W3C Publishing groups. And we will reach out to our contacts for review. E.g. Gregorio will get it to Italian publishers, Gautier will send to French, we are also preparing announcements for inclusive publishing community etc.
+
+rickj: We do a quarterly newsletter and would like to submit something to them as well.
+
+Rickj: (wondering where the IRC command for balloons and horns and fireworks is.... time to celebrate!!! )
+
+MiiaK: should we spread this to the ONIX channel or would Editeur will do it.
+
+Graham: feel free to send it to your groups.
+
+Raw original minutes:
+
+https://www.w3.org/2024/08/22-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on July 9 2024, at 15:00 UTC
 
 Present: AvneeshSingh, ChrisOliverOttawa, gautierchomel, George, gpellegrino, Hadrien, Simon_Mellins
