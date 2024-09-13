@@ -1,3 +1,110 @@
+## Minutes of Publishing CG Accessibility TF meeting held on September 12, 2024, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, gautierchomel, George, gpellegrino, Hadrien, Madeleine, Simon_M, mgarrish, James_y
+
+Chair: AvneeshSingh
+
+Scribe: gautierchomel, gpellegrino
+
+Meeting minutes
+
+AvneeshSingh: user experience guide for metadata public draft has been released, please spread the information so we get good feedbacks.
+
+Topic: We mention that the user experience guide for accessibility metadata is independent of formats, but the guide has good influence of EPUB 3 standard. How can we address this?
+
+AvneeshSingh: This feedback came from pdf people, commenting that EPUB is strongly influencing the guide.
+
+gpellegrino: we had a similar discussion for 1.0. Maybe the title is too broad, it could make think it applies for websites, physical products, etc. Narrowing it to publication makes sense maybe.
+
+gautierchomel: I agree, we can refine to publications, or even more to eBook
+… or electronic publications, because it doesn't fit to print books
+… I think we should create an example for PDF, one example for audiobook, one example for EPUB...
+
+AvneeshSingh: one action item is refining the title.
+
+AvneeshSingh: even in the principle we refer to EPUB accessibility. Adding an example to other conformance is good.
+
+George: I like the idea of PDF and audiobook examples. Most of distributors will have those three kind of contents. I would like not to eliminate the EPUB example, but rather add one. I know no equivalent for audiobook.
+
+gpellegrino: I'm in favor of removing direct reference to EPUB in principles.
+
+gautierchomel: there are also use cases where a Daisy book example would be needed.
+
+AvneeshSingh: I think it would be a part of Benetech implementation.
+
+gpellegrino: we only have one reference to EPUB so it's easy to remove.
+
+mgarrish: I think it is more than just examples to make the principle more agnostic and less EPUB territory
+
+AvneeshSingh: Let us take the action item for editors to find more neutral wording.
+
+Topic: Can WCAG 2.x conformance be used for displaying key information, like supports non-visual reading.
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/123
+
+AvneeshSingh: shall we infer things from a conformance?
+
+gautierchomel: for me the rules for inference are another thing from the guide
+… mainly because this inference can be done on publishers' side, but not by distributor
+… we should not recommend inference if they're not managed by publishers
+
+AvneeshSingh: there's one inference for figuring out accessibility metadata from analysis of the content, it is a different inference when it is from conformance metadata.
+
+George: with visual adjustment, audiobook will fail, same for PDFs probably.
+
+mgarrish: accessibility features are intended to describe more precisely than WCAG levels. I'm not sure how much we can really infer from WCAG.
+
+Simon_M: I don't fully trust content creators claiming WCAG compliance. Certain types of media are inexactly mapped.
+
+Simon_M: E.g. A publisher could think that the existence of Liquid Mode in Adobe Acrobat makes their content reflowable
+
+George: +1
+
+Madeleine: the risk has been exposed. Drawing inferences may disappoint users.
+
+CharlesL: agree, we've seen misuse of compliance at Benetech certification. Without certification from a tiers, we cannot really trust a conformity claim. There is a need to check inside the book to establish features.
+
+AvneeshSingh: I think we agree that we should not go this way. Will update the issue.
+
+George: I am not an expert on pdf metadata. I understand we can use ONIX to define accessibility of a PDF. But what can we do inside?
+
+gautierchomel: It is a good idea to invite PDF people to work with us for a PDF technic
+
+Topic: Issue #381: Questions about the Display Techniques documents
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/381
+
+gpellegrino: I think while working on localization part with IDs and strings, most of those issues will be resolved. We can pause this issue and see how the landscape is later.
+
+AvneeshSingh: I think we should take up the first question, the techniques provide the compact statements, will the techniques also support descriptive statements?
+
+gpellegrino: for each ID there is a compact and a descriptive. implementors can switch.
+
+CharlesL: we may want to state that more explicitly in the techniques.
+
+CharlesL: the principle document shows that, I am not sure we have to multiply examples in the techniques
+
+AvneeshSingh: yes, we should have a note for using compact VS descriptive statements in techniques documents.
+
+AvneeshSingh: Work will follow in editors call.
+
+Topic: Any other business.
+
+AvneeshSingh: any other business?
+
+George: there's a long time discussion about unified search within all books and formats. I wonder if our discoverability section is sufficient. What would google do in a search? I am also wondering use cases in higher education. Should we reference them in our document? Federated search I mean.
+
+Hadrien: in my experience federated search is complex because searching is ranking. doing that in a federated way is complex. How do you rank?
+
+George: use case is a disabled student office at college looking for a title for a student, who should be able to search trade collections as well as adapted formats provided under copyright exception.
+
+Hadrien: very complicated topic. A way could be to aggregate metadata from different organizations, but you might not get up to date data. It also goes beyond the question of searching and joining catalogs. If I have to use 5 apps and various catalogs, it impacts my experience as an end user. We have to think about the entire discovery reading experience. More and more born accessible contents will change users habits.
+
+Original raw minutes:
+
+	https://www.w3.org/2024/09/12-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on August 22, 2024, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, Chris_edit, ChrisOliverOttawa, gpellegrino, Madeleine, rickj, SimonM, Graham, Hadrien, MiiaK, 
