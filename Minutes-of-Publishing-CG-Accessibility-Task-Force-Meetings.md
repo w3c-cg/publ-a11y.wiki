@@ -1,3 +1,104 @@
+## Minutes of Publishing CG Accessibility TF meeting held on September 26, 2024, at 15:00 UTC
+
+
+Present: AvneeshSingh, CharlesL, Chris_ONIX, ChrisOliverOttawa, Christopher_C, George, gpellegrino, Hadrien, Tobias, Mia
+
+Chair: AvneeshSingh
+
+Scribe: GeorgeK, CharlesL
+
+Topic: Risk of reputational harm to organizations displaying inaccurate accessibility metadata · Issue #402
+https://github.com/w3c/publ-a11y/issues/402
+
+AvneeshSingh: Received feedback issue 402
+
+AvneeshSingh: Prof Mark Weiler said we should indicate no certification is available. This has led to a discussion.
+
+Christopher: From a library perspective. If not available you filter out and could display if it is available.
+
+Charles: The debate is, what to display if there is no certification.
+
+Hadrian:So far we have not seen a lot of metadata. If there is some info and we are not displaying, it is the detriments to the end user. We are designing for the world.
+
+Avneesh: It may be important for some parts of the world. These are guidelines and not normative specifications. So, implementers have flexibility to adapt it according to their local requirements. We should create a note that there is the option to show “not certified” or that there was no certification information provided. And You could also not display anything.
+
+Chris: We can only provide advice and you should use your own judgement.
+
+Charles: Is this when there is only a conformance statement, and what if it does not have certifier metadata. EPUB Accessibility 1.1 requires to inform the certifier if there is conformance statement. 
+
+Avneesh: In last call, we had a lot of discussion, should we want to tie up this guide too much with EPUB. We decided to make it more neutral.
+
+CharlesL: Yes.
+
+Topic: News from meeting with schema.org developers at TPAC:
+
+Charles: Note: there is uncertainty about the support for schema.org.
+
+Christopher: Who owns schema.org
+
+George: We participated in additions. It is a community group in the W3C.
+
+Christopher: From the library perspective, we were depending on it.
+
+Avneesh: Perhaps we should be looking at what we can do.
+
+Charles: Perhaps organize a schema.org community group meeting.
+
+AvneeshSingh: I will send email to Dan and Charles N, and check what should be done.
+
+Topic: Is the user experience guide covering use case of libraries providing accessible content to people with disabilities:
+https://github.com/w3c/publ-a11y/issues/401
+
+Avneesh: This is about libraries serving persons with disabilities using the Metadata guidelines. What do we need to do? Issue 401.
+
+Hadrian: Specialized libraries have used metadata close to what we have done. This is a good place to start from
+
+Avneesh: We should promote this guide as a starting point for specialized libraries.
+
+Hadrian: More content will be coming from the mainstream and we should have consistent metadata experience, no matter it comes from mainstream or specialized libraries.
+
+Christopher: IFLA is working on this area and you can expect feedback. Public libraries and specialized libraries share records. We are thinking of using schema.org for metadata and we want to have a common user experience.
+
+Charles: NISO has an initiative for the development of metadata for remediated content. K-12, higher ed, and in the journal space. This is being developed.
+
+Ccarr: Chris Oliver can speak to this
+
+George: there is an internationalization group as part of this. We are not going to translate the spec into multiple languages but would encourage the use of this spec outside the USA.
+… NISO claims to be international with members around the world.
+
+Christine: I am a member and I am interested in the interoperability of the NISO world from the IFLA perspective. We want to understand the same things. It is great that there are many people working together.
+
+Christopher: We have alternative materials, born accessible, and remediated. We want all to be in the same catalog and there needs to be harmony.
+
+Avneesh: In future, we may need to write a crosswalk DAISY Crosswalk and our work.
+
+George: materials in specialized libraries, is it appropriate to across the board populate it with the metadata audio book with navigation but not provided in the daisy files itself.
+
+Hadrian: It is important to have this kind of inferences based on the nature of the format.
+
+Christopher: We at IFLA wanted to know if we could use schema.org to describe daisy content. Not all libraries produce DAISY in exactly the same way. Are the books created in France the same in French Canada.
+
+Mia: In Finland we are at the beginning of using the same metadata and consistence in the presentation of metadata.
+
+Chris: ONIX already has information about DAISY. It has been in for a long time. There is a crosswalk between schema, ONIX, MARC and IFLA is involved.
+
+Christopher: Making changes based on the crosswalk of MARC There is also UNIMARC.
+
+
+Topic: Publications that are both full audio and synchronized audio/text · Issue #399:
+https://github.com/w3c/publ-a11y/issues/399
+
+Hadrian: EPUB with medial overlay there may be partial synced audio and text or all. The current technique is one or the other.
+
+Hadrian: Audio only has a problem. Full audio is a better expression especially with media overlays a DAISY. When there is full text and full audio it should be expressed.
+
+Avneesh: Thanks, we will discuss further details in editors call.
+
+Raw original minutes:
+
+https://www.w3.org/2024/09/26-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on September 12, 2024, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, gautierchomel, George, gpellegrino, Hadrien, Madeleine, Simon_M, mgarrish, James_y
