@@ -1,3 +1,173 @@
+## Minutes of Publishing CG Accessibility TF meeting held on October 10, 2024, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, George, gpellegrino, Hadrien, mgarrish, rickj, Chris_S, James_.
+
+Chair: AvneeshSingh
+
+Scribe: CharlesL
+
+Meeting minutes
+
+Topic: Explain the metadata workflow in 2.2 · Issue #397
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/397
+
+AvneeshSingh: Thanks Rick for creating the image.
+
+mgarrish: I was not aware of the background when I created this issue. I wasn't sure how to use this flowchart, there wasn't a strong narrative, only a description was what the text and what was flowing on the chart itself not how the metadata would actually do in systems. Unsure of what it was trying to show.
+… maybe it should talk about the metadata embedded / outside with ONIX. The description just does not explain it well.
+
+rickj: I understand where you are coming from. Someone coming into this would try to use this flow chart to understand how the metadata flows. We were trying to show how all the parts of the guide work together. We need a better description to describe that.
+
+mgarrish: Now this makes more sense. A workflow to me how the metadata flows through not how all the pieces of the ecosystem work together.
+… maybe taking out the "Flow" might help or how we can improve the description. how to understand the parts of the infrastructure rather than a "work flow"
+
+gpellegrino: this assumes focusing on EPUB. we may need to update the labels to be more neutral.
+
+rickj: If we have PDF in the crosswalk then we can add that in this image as well.
+
+mgarrish: EPUB specific the metadata delivery should be generalized and then we can push down the idea of EPUB / PDF, maybe at the processing level / spec level. generalizing it some more would be good.
+
+AvneeshSingh: Rick/Matt/Gregorio sounds like you are harmonized with each other and can come up with an updated description / narrative.
+
+Topic: Brief update from the meeting for exploring inclusion of PDF accessibility metadata in the guide.
+
+AvneeshSingh: Had meeting with Duff Johnson about PDF and including that in the crosswalk of a11y metadata
+
+AvneeshSingh: PDF folks are open to our suggestions. Rick suggested expanding the crosswalk, we currently have EPUB & ONIX. maybe a new column for PDF metadata.
+… once we have that we can add a new techniques document.
+… Duff thought this was a good idea and he can bring it to PDF association. PDF/UA has a number of these accessibility features.
+… there can be a way to embed ONIX codes inside PDF.
+
+rickj: ONIX coding PDF can attach XML files declaration, they will create a new one for ONIX fields. There are 3 categories of PDFs UA2 and UA1 and what are "tagged" as accessible and what assumptions we can make from them. "PDF Declarations"
+
+George: image PDFs has no accessibility (for completeness take them into account).
+… going to their working group, may take them a while to fill in this crosswalk, My impression was that might take more than a couple months.
+… agree making the principals more format agnostic. So we wouldn't put in a PDF techniques yet.
+
+AvneeshSingh: I would say that it is starting point of the discussion. What we need to do now is to make principals doc more neutral, to have 1 more entry in the ONIX metadata to have PDF/UA
+… we will eventually have a PDF crosswalk, of course it will take time.
+
+Topic: The title of the guide is updated:
+
+AvneeshSingh: we have updated the title of this document.
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/403
+
+AvneeshSingh: New title: Accessibility Metadata Display Guide for Digital Publications 2.0
+
+George: created an issue about the title "user experience guide" and we ended up about the "display of the a11y metadata" we discussed if it should say "digital" so we made that obvious.
+… user experience guide was referenced and so all of them have been updated.
+
+AvneeshSingh: issue was open for over a month for inputs.
+
+mgarrish: title I am fine with. the URL still has UX guide, should we update the URL?
+
+George: also the repo itself has UX Guide.
+
+AvneeshSingh: we should do that on our next public draft and we could have a redirect couldn't we?
+
+mgarrish: We did set something up with W3C, we can keep that one for 1.0 but a separate one for 2.0 I haven't thought it through yet, but I am sure we can get it done, discuss with Ivan.
+
+Topic: Harmonizing strings in principles, ONIX techniques and EPUB metadata techniques:
+
+AvneeshSingh: there is a lot of work on this topic. editors can provide an update, and Rick has an issue #381.
+
+gpellegrino: all the localization system we set up for the techniques are based on ids, so every string or chunk of string is defined by an ID. for each ID there are 2 versions "compact" and "descriptive" for long version. in the techniques we only use the compact version, and we display the ID near the string.
+… this work was done while working on the techniques then went back to the principals document to reconcile all the IDs.
+… while doing this we discovered that some IDs were missed in one or more of the documents, so we are making sure that the same IDs are used in all 3 principals / EPUB / ONIX techniques. using automatic scrips and an excel file.
+… when all 3 are aligned based on the IDs & same strings then we can create the final JSON for each ID for both the compact and descriptive options.
+… most updated version is a PR, inside the localization folder.
+
+Gpellegrino: https://github.com/w3c/publ-a11y/blob/main/UX-Guide-Metadata/draft/localizations/crosscheck%20strings%20epub-onix-canonical_json.xlsx
+
+George: I have not updated the strings in the spreadsheet, but I do put the ID and compact and description string in my PRs.
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/381
+
+rickj: #381 has two things, just some inconsistencies which looks to be fixed by the recent work.
+… we are also inconsistent in the examples, we typically use the compact version but sometimes we use the descriptive. we should point out why we did this and call that out
+
+gpellegrino: I agree. thanks Rick for opening this issue. 1. provide a note on the techniques to explain what version we are using the compact version. 2. as soon as we have the IDs align we will make sure there the strings will align and only the descriptive versions will be in the principals.
+
+George: I have a PR from issue #381. I have some questions. the issue #408 is almost complete.
+… non visual reading has 4 items and you couldn't get to it, issue #367, so a lot of items will get addressed.
+… #381 asks about things not shown. example WCAG-AAA, we were thinking that we don't expect to see come very often get AAA, we want to take up the space to show these examples which we don't expect to see in the wide. Could say the principals only show a subset of all possibilities.
+… thanks Rick for your feedback.
+
+rickj: when do we expect the final JSON localization file?
+
+George: I have next four days to work on this.
+
+AvneeshSingh: I think 1 month.
+
+gpellegrino: I agree
+
+AvneeshSingh: we also have some conferences coming up Frankfurt etc.
+
+rickj: if we don't have this done by the end of the year then Vitalsource won't meet the EAA deadline.
+
+AvneeshSingh: We should accelerate this.
+… make this a priority as best we can after Frankfurt.
+
+George: everything associated with the principals a lot of little things but the biggest focus that the strings are all correct, between sheet and the principals and techniques. Then continue to work on the broader statements / descriptions etc.
+
+AvneeshSingh: as soon as we are satisfied we get a first version of the JSON then we can refine the strings if needed, completed within a month.
+… need to figure out the editors call with Frankfurt etc.
+
+rickj: happy to help
+
+George: Gregorio can you explain the spreadsheet and generation of the JSON file
+
+gpellegrino: I am running a script that will create a structured format of all strings compact / descriptive, the excel is just to cross check or each review to make sure the same IDs are used and the strings are the same with visual inspection with sorting of the same IDs etc.
+
+George: do you have a flag to show discrepancies?
+
+gpellegrino: the excel file will be the dashboard to ensure everything is correct.
+
+AvneeshSingh: can this be automated?
+
+gpellegrino: I am using excel to check to make sure the strings match
+
+AvneeshSingh: can Rick's team review this at all?
+
+rickj: just let me know.
+
+George: what about AAA? and there were about 40 IDs that were not in the principals
+
+AvneeshSingh: down to 20 or so.
+… we don't need 100% coverage
+
+CharlesL: there are small little words "added" together and those connecting words are not in the principles because of how the algorithms generate them
+
+Charles: there are connective words for algorithms so there won't be 100% coverage between principals and techniques.
+
+gpellegrino: we just want to make sure the main strings are aligned. but there may be others in techniques only.
+
+George: I will put in a statement that we won't have all possible values in principals but are in the techniques.
+
+George: what about there is something in ONIX but not in EPUB. I filed an issue.
+
+Topic: Any other business:
+
+rickj: refines attribute on date of certification. how to pull out the refines attribute, only the date has a refines discussed, but the EPUB 1.1. has other refines, but not in the techniques but EPUB 3.3 implies refines can be used anywhere.
+
+Rickj: https://github.com/w3c/publ-a11y/issues/374
+
+mgarrish: I would assume for metadata guide we want to make sure it aligns for 1.1 everything can have a refines. but for certification it makes sense. just making sure the 1.1 guide aligns
+… I don't think you will have accessibility metadata use the refine. only in the conformance strings.
+
+Hadrien: most common use case is for contributors for example, Japanese there might be script variants. TTS could be a way that a narrator is synthetic, so this could come up again.
+… general support for common elements would be good.
+
+AvneeshSingh: This also came in the Braille metadata. which will require refines.
+… see you all in 2 weeks.
+
+Raw original minutes:
+
+https://www.w3.org/2024/10/10-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on September 26, 2024, at 15:00 UTC
 
 
