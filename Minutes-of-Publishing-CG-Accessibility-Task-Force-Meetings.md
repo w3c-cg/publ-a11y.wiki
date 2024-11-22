@@ -1,3 +1,121 @@
+## Minutes of Publishing CG Accessibility TF meeting held on November 21, 2024, at 16:00 UTC
+
+
+Present: AvneeshSingh, gautierchomel, George, gpellegrino, Hadrien, jgriggs_prh, Madeleine, rickj, CharlesL2, JonasLillqvist, mgarrish, Hadrien
+
+Regrets: Chris Sayner
+
+Chair: AvneeshSingh
+
+Scribe: gautierchomel, gpellegrino
+
+Meeting minutes:
+
+Topic: Editorial Feedback for the ONIX/EPUB Techniques Document: Issue #471 and #470
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/471
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/470
+
+George: I went through it and made three atomic issues to make response easier.
+
+Gpellegrino: +1 to reduce notes
+
+Gautierchomel: +1 to reduce notes
+
+CharlesL2: +1
+
+George: 476, 478 and 479. I have questions in 478. Waiting for responses.
+
+George: we could make the three changes identified and open a new issue about the questions I have about conformance.
+
+AvneeshSingh: Since we have no one from Kobo today, let us discuss it on GitHub issues.
+
+gpellegrino: if we don't close 470 and 471, we should be clear in the comments that we are discussing other issues.
+
+Topic: Make image descriptions more visible in accessibility metadata display: Issue #474
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/474
+
+gautierchomel: I like the idea but we should consider possible side effects for eBooks with two logos and a cover.
+
+gpellegrino: I can split the issue to facilitate separate resolution.
+
+CharlesL2: on our side we don't recommend to add that information if there are few images, only if there are relevant images where alt text is important.
+
+George: we should also separate alt text from extended descriptions. We also need to look at all things that impact localization strings.
+
+gpellegrino: from the technique point of view we cannot filter alt text per image type.
+
+Topic: Sentence construction for translations: Issue #460
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/460
+
+gautierchomel: concatenating was a good idea but does not pass the reality check.
+
+gpellegrino: we'll have some rephrasing to do and probably using more listing to not end with thousands of strings.
+
+George: Simpler approach is a list of features with short sentences. Will ease the techniques too.
+
+JonasLillqvist: that will also align compact and descriptive sentences.
+
+gpellegrino: editors will have to meet twice a week to achieve that quick.
+
+rickj: probably the good deadline would be to have this for beginning of January.
+
+George: some more issues are easy to take. Do I have the freedom to make those changes ? I'll open PRs so it can be reviewed.
+
+AvneeshSingh: Yes George. You should submit the PR, and it will be reviewed before it is merged.
+
+Topic: Certfied or Evaluated?: Issue #473 and #472
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/473
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/472
+
+gautierchomel: first I tried to explain how it is difficult to translate "certification"
+… and then I realized that even in EPUB Accessibility 1.1 another wording is used
+… I think that at the end we should differentiate the working when there is certifier credentials
+… and when it's not present
+
+George: certifier establish a criteria more detailed. An example is the alt text length or quality. Certifier is not only evaluating.
+
+Garrish: safer language is evaluator, then credential appears to specify the quality of the evaluation.
+
+AvneeshSingh: ISO has its own certification, that's why they wanted to change the wording to evaluation.
+
+AvneeshSingh: What are the views of certification providers, Charles and Gregorio?
+
+CharlesL: Looks OK.
+
+gpellegrino: I need to check.
+
+George: my concern is that the word certification has an influence in the marketplace. It means more than evaluated.
+
+rickj: in the US market, apart from Benetech we don't see other certified by.
+
+gpellegrino: in ONIX we have different fields to manage this, like trusted intermediary. But it looks as localization issue.
+
+Avneesh: Yes, it is actually a localization issue. It may appear in other terms in some other languages. We clearly understand the problem, let us take up further details in editors’ call.
+
+Topic: Creation of negative claims: Issue #461
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/461
+
+Rickj: https://w3c.github.io/publ-a11y/a11y-meta-display-guide/2.0/draft/techniques/onix-metadata/#instructions-3
+
+Rickj: https://w3c.github.io/publ-a11y/a11y-meta-display-guide/2.0/draft/techniques/epub-metadata/#instructions-3
+
+Rickj: https://w3c.github.io/publ-a11y/a11y-meta-display-guide/2.0/draft/guidelines/#order-of-key-information
+
+rickj: we won't create claims of absence or negative claims.
+
+<rickj> I will write up what I said and add it to issue #461AvneeshSingh: We could not cover one issue listed in the agenda, but we had really productive call. We will take up further improvements in editors’ call tomorrow. We will meet again on December 12.
+
+Raw original minutes:
+
+https://www.w3.org/2024/11/21-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on October 24, 2024, at 15:00 UTC
 
 
