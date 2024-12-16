@@ -1,3 +1,100 @@
+## Minutes of Publishing CG Accessibility TF meeting held on December 12, 2024, at 16:00 UTC
+
+Present: AvneeshSingh, gautierchomel, George, gpellegrino, ccarr, Chris_ONIX, JonasLillqvist, Madeleine, mgarrish, James_Y
+
+Chair: AvneeshSingh
+
+Scribe: gautier.chomel
+
+Meeting minutes
+
+Topic: The principles and technique documents are being updated based on the feedback received:
+
+AvneeshSingh: Principles: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+AvneeshSingh: EPUB metadata techniques: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/techniques/epub-metadata/index.html
+
+AvneeshSingh: ONIX metadata techniques: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/techniques/onix-metadata/index.html
+
+George: about the principle document. Updated comment about negative claims when publishers do not provide metadata and distributor makes a statement. It's still problematic and we should address it. Except from hazard, there is no way for a publisher to say I did not check.
+
+Gautier: speaking about visual adjustment
+... what is displayed is "appearance modifiability not known"
+... the French Publishers' Association has no concerns about "unquantified" statements
+... I can double check with them
+... what is worst: to have "no information about visual adjustments from the publisher" or "appearance modifiability not known"?
+
+George: vital source website states something like "there is no information, please contact the publisher".
+
+mgarrish: simple string seems to me clear to it refer to a missing metadata, we should not complexify the reader experience.
+
+mgarrish: "no information available" is less misleading, I guess.
+
+George: so the proposal is to change all unknown statements to "no information available". Looks like a consensus.
+
+George: Prerecorded audio has clarifications.
+
+George: Rich context is a rename of Chart, diagrams, formulas. It became a broader area with different types of Math, rewording of chemistry to chemical formulas and also accessibility of videos and audios.
+
+George: we need an additional final statement that no information is available
+
+gautierchomel: this one is different because we check presence of rich contents and then check if a corresponding accessibility metadata exist.
+
+George: so we know that rich content exists but may not know the accessibility part of it.
+
+Chris_ONIX: we provide ONIX guidance to say that if a content is present but not the accessibility related field, then it's a negative claim.
+
+Chris_ONIX: so the actual statement is correct, but probably we could say "not known" instead of "not accessible"
+
+gautierchomel: the formulation is neutral (not identified as being accessible) so seems fine.
+
+gautierchomel: but maybe that "not identified..." statement should be said for each content type (here math, chemical, chart, diagram, video, audio, etc.)
+
+JonasLillqvist: the list here have a heading that duplicates the section heading. Same applies to navigation.
+
+George: should we take out those headings in examples ?
+
+George: probably we should generate examples from the techniques to be sure it's consistent
+
+gautierchomel: actual heading structure results in a lot of duplications (headings with only one element under).
+
+mgarrish: do we have such granular level definition for rich contents in schema.org?
+
+madeleine: no
+
+JonasLillqvist: another comment about Charts, diagrams, figures, and graphs have extended descriptions. How does this relate to EPUB metadata. I don't think there is a way to express that a long description corresponds to one or another type of content.
+
+George: correct. extended description can apply to any kind of content, even a marked-up table.
+
+George: the only thing we can say is that rich content has extended description
+
+JonasLillqvist: compact statement of it is less problematic because it has less details.
+
+George: should I change the “AND” here in to “OR”? It would be more technically precise.
+
+ccarr: this issue of specifying content exists in the mapping. For use ONIX is less defined than schema.
+
+Chris_ONIX: to clarify, we joined chart diagram graph because internationally, each word has a different meaning and one can mean another in some languages.
+
+Chris_ONIX: too much ambiguity to separate terms. Unlike type of images (photos, etc.) that are clearly identified in different cultures.
+
+Madeleine: I don't remember why we detailed in schema.
+
+ccarr: what the user wants to know is probably which of those contents has extended descriptions.
+
+George: we cannot detail that in any technique.
+
+George: I have good guidance for start making last bits of changes.
+
+AvneeshSingh: We are at the end of our call. There will be no call on December 26th nor the Jan second. See you on January 9th, 2025.
+
+Merry Christmas and Happy New Year to all.
+
+Original raw minutes:
+
+https://www.w3.org/2024/12/12-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on November 21, 2024, at 16:00 UTC
 
 
