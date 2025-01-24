@@ -1,3 +1,42 @@
+
+## Minutes of Publishing CG Accessibility TF meeting held on January 23, 2025, at 16:00 UTC
+
+Present: AvneeshSingh, CharlesL1, gautierchomel, gpellegrino, Madeleine, rickj, Ccarr, Sagiv, JonasLillqvist
+
+Chair: AvneeshSingh
+
+Scribe: rickj, CharlesL1
+
+Meeting minutes
+
+Topic: Feedback on changes to section 3: Key Accessibility Information in the guidelines/principles document:
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/draft/principles/?updated
+
+George: What is now section3, was section 4. We have grouped non-visual reading, visual adjustments and pre-recorded audio under "ways of reading" .. and added 'Display statements. It has each string to be displayed. First compact, then descriptive. And we have placed examples after these statements. 
+… also work on some of the strings... little changes... verbs, spaces, etc.
+
+note: What is now section3, was section 4 (not 5)
+
+rickj: I think its good and enhances its readability. Good improvement.
+
+Charles: also making sure all strings to be displayed are in sync between all 3 documents
+… will enable the translations to happen
+
+rickj: What is not settled right now?
+
+AvneeshSingh: just synchronizing a lot of details.
+
+George: Concerned with the final release can we vote in email.
+
+AvneeshSingh: We can discuss with editors and potentially have a vote in email. Let us switch to editors’ call now.
+
+
+Raw original minutes:
+
+https://www.w3.org/2025/01/23-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on January 9, 2025, at 16:00 UTC
 
 Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, gautierchomel, George, gpellegrino, jgriggs_prh, Madeleine, rickj, Chris_ONIX
