@@ -1,9 +1,9 @@
 
 ## Minutes of Publishing CG Accessibility TF meeting held on March 27, 2025, at 15:00 UTC
 
-Present: AvneeshSingh, George, gpellegrino, Madeleine, mgarrish, rickj, ChrisCar, Kercy
+Present: AvneeshSingh, George, gpellegrino, Madeleine, mgarrish, rickj, ChrisCar, Mia
 
-Regrets: Chris Sayner, Cristine Oliver
+Regrets: Chris Sayner, Cristine Oliver, Gautier
 
 Chair: AvneeshSingh
 
