@@ -7,8 +7,8 @@ Following are the topics for discussion, for the Accessibility task force of Pub
 - Revisit the additional requirements of skippability and escapability in Media Overlays.
 - Review new specifications for accessibility considerations, like annotations .
 - Improve EPUB accessibility and techniques document wherever clarifications are required.
-- Best practices and WG notes: We will be maintaining mapping of EU requirements and EPUB Accessibility and the note on accessibility exceptions. Are there more best practices or WG notes to work on?
 - Liaison with APA for horizontal review of EPUB 3.4 family of specifications.
+- Best practices and WG notes: We will be maintaining mapping of EU requirements and EPUB Accessibility and the note on accessibility exceptions. Are there more best practices or WG notes to work on?
 - Do we need to do anything specific for EAA and Title 2?
 - Work related to DPUB ARIA?
 
