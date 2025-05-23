@@ -1,4 +1,92 @@
 
+## Minutes of Publishing CG Accessibility TF meeting held on May 22, 2025, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, Chris_S, ChrisOliverOttawa, gautierchomel, George, gpellegrino, Hadrien, Madeleine, JonasLillqvist, mgarrish
+
+Chair: AvneeshSingh
+
+Scribe: gautier.chomel
+
+Meeting minutes
+
+Topic: Revision of Accessibility summary guide:
+
+AvneeshSingh: https://www.w3.org/publishing/a11y/schema-a11y-summary/
+
+AvneeshSingh: Do we need to update this guide?
+
+George: And does it need to exist?
+
+gautierchomel: I would like to rediscuss the sentence related to multiple accessibility summary in different languages. It's a practice we should recognize.
+
+mgarrish: I agree we need to do something with this document, but not sure what.
+
+CharlesL: in GCA we've discussed with publishers, and we think it would be great to have examples. Like "pages have been removed from the print original, because blank or legal mentions to print". Those could be examples about what not to do.
+
+George: now we have a much better machine-readable information and a strong display guide. Maybe we miss a best practices for publishers to write those information’s. This guidance could be extended to more topics.
+
+gpellegrino: there are still use cases for using the summary. Today most publisher fill it because it's a reported error by ACE, and zero ACE issues is requested by distributors. ACE should change this. I'll reopen the issue and send an information to the CG.
+
+mgarrish: we have too much information in too many places. too many different documents to map.
+
+Madeleine: Another place is the vocabulary documents.
+
+CharlesL: most common use case I see is files missing few things to get WCAG AA, they explain that in the summary.
+
+AvneeshSingh: to summarize, we cannot keep this document as it is. It's a bigger project to move to a new document. For now, we should create a new document, state on this document that it is obsolete and point to new document, and on new document we can copy what's in the EPUB accessibility techniques and see in the future how to reorganize.
+
+JonasLillqvist: ACE behavior seems to be based on EPUB accessibility recommendation. It says “Should, so as a publisher I interpret is as it is better to include it. We may want to clarify at this level.
+
+JonasLillqvist: Can we change from Should to May?
+
+AvneeshSingh: it will be the Maintenance working group accessibility task force discussion.
+
+George: maybe we can start a CG note knowing it going to take a long time to complete. This accessibility summary document is linked in many persons bookmarks. It's difficult to make it just disappear.
+
+mgarrish: it will be easier to change ACE behavior than changing the EPUB Accessibility document.
+
+AvneeshSingh: so we'll add a paragraph stating that this document is obsolete and start a new one with content copy pasted from the techniques and updating it. I wonder if this should not better be in the WG, as rec track document.
+
+Discussion..
+
+AvneeshSingh: advantage of CG is flexibility and metadata is used with many publishing formats.
+
+Topic: Next steps for localized placeholders:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/688
+
+CharlesL: when putting a date in a sentence, depending on the language you need to move the place of the word.
+
+gpellegrino: instead of concatenating, it’s better to have a placeholder in the string, usually between brackets so it can be freely moved by the person localizing.
+
+Hadrien: this came out when implementing in the readium mobile toolkits. It's possible to have more than one variable (day, month, year per example). Interpolating strings necessitate to have each piece in brackets.
+
+AvneeshSingh: that mean a change in the JSON file and a warning for implementers.
+
+Hadrien: we should recommend using interpolated strings and localized dates. As a user I can set up a language and a date format, that may be different. Implementers should not show raw data for dates, but format them to the user preference.
+
+CharlesL: that also affects WCAG versions and levels.
+
+mgarrish: for WCAG we can rely on official translations as they exist.
+
+AvneeshSingh: Summing up, we understand that it is important task to work on soon and editors will figure out how to make that change.
+
+Topic: EPUB audio books:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/570
+ w3c/publ-a11y#570
+
+mgarrish: ONIX is more accurate than schema here. We might end up calling an EPUB "audiobook", introducing confusion.
+
+AvneeshSingh: It seems for now we can rework the text. For later, see if it can be fixed in schema.
+
+AvneeshSingh: next call will be on June 12.
+
+Raw original minutes:
+
+https://www.w3.org/2025/05/22-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on May 8, 2025, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL1, gautierchomel, George, gpellegrino, Madeleine, mgarrish, JonasLillqvist, Chris_ONIX, ChrisOliverOttawa, elizabeth.
