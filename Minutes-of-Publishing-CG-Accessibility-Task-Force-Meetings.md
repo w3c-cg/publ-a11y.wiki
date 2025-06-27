@@ -74,7 +74,7 @@ George: another issue Recording for the Blind uses volunteers, 2 hour stints, so
 
 Morris: recording of gender of narrators has come up. some people prefer a particular gender, may want a female or male voice. we wanted to de-emphasis gender but this is at odds what is being requested.
 
-AvneeshSingh: DAISY" metadata some kind of crosswalk with completely solve this? what are the next steps?
+AvneeshSingh: DAISY" metadata some kind of crosswalk would not completely solve this. what are the next steps?
 
 George: we could list the features in the DAISY file a checklist.
 … ABC that checklist could be helpful in determining if you will get this book or not.
@@ -154,10 +154,10 @@ Hadrien: 11 Labs has iconic voices. Narrators can provide audio to be cloned. an
 
 LauraC: I just finished listening to an audiobook that really sounded like AI because the emphasis was odd. But it wasn’t AI because the book was old.
 
-AvneeshSingh: Thanks every one. July 10 is our next call
+AvneeshSingh: Thanks everyone. July 10 is our next call
 
 Summary of resolutions
-keep the requirement a must with the addition of allowing time values and add a note explaining the potential impact on the version number
+keep the requirement of date format a must with the addition of allowing time values and add a note explaining the potential impact on the version number
 
 
 Raw original minutes:
@@ -9934,6 +9934,3 @@ Avneesh: This came from what George mentioned with not all documents being EPUB 
 gpellegrino: Please raise it in the tracker
 
 Avneesh: These were the main issues
-... do we want to have another call in January, February?
-... is it a good idea to have a call in late Jan or early Feb
-... or more
