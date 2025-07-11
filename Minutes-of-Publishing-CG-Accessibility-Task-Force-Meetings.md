@@ -1,4 +1,76 @@
 
+## Minutes of Publishing CG Accessibility TF meeting held on July 10, 2025, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL1, ChrisOliverOttawa, gautierchomel, George, Hadrien, Madeleine, chrisONIX, gpellegrino
+
+Chair: Avneeshsingh
+
+Scribe: Gautier
+
+Meeting minutes
+
+Topic: PR for providing placeholders for localization.
+
+https://github.com/w3c/publ-a11y/pull/732
+
+gpellegrino: it's a big PR but not so complicated. Each placeholder is between brackets and there is a mention to replace it by the corresponding <var>.
+
+gpellegrino: matt tested to implement and found difficulties because updated translation are needed to make sure it works. Matt also revealed minor issues to fix with certifier information’s and a question about date localization format.
+
+gpellegrino: to summarize, the proof of concept is ok, there are adjustment to do.
+
+AvneeshSingh: I am as worried as Matt with the need to update parsers. That means there is not 100% backward compatibility between the previous version and this one. Will we have to maintain too versions of the parsing algorithms, one for version 2.0 and another for 2.1?
+
+AvneeshSingh: I mean this has to be pushed asap so we can work on next changes.
+
+CharlesL1: most changes concerns conformance and certification. I'll be happy to port to the EPUB techniques.
+
+CharlesL1: what do we need to change in localizations? we should ask Rick the consequences for them.
+
+Topic: Feedback - use of AI to create alternative descriptions - for a future update to guideline: Issue #458
+
+https://github.com/w3c/publ-a11y/issues/458
+
+Chris: should and how should we inform the use of AI in image descriptions? Publishers are saying that the alt text of backlist of thousands of publication would be done by AI without human intervention. How can we indicate it to the users.
+
+gpellegrino: right now we recommend to inform that in the summary. It is not only for images alt text.
+
+George: I agree the summary is the right place for now. We should also know if it is only automated additions or if there are curated prompts and human validation. we need to track if AI was used, how it was used and revised.
+
+CharlesL1: easiest solution is to inform in summary but it would be very nice to have the info at the image description metadata level. Both for alt text and extended descriptions.
+
+gautierchomel: the case also exist for inferred metadata, if we automatically add it, how can this be identified?
+
+Madeleine: we need to investigate that, there's already a proposal at ONIX regarding the AI voices used to generate audio version.
+
+gluejar: on mass production at Gutenberg, we think it is premature to have a machine readable information for that, it could change in one or two years. Human produced alt text does not guarantee quality, in some cases AI would be better, specifically with formulas. The summary is a good place to describe the practices for now. Let wait 5 years to see what a machine readable piece could be.
+
+George: AI enters many areas in workflow production. From AI written novel to AI quality control. It going to be used everywhere. Probably in the summary we should describe how we use it.
+
+Gluejar: would you put the same sort of information in the accessibility summary about the expertise of human created alt-text? Not a bad idea.
+
+Chris: the case raised from publishers updating the backlist. They want to raise a caution flag like "this is not our usual quality". We think about naming the creator of the work of writing alt text, like a contributor.
+
+AvneeshSingh: the audio piece is a very good use case because there are some big issues for example is the voice of a celebrity or is it a cloned voice. But, the use case for image description is not so precise and well scoped at this point of time.
+
+CharlesL1: when I published my book, amazon has questions on how much AI was used in the creative process (No, minor, heavy), and the system used. I don't know what they do with it but they collect that information.
+
+Chris: https://www.editeur.org/files/ONIX%203/APPNOTE%20Aspects%20of%20AI%20in%20ONIX.pdf
+
+Madeleine: I have started contacts to think about what and how schema should address those questions. I will synthesize all this.
+
+Chris: the link is a note form editeur about the use of AI, can be of use.
+
+AvneeshSingh: let's continue the discussion in the issue tracker.
+
+Topic: Next meeting?
+
+AvneeshSingh: next call Thursday, august 14th, at 15 UTC.
+
+Raw original minutes:
+
+https://www.w3.org/2025/07/10-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on June 26, 2025, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, George, Hadrien, Madeleine, mgarrish, Morris, LauraC.
@@ -9933,4 +10005,4 @@ Avneesh: This came from what George mentioned with not all documents being EPUB 
 
 gpellegrino: Please raise it in the tracker
 
-Avneesh: These were the main issues
+Avneesh: These we
