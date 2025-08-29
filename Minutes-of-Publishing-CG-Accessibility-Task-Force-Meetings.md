@@ -1,3 +1,74 @@
+## Minutes of Publishing CG Accessibility TF meeting held on August 28, 2025, at 15:00 UTC
+
+Present: AvneeshSingh, CharlesL, Chris, gautierchomel, George, Hadrien, Madeleine, mgarrish, Simon_M, gpellegrino
+
+Chair: Avneeshsingh
+
+Scribe: gautier.chomel
+
+Meeting minutes
+
+Topic: The main topic is pull request for placeholders for localization.:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/pull/732
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/688
+
+gpellegrino: it all started with issue #688, raising difficulties to localize in some languages. the PR accommodate the request for ONIX techniques. Once approved, we can port to other techniques. It mainly affects the certification part, because there are names and dates in this section. Matt implemented the changes in the daisy viewer and came with some corrections. I think we are ready now to merge this.
+
+mgarrish: I am curious of seeing this implemented in localizations.
+
+AvneeshSingh: we have a workplan: seek mickaël feedback, merge, implement review for Italian and French localizations, port to EPUB techniques.
+
+Topic: Any other business:
+
+Gautier: There are two PR:
+
+https://github.com/w3c/publ-a11y/pull/736
+
+https://github.com/w3c/publ-a11y/pull/727
+
+gautierchomel: I suggest we merge those two minors PRs
+
+gautierchomel: 736 is a typo fix.
+
+gpellegrino: 727 is a response to a report from vital source.
+
+gpellegrino: I remember it was only affecting ONIX. We can merge them now.
+
+CharlesL: looking about what happens in spec headers. Shall we do the same with our documents?
+
+mgarrish: yes. I'll keep on cleaning all our documents.
+
+George: we have received a tool: https://nickbromley.github.io/accessModeSufficient-calculator/
+
+George: it is good if people from this group can look at it and provide feedback.
+
+mgarrish: we have a similar process in the SMART tool.
+
+George: I am also still looking for feedbacks on the extended description icon instead of a text. I think it is important for adoption.
+
+AvneeshSingh: creating icon is a long process comes with complexities related to culture.
+
+CharlesL: we had some examples on W3C approved icons. I'll search the links. Previous works won't work probably. The other approach is an accessibility icon very generic like man in a circle.
+
+gautierchomel: It is important to agree on link text. This could be the alt text of any icon. I suggest a text about the difficulties of one icon fits all cultures, say it could be a good practice but should be localized. Then provide implementation examples.
+
+CharlesL: [rough draft page] Accessibility Icon Set from W3C WAI
+
+CharlesL: https://www.w3.org/WAI/teach-advocate/accessibility-icon-set
+
+CharlesL: those does not work here, they are to indicate a disability type, not a feature.
+
+Avneesh: Is extended description only for people with disabilities? I think it is useful for many people, so do we need accessibility related icon?
+
+George: extended description are not only for people with disabilities, we have strong feedbacks of needs from other publics.
+
+George: then a very generic icon would do. like the triangle from the detail element or three dots. Let us continue discussions.
+
+Original raw minutes:
+
+https://www.w3.org/2025/08/28-pcg-a11y-minutes.html
 
 ## Minutes of Publishing CG Accessibility TF meeting held on July 10, 2025, at 15:00 UTC
 
@@ -9903,106 +9974,4 @@ Madeleine: I'm pleased to hear that there's more text to be added
 ... Schema doesn't have the best definitions, but W3C might?
 ... W3 Web Schemas
 ... there are some short descriptions, but I don't know if they're suitable
-... the accessibility summary has a description we can use
-... do we want a definition or an explanation
-
-gpellegrino: I think that the goal in the principles is why this information is useful for the end users
-... we don't explain how to represent it
-... we need to explain some terms like "screen reader friendly"
-
-Madeleine: I thought we had done that
-
-George: I agree with Gregorio that we find out what we need from schema in terms of definitions and terms, but I am not sure where everything goes
-... schema.org is the authoritative place for the information
-... once we have it, we have everyone review and sign off
-... the question is do we need to have writing assignments and due dates for everyone?
-
-Avneesh: One part is the definitions, do you want contributions in a wiki and then add it to the principles page?
-
-gpellegrino: Something like that, or a shared spreadsheet is useful
-
-Avneesh: Github has the wiki, which we can use
-
-gpellegrino: That's fine
-
-Avneesh: We can work on it in the wiki and then move on to the formal page
-... should we open issues in the github issue tracker to log anything we find
-
-Avneesh: https://github.com/w3c/publ-a11y/issues
-
-gpellegrino: I would think that would help
-
-Avneesh: I have provided the link for the tracker
-... this is how we can move ahead
-... the next question is about editing, Gregorio and Charles are you ok to continue or do you need help?
-
-gpellegrino: I am ok, this is my first time editing a W3C document
-
-Avneesh: Would anyone like to help edit?
-
-Julian_Calderazi: I'll join
-
-George: I can help with writing descriptions
-... managing the github docket is not something I'm familiar with
-
-Avneesh: Others can do the commits
-
-Madeleine: I am happy to help if you need another editor, but I'm also happy to help with the writing!
-
-Avneesh: Julian has also volunteered
-... what should be the deadline?
-... for the first draft
-
-gpellegrino: We need all of the descriptions
-
-Madeleine: is there a submission deadline?
-
-Avneesh: No, there is no external deadline
-... the first draft will be all of the definitions and main pieces, small things can be in pending status
-... we are also close to the end of the year holidays
-... is end of February a reasonable timeline?
-
-Madeleine: End of January for writing submission to be completed
-
-Julian_Calderazi: +1 for end of Feb
-
-Avneesh: We can start the wiki page for the definitions. I can create this wiki page with names of editors assigned.
-
-George: Will the wiki list the missing definitions
-
-Avneesh: Yes, this list in the principles document, we need those defined
-... we have a good list of action items
-... anything else we want to highlight?
-... I have the list, but I will open github issue things
-... the main landing page with the techniques
-... when you click the links, it opens another pages where we have links for two different set of techniques
-... perhaps we should have link to principles, link to schema.org techniques and link to ONIX techniques on the same page.
-... other issue is for conformance, right now it is tied to EPUB Accessibility specs (with levels WCAG A, AA, AAA), but what if something is not conforming to EPUB accessibility but to WCAG or something else
-... would the better way be to change the placement of the requirement
-... it's currently EPUB Accessibility: WCAG etc.
-
-George: Thinking about our future move to becoming more generic for publishing
-... we'll probably have to do this for the EU directive
-... you might have non-EPUB publications
-... it seems like there are EPUB-specific requirements
-... that are independent of WCAG
-... conformsTo EPUB Accessibility specs, but not WCAG
-
-laudrain: I agree that it could be confusing to have the multiple requirements
-... we have this document called EPUB Accessibility that is not just for EPUB
-... it's a big question
-... I am afraid now that we've started with the ISO process, can we change the name?
-
-Avneesh: Difficult to change the name
-... changing might be possible, but we're starting the ISO final ballot now... it would require redrafting
-
-laudrain: I don't want to change the name, but would it help to make the change you're suggesting?
-
-Avneesh: This came from what George mentioned with not all documents being EPUB (web publications, audiobooks, etc)
-... it would be helpful to not be so tied up in EPUB3
-... one more issue was in ONIX
-... when we talk about hazards, it does not say anything about it not being included in ONIX
-
-gpellegrino: Please raise it in the tracker
-
-Avneesh: These we
+... 
