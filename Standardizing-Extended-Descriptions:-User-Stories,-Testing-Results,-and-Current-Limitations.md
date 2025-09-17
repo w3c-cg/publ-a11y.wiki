@@ -24,6 +24,8 @@ The following user stories demonstrate requirements that extend beyond EPUB to e
 
 ### User Agent Developer
 
+User Agents in the publishing world are EPUB Reading Systems that are usually built on web views, or developed as web applications or are browsers plugins which enhances the browser’ functionality for reading publications.
+
 - As a user agent developer I want standardized semantic roles for extended description markup, so that I can implement consistent user interface behaviors
 - As a user agent developer I want programmatically identifiable extended descriptions, so that I can develop innovative presentation methods (sidebars, overlays, detail views)
 - As a user agent developer I want programmatically identifiable extended descriptions, so I can allow readers to escape and skip them
