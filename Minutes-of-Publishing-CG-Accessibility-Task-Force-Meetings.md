@@ -1,3 +1,114 @@
+## Minutes of Publishing CG Accessibility TF meeting held on October 9, 2025, at 15:00 UTC
+
+
+Present: AvneeshSingh, ChrisOliverOttawa, George, gpellegrino, MiiaK, Simon_M, Laura, Vince
+
+Regrets: Gautier 
+
+Chair: Avneeshsingh
+
+Scribe: George, gpellegrino
+
+Meeting minutes
+
+Topic: How to handle display of the certifier report link: Issue #742
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/742
+
+Gregorio: Recapping the information in the issue. The problem is that different systems have different ways to show the link.
+
+The suggestion from matt is to use[string with link]
+
+Gregorio: I think, we may be overengineering this.
+
+George: we may use something similar to markdown
+
+Gregorio: We already have this information. The question is how to identify the string versus the URL?
+
+Charles: We are overthink this. We should just have the URL as something the user can bring up.
+
+Gpellegrino: +1
+
+AvneeshSingh: The link should be more than certifier report. Screen readers allow you to get a list of all links on the webpage. A meaningful text should be visible there.
+
+MiaK: Agrees with Charles.
+
+Avneesh: Decision: We will provide a recommendation to apply the link to the whole sentence
+
+Gregorio: The sentence is: "For more information refer to the certifier's report" as a link
+
+Topic: Consider Question and Answer as a role: Issue #740
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/740
+
+AvneeshSingh: Role for Question and answers.
+
+George: we have a role for q-and-a, we don't have an individual question role, and an individual answer role. And people are looking for it
+
+AvneeshSingh: Matt said it was proposed in the past and rejected. If we want to try it again, we need to have compelling use cases.
+
+LC: What would having a role for this do for people?
+
+George: Answer is needed for workbooks.
+
+George: it's needed for workbooks, without that it's difficult to make workbooks
+
+George: APA people will say use a form with a label.
+
+AvneeshSingh: We need to work on use cases before we propose it.
+
+LC: What does having a role help with, though?
+
+Simon_M: I assume the idea is to help AT users work through exercises?
+
+Charles: JATS has semantics in this space. That is in JATS 1.4.
+
+Vince: QTI, mentioned in the comments, has more sophisticated approach.
+
+Gregorio: ED publishers have identified several roles that are missing. This was put in the PMWG issue. Having an exercise role would be very useful.
+
+LC: Where are the links that were mentioned?
+
+Charles: We have doc-example. What would be the use case?
+
+Charles: A student would want to get to the exercise and the read the question and then move to the answer.
+
+Gregorio: a stronger need.is that exercises are embedded in the text. We have no way of capturing the semantics of this type of content.
+
+Laura: Thinking of workbooks. would each of the thousands of items need a unique label?
+
+Laura: Would a student then just get question, question, question, which is meaningless.
+
+Charles: It would be up to the Assistive Technology to present the information.
+
+Laura: It could impact authoring practices.
+
+Avneesh: We need use cases and then figure out the path forward.
+
+Avneesh: We should put the use case in issue and can collect them there..
+
+Avneesh: We can have many use cases.
+
+Charles: Should we reach out to Mark Hakkinen and/or One Ed Tech. They will have use cases?
+
+Avneesh: We should send this to Mark.
+
+Charles: I will reach out to him.
+
+Topic: Page source related issues:
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/743
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/726
+
+Avneesh: Page source issues. Should we just close this?
+
+Charles: both can be closed and Charles will merge the PR.
+
+Original raw minutes:
+
+https://www.w3.org/2025/10/09-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on August 28, 2025, at 15:00 UTC
 
 Present: AvneeshSingh, CharlesL, Chris, gautierchomel, George, Hadrien, Madeleine, mgarrish, Simon_M, gpellegrino
@@ -9903,75 +10014,4 @@ Madeleine: The update is that I've been working with Editeur on the schema and O
 
 Gpellegrino: http://www.a11ymetadata.org/the-specification/metadata-crosswalk/
 
-laudrain: I wanted to mention, with Gregorio, we sent to Graham some new codes we wanted to add to ONIX
-... I have not heard back about our request
-
-Zakim: laudrain, you wanted to ask julien for web site url
-
-laudrain: we wanted to add codes about tables, content navigation, contracts, complex image descriptions
-... we can share that here
-... we hope it can be added to ONIX soon
-... I had a question about the cross walk, the missing hazard features in ONIX
-... is that in review?
-
-Madeleine: The flashing hazard was agreed to be a good addition
-... one of the latest versions of ONIX might have it
-... I think that the less common hazards (motion simulation and sound) are not included yet
-... the most likely outcome is that the flashing hazard will be adopted
-
-laudrain: There's a proposal circulating, we will add it
-
-Avneesh: This is a work in progress, it's a progressive change to the documents
-
-Madeleine: Separating them like this is helpful
-
-Avneesh: Nice to see progress
-
-George: I was in Washington DC last week, we are continuing to try to find someone in MARC.
-... they're meeting soon and we'll try to advocate for this
-... when we get someone from a different metadata group
-... what do we expect them to do?
-... create a crosswalk from Schema to their standard?
-... once they do that, they can use the UX guide to inform the changes
-... is that the work mode we expect?
-
-Madeleine: Yes, the cross walk gives you the basics of where to look
-... but the principles and techniques are really useful for implementers
-... the community is the best source
-
-George: They would then develop their own techniques
-
-Madeleine: I think so
-
-laudrain: My impression is that MARC is completely new to accessibility and will look at our documents
-... there has been some conversion from ONIX to MARC in France
-... first they have to consider where and how to add the accessibility metadata to their own standard
-... they'll look at the source (ONIX from publishers) and adapt from there
-... it's a bit too soon to describe the process
-
-Madeleine: If they don't have it yet, it will be a longer process to add it
-
-George: I believe they have added an accessibility section in the last year, referencing Schema
-... but we need a representative from them
-
-laudrain: It would be useful to give me the information before the meeting in January
-... if you have any information, I can also do my own research
-
-Avneesh: The outcomes that George mentioned are correct, the crosswalk is what we need, and the priority of metadata item that should be included in cross walk is provided by the principles document. 
-... let's move on to the next topic
-
-Topic: Further improvements to the documents:
-
-Avneesh: What are the improvements?
-... we have some fundamental pieces there already
-... I see the improvements in two parts, the technical improvements
-... are there corrections required
-... the second level is language/definitions improvement
-... I hope many of us have gone through the document
-
-Madeleine: I'm pleased to hear that there's more text to be added
-... I'm wondering if there is a good place to draw that text from
-... Schema doesn't have the best definitions, but W3C might?
-... W3 Web Schemas
-... there are some short descriptions, but I don't know if they're suitable
-... 
+laudrain: I wanted to mention, with Gregori
