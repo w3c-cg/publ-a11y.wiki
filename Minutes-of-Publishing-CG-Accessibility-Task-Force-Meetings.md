@@ -1,3 +1,159 @@
+
+## Minutes of Publishing CG Accessibility TF meeting held on October 23, 2025, at 15:00 UTC
+
+
+Present: AvneeshSingh, CharlesL, George, Hadrien, Madeleine, mgarrish, Chris, Laura.
+
+Chair
+AvneeshSingh
+
+Scribe: gpellegrino
+
+Meeting minutes
+
+AvneeshSingh: Do we know when we'll be able to release the UX guidelines refactoring with placeholders?
+
+Charles: I'm checking the part I've updated.
+
+mgarrish: I've also implemented it in the metadata viewer.
+
+gpellegrino: I'll check the sync of the strings from the guidelines to the techniques.
+
+Topic: Hazard examples repeat info in a summary: Issue #748
+
+AvneeshSingh: Charles has already fixed it.
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/748
+
+Charles: right!
+
+Topic: Structural navigation doesn't match schema.org definition: Issue #746
+
+AvneeshSingh: https://github.com/w3c/publ-a11y/issues/746
+
+AvneeshSingh: fixed and closed.
+
+mgarrish: this has been fixed as well.
+
+George: this is about the guidelines on how to create accessible metadata, isn't it?
+
+mgarrish: right, it's becoming the reference point for how to create accessibility metadata for e-book.
+… we have to think if we want to add something about conformance.
+… because we have it in the spec.
+… EPUB Accessibility 1.1 spec
+
+Laura: Being new to this group, I'm not sure where the information that everyone is talking about needs rereview But I definitely think it's important to make sure that any explanations of metadata are actually clear and complete, having spent a lot of time attempting to understand what the different options are or what cases they apply to and finding
+
+Laura: the information confusing or missing vital information (especially in ONIX).
+
+Charles: this whole document is non-normative, it's just guidance
+
+George: is it a one-stop document with all information about accessibility metadata?
+
+Charles: right, it should be a really useful tool for a lot of publishers
+
+George: how long will it take to finish it?
+
+Charles: technically it's finished, we need feedback from the community
+
+George: maybe we can ask someone from BISG to check it
+
+Laura: I would very much like to read whatever this is, again, having spent a lot of time trying to understand what all the current documentation means and having to explain somethings to several people again and again because it is not intuitive (such as accessModeSufficient, which is deeply unintuitive).
+
+AvneeshSingh: Q1 2026 looks a good time to publish it
+
+Topic: Joint meeting of PMWG and APA on Thursday, October 30, at 13 UTC.
+
+AvneeshSingh: this is really about PMWG, but the meeting is next week, we need to run
+… APA sent us an agenda about topics they want to discuss
+… what is missing is what PMWG want to discuss
+… at the moment I think the only item in the agenda is the Use Case document for Extended Descriptions
+
+George: do we want to send the link to the document in advance?
+
+AvneeshSingh: Yes, we're waiting for the last feedback
+
+AvneeshSingh: Extended description use cases: https://github.com/w3c/epub-specs/wiki/Standardizing-Extended-Descriptions:-User-Stories,-Testing-Results,-and-Current-Limitations
+
+George: for me it's ready to go
+
+George: are we suggesting a DPUB ARIA role or a generic ARIA role?
+
+mgarrish: I think we can discuss with them
+
+Laura: I don't see why it wouldn't be something that could be available to the web as a whole. What would be the "problems" that doing it that way could cause?
+
+AvneeshSingh: there will be more people then APA chairs
+… so the discussion will be broader
+
+Charles: there is a broken link
+
+gpellegrino: yes, to a paragraph we removed
+… we should remove it
+
+CharlesL: maybe we can add a problem statement at the end, with the open questions
+
+gpellegrino: I'll do it
+
+George: on the web the summary/details solution works well, but still there is not semantic information that it's an extended description
+… we should identify it as well
+
+Laura: as a publisher, having the possibility to view extended description in a popup it would be useful
+… because with detail/summary field, we have to provide the extended description just below the image
+… and sometimes it's confusing, for use we need a way that is flexible in the user experience
+… and that the boundaries of the extended description are announced
+
+George: is the container enough? Section or aside?
+
+Laura: not really, screen reader stopped to announce the boundaries of these roles
+
+Hadrien: also for TTS it would be interesting to announce boundaries
+
+AvneeshSingh: do we need to mention something about it in this document?
+
+Laura: yes, I think we should add it
+
+Charles: what if we add it to screen-reader users?
+… adding a bullet point
+… another thing: maybe we should stress the fact that we have publishers asking for these roles
+
+George: I'm concerned about web people, that do not want to let people go out the webpage in a separate one
+
+Laura: right, that's why we need flexibility
+
+mgarrish: I think we should be clear that we are not asking browsers to implement special UI/UX
+… but having the role can help in special UI/UX in EPUB reading systems
+
+AvneeshSingh: that's right, even for screen reader it's DAISY who advocated for DPUB ARIA roles
+
+George: why not using aria-details?
+
+gpellegrino: reading system developer said having a declarative way it's much simpler to manage
+
+Hadrien: right, the more the semantic is declarative, the better it's for us
+… it's true that we don't control screen readers, but we control TTS
+
+AvneeshSingh: maybe we can change the heading from screen reader users, to text-to-speech
+
+mgarrish: yes, maybe we can say that this is an EPUB need
+
+AvneeshSingh: gregorio is going to update it.
+
+Topic: Any other business:
+
+Chris: https://pdfa.org/new-application-note-illuminates-pdfs-flexible-options-for-custom-metadata/
+
+Chris: AOB, the PDF Association has published a way to embed custom metadata in PDFs, like ONIX
+… for describing accessibility.
+
+gpellegrino: I think we should update the principles document.
+… for guiding implementers in use ONIX for PDFs
+
+Raw original minutes:
+
+https://www.w3.org/2025/10/23-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on October 9, 2025, at 15:00 UTC
 
 
@@ -9934,84 +10090,4 @@ George: it can be any type of report
 Mgarrish: URL is more known than URI.
 
 Madeleine: than there is the note "Let’s consider together whether to keep this comment or not"
-... about "This is very important as accessibility metadata can be generated by anyone, while an authoritative web page ensures the quality of the work done. "
-... we may remove "Third-party"
-
-gpellegrino: it is more about authentication of the certification
-
-Madeleine: what about "verify the accuracy of the metadata"?
-
-Avneesh: it is more about authentication
-... of the certification
-
-George: the report can be very detail, or very short
-
-George: scribe+
-Tzviya: scribe+ George
-
-George: We are going past the top of the hour. Several people had to drop off.
-
-Avneesh: Should we book another call to finish the wiki, for “Inaccessible” metadata  related discussion I would like to have bigger group.
-
-Tzviya: We can finish up to hazards today.
-
-George: finished certifier report
-
-George: moving to hazards
-
-<George> We finished the hazards. The updates are on wiki page.
-
-Avneesh: Based on availability of group member present, we can keep tentative time of next call as 14 UTC on Jan 31, which is the same time as today. And we can keep 15 UTC as second option. I will ask Gregorio and Charles about their availability.
-
-Link to original minutes:
-
-http://www.w3.org/2020/01/24-epub3cg-a11y-minutes.html
-
-## Minutes of EPUB 3 CG Accessibility TF meeting held on December 9, 2019, at 16 UTC
-Present: Avneesh, George, Julian_Calderazi, gpellegrino, wendyreid, laudrain, romain, laurent_, marisa
-
-Chair: Avneesh
-Scribe: wendyreid
-
-Avneesh: The previous meeting for this document was a few month ago
-... we got a lot of direction and action items from the meeting
-... Gregorio and Charles have made many edits and substantial progress
-... so we think it is in time to have another meeting to discuss it
-... some other distributors are implementing, and Julian has implemented it
-
-Julian_Calderazi: We implemented it on copyright pages, not on a website.
-
-Topic: Update for the changes made since the previous call:
-
-Avneesh: Gregorio and Charles, can you provide an update?
-
-gpellegrino: Charles and I have split the document into three documents
-
-Avneesh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/
-
-gpellegrino: the first one is the principles, how to display accessibility metadata
-... two techniques, one on ONIX and one on Schema metadata
-... techniques for implementers with links back to the principles
-... what we need to do in the CG is to elaborate the text on the different forms of metadata
-... some of the sections are only titles, no explanation or text
-... we need short descriptions for each
-... the techniques are ok, please review, but the principles need the most work
-
-Avneesh: From the high level view, the document is designed in two layers, the principles apply to whatever metadata format you use
-... the secondary layer is techniques, which would be updated more frequently
-... it currently supports ONIX and Schema, but could be expanded to MARC or others
-... could we get an update from Madeline for harmonizing schema.org accessibility metadata and ONIX?
-
-Topic: Update for harmonization of schema.org metadata with ONIX accessibility metadata.
-
-Madeleine: The update is that I've been working with Editeur on the schema and ONIX harmonization, there have been some additions to ONIX
-... I have a note out to meet with Graham, and I can provide an update once we've met
-... there are a few that won't be implemented, that are features of reading systems not metadata
-... there are some where, for example "screen reader friendly" but ONIX requires a number of fields and makes it more complicated
-... the crosswalk page is complicated in trying to explain that
-... I hope to have something clearer in ONIX
-... those are some areas I am hoping to see improvement
-
-Gpellegrino: http://www.a11ymetadata.org/the-specification/metadata-crosswalk/
-
-laudrain: I wanted to mention, with Gregori
+... about "This is very important as acce
