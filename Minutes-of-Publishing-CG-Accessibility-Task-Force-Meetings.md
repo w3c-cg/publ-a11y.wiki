@@ -1,4 +1,104 @@
 
+## Minutes of Publishing CG Accessibility TF meeting held on December 11, 2025, at 16:00 UTC
+
+
+Present: AvneeshSingh, mgarrish, GeorgeK, Jonas, Madeleine, Milena
+
+Regrets: Gautier, Charles
+
+Chair: AvneeshSingh
+
+Scribe: George
+
+Meeting minutes:
+
+Topic: Finalizing version 2.1 of Accessibility metadata display guide for digital publications:
+
+Avneesh: How far are we from release? We have note in ONIX techniques now for addressing Rick’s concern.
+
+Matt: The strings are the last step. This is with Gregorio, who is not with us today.
+
+Avneesh: Gregorio contacted Rick to source the workflow image. I think we have not received the source image yet.
+
+Avneesh: we can get the strings and the new image and then we can publish.
+
+Avneesh: What about approval from the group?
+
+Matt: we should have a resolution.
+
+Mgarrish: PROPOSAL: publish the 2.1 release once we finalize the strings and workflow image
+
+Mgarrish: +1
+
+George: +1
+
+Madeleine: +1
+
+JonasLillqvist: +1
+
+Milena: +1
+
+Avneesh: The motion is resolved.
+
+Topic: Are there more accessibility topics for which we should have joint task force for PMWG and Publishing CG?
+
+Avneesh: We invited the publishing cg on the last PMWG a11y meeting, where we discussed FXL. Are there other things we should be working on jointly?
+
+George: We are looking at what to work on individually or jointly?
+
+Matt: This group should continue work on the Expressing accessibility metadata in the package document.
+
+Avneesh: Is there any benefit to bring the Accessibility metadata display guide to the PMWG as a WG note?
+
+Matt: My worry is that when we bring it to the PMWG we will get a push to take it to Rec. The benefit of keeping it in the CG is the simplicity. Unless there is a reason, we should keep it here. These are guidelines, implementers can follow it as per their audience, we should not make process heavy for it.
+
+Avneesh: OK, we have the decision to keep these two documents in the CG. If PMWG members want to participate in development of these documents, they can easily join Publishing CG.
+
+Topic: Ideas for priorities for 2026?
+
+Avneesh: It would be nice to have a wish list.
+
+Matt: Were there some guides we were to work on?
+
+Avneesh: There will be the list of issues we have on accessibility metadata display guidelines.
+
+Matt: Package accessibility metadata guidance is also in pipeline.
+
+Topic: Any other business.
+
+Jonas: We have a chance to comment on the extended description item?
+
+Jonas: We do it differently; we put the description after the image. It is better experience for the end user. The current markup is complex and expensive to produce.
+
+Jonas: we would use the semantic attribute. and place the description after the image.
+
+George: are you producing documents specifically for the disabled community
+
+JonasLillqvist: Yes, we produce daisy books and transitioning to EPUB, specifically for disability community.
+
+George: Then you should participate in DAISY working group. We have in the specification the ability to use summary/details right after - more of a web thing - but if you have a scrolling view, it works fine
+
+George: you just put the semantic attribute on that element and extended description right below the image. It has an advantage for people with disabilities - not everyone wants to expand and read the description. The case where it is being produced in a daisy library I understand your approach and we should account for that but in the mainstream it messes up pagination and their layout. So two groups with two needs
+
+JonasLillqvist: we have some doubts about using expandable details going to EPUB as many users will read in a paginated view and that causes issues with expanding... we considered the details element and its an option but nobody in the Nordic libraries uses it currently... if it would be possible to use aria-details to refer to some other element in the text flow it would be better - we use an aside
+
+AvneeshSingh: so like a daisy producer note?
+
+JonasLillqvist: yes, as we started producing EPUB we've used aside instead of prodnote
+
+AvneeshSingh: aside can be used instead of paragraph to differentiate from the content but we didn't receive this kind of feedback so we should discuss further in January in the other group
+
+George: it would be great if you could join the TIES working group
+
+AvneeshSingh: as a daisy member you can join
+
+Avneesh: Wishing everyone Merry Christmas and Happy New Year!
+
+Raw original minutes:
+
+https://www.w3.org/2025/12/11-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on October 23, 2025, at 15:00 UTC
 
 
@@ -9930,164 +10030,4 @@ Scribe: gpellegrino
 Topic: Finalize the definitions and rationales for the principles document.
 
 Avneesh: first task is to work on definition of rationals that is on wiki.
-Avneesh: https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibility-Metadata
-
-Avneesh: we can move to the definitions wiki and it would be good to edit them live
-
-Madeleine: I can do live editing. For writing definitions assigned to me I used old documents
-... screen-reader friendly: description on the Wiki
-... it's not really formal
-
-Avneesh: do we want to make it more formal?
-
-George: I think it is clear
-
-Tzviya: I think part of the question is who is the audience
-... will it go to Schema.org?
-
-Avneesh: the audience are online bookstores (Ingram or Amazon)
-... that want to display metadata on their websites
-
-Tzviya: Will we pass this document to other groups in W3C (e.g. WAI)
-
-George: also libraries will use it
-
-Bill_Kasdorf: I'm in Disability Services Office project, I think that less formal and more simple stuff is really useful to DSO
-
-Avneesh: accessibility groups in W3C have an issue with the language they use. One discussion topic of Silver was to simplify the language.
-
-Madeleine: I think it should be less formal
-
-Avneesh: for now let's keep it more user friendly
-... it's more guidance, then a standard specification
-
-Madeleine: Rationale: Most available digital books include their content in true text and can report that they are screen reader friendly. Exceptions would include books where critical content is included only in images, such as graphs, charts, or equations presented as images, and books with a fixed appearance created by having an image of each page instead of true text.
-
-Bill_Kasdorf: is it only about books or about resources in general?
-
-Madeleine: the document is about "EPUBs" but we can use publication
-... all the instances of "book" will be replaced with "publication"
-... next is audiobook
-
-Bill_Kasdorf: at the end of the definition why "it is not required to use the book"?
-
-Madeleine: for example with images
-
-Avneesh: the definition of audiobooks we decided was "significant content can be listened"
-
-Tzviya: An Audiobook is a collection of audio resources grouped together by a reading order, metadata, and resources, all contained in a manifest.
-
-Tzviya: is it intended to cover audiobooks with the new specs in the W3C? or synchronized media?
-... general assumption is it will not include images
-... are we talking of all versions of audio or pre-packaged media?
-
-Bill_Kasdorf: For me the primary mode of consumption is audio, it is not a supplement to a book
-
-Madeleine: I will take out the work "entirely"
-
-Avneesh: ok, good
-
-Madeleine: rationale for audiobook
-
-George: instead of "text" should we have "publication"?
-
-Madeleine: yes, I will replace it
-
-Avneesh: Next: accessibility summary
-... do we want be specific with teachers?
-
-Madeleine: maybe that part can be in the rational instead of the definition
-
-tzviya: I thinks it is better in the rationale
-
-mgarrish: instead of teachers we can use "educators"
-
-Madeleine: rationale
-... I prefer "Must be before" instead of "can be made before"
-... do we want to put "educators" in the rationale?
-
-George: I think the definition will be used by Search Engines developers, maybe they will never see rationale
-
-Bill_Kasdorf: do we want in the AccessibilitySummary to include what it is not accessible?
-
-Avneesh: it is a different document: AccessibilitySummary document on how to write a good summary. For educators, we can keep it in both rationals and definition, so that people who skip reading one of the two do not miss out. 
-
-Madeleine: EPUB Accessibility Conformance definition
-
-Avneesh: It is accurate but quite complex.
-... may we have it more focused definition?
-
-tzviya: is it correct? the value of the field will be "WCAG A/AA/AAA"?
-
-Avneesh: right, or can be another specification
-
-tzviya: what is the values of this definition can take?
-
-mgarrish: it is always a URI: WCAG, EPUB Accessibility Guidelines, or other specifications
-
-Madeleine: in the previous document we said that if it is a known URI (WCAG or EPUB Accessibility Guidelines), the UI should report the LABEL and not the URI
-
-tzviya: I agree with George, it is easy to abuse of this metadata
-... if we make it flexible to point to any URI, it will be future proof
-
-Avneesh: do we want "EPUB Accessibility Conformance" as the static label or want to make it future proof by removing EPUB, i.e. instead of EPUB accessibility conformance: WCAG AA, we should have Accessibility Conformance: EPUB Accessibility (WCAG AA)?
-
-Madeleine: in EPUB Accessibility Guidelines you get more than in the WCAG (metadata, etc.)
-
-Avneesh: I think we should remove "EPUB" name to make this document more future proof. In future these guidelines can be used for WP based audio books, web publications and more.
-
-mgarrish: I like the idea to generalize it, so we can make some changes in the future release
-
-Madeleine: +1 for removing "EPUB"
-
-tzviya: where will we remove "EPUB"?
-
-Madeleine: only from the label
-
-tzviya: ok
-
-Avneesh: we can make this change, George can refine the definition
-
-George: all this conformance in W3C can be very controversial
-... with the European Accessibility Act it will be applied to all types of publications
-
-Avneesh: George can also fix the rationale
-
-Madeleine: Certified By definition
-... do we want to remove "EPUB"?
-
-Avneesh: sure
-
-Bill_Kasdorf: I would say created or published, because usably vendors created them
-
-Madeleine: rationale
-... do we want to generalize without pointing to a specific specification?
-
-Avneesh: ok
-Bill_Kasdorf: the metadata can be outside the publication
-
-Madeleine: ok so "when the metadata about the publication"...
-
-Avneesh: word "declare" maybe is better than "indicate"
-
-Madeleine: Certifier Credential: description
-
-tzviya: we should uniform the structure of the definition
-
-Madeleine: rationale
-... I think it is fine
-... I would remove "and conforms to the Accessibility 1.0 specification"
-
-crowd: yeah!
-
-Madeleine: Certifier Report definition
-... we can make it similar to the previous ones
-... URL or URI?
-... is a report or a list of features?
-
-George: it can be any type of report
-
-Mgarrish: URL is more known than URI.
-
-Madeleine: than there is the note "Let’s consider together whether to keep this comment or not"
-... about "This is very important as acce
+Avneesh: https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibil
