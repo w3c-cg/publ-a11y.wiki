@@ -2,7 +2,7 @@
 ## Minutes of Publishing CG Accessibility TF meeting held on December 11, 2025, at 16:00 UTC
 
 
-Present: AvneeshSingh, mgarrish, GeorgeK, Jonas, Madeleine, Milena
+Present: AvneeshSingh, mgarrish(Matt), GeorgeK, Jonas, Madeleine, Milena
 
 Regrets: Gautier, Charles
 
@@ -9958,76 +9958,4 @@ Topic: Google Search of accessibility metadata:
 
 Avneesh: Luc and I had a con call with Google search, Luc can you please summarize it.
 
-Luc: knowledge KB from Google, from all websites they are curating. they are not getting this from to many different places, they do have contracts from aggregators, from publishers, they get the onix feeds from publishers/aggregators one message, they don't have to reconcile from different sources, they want to add the a11y metadata, all the onix messages, they may not use everything right now, but they store all, they could use it in the future. When they build their Knowledge graph they are able to present from any title from any book a Knowledge card on right side with title / author with all the metadata, they have a module which links to where you can buy the book from resellers in the future if there is enough a11y metadata they could have a link to this data.
-..also said they will use the markup in the HTML page of the resellers not to feed the database but for usage when they crawl webpages Scripted HTML JSON but if they find HTML markup with schema.org if they find a11y metadata they may use it but in any case that would be a second thought because the KB is from the ONIX feeds.
-
-Avneesh: Some key points that we observed from the discussions:
-Natural language search on a11y metadata is not perfect, if there is schema.org metadata it would take the crawlers days or weeks to pull it up from the webpages and index. 
-better or more practical approach at this time is backdoor access, publishers, aggregators, retailers share ONIX metadata with Google. So, one should have ONIX metadata, and these entities must have a channel with Google.
-
-MADELEINE: do we know if publishers and retailers are putting this a11y metadata in their ONIX feeds?
-
-Luc: We are starting to do it, yes. soon as there is no issues in ACE then we convert from EPUB metadata to ONIX. In production in February.
-
-Avneesh: And big players like Ingram are already sharing ONIX with Google.
-
-Tzviya: Google may be the largest but there are more processors of schema.org than Google. we need to be cautious that we are metadata for google or for the world at whole.
-.. , want retailers to use this then we should continue to write our schema.org metadata and not just focus on ONIX.
-
-Gregorio: we do produce ONIX a11y metadata, books in print catalog we do send Google ONIX a11y metadata right now.
-
-George: request for search engines Google/Apple/Amazon. we are not just looking at Google
-... mention that they also use MARC and libraries, we are also starting to explore. is there a master list of Libraries.
-
-Luc: ONIX ebook distributions is done in ONIX for books we push everywhere for retailers for ONIX. very important.
-
-George: is Pearson Wiley, for Higher education
-
-Tzviya: its much harder for us to change ONIX metadata. 
-
-George: I know there are tools to go from ONIX to MARC
-
-Charles: ONIX metadata 2.1 doesn't really have a11y metadata but maybe this will change here in the US since Amazon will require 3.0 by the end of this year.
-
-Tzyia, we publish ONIX 3 for a few years but no one takes it.
-
-Avneesh: This was mainly for information, we can discuss it further in future calls. Lets move to next topic.
-
-Topic: Possibility of harmonization with MARC:
-
-Avneesh: https://docs.google.com/spreadsheets/d/e/2PACX-1vTBWK6YwcDNYQTjE5dodNsMaIqRDUWu9SLsNwiaAZIrGn3BKa7iVlnTM6Nw5aU_qFKMUBcThEXlQAds/pubhtml
-
-Avneesh: IFLA (International Federation of Library Associations and Institutions), DAISY Consortium is represented in IFLA, through Dipendra, who is responsible for work in developing countries in DAISY. He informed me about upcoming meeting of IFLA in March and asked for work items to propose. So, a proposal is submitted to harmonize schema.org / ONIX / MARC... , IFLA libraries are relying on MARC and they are starting this crosswalk, this work started from this.
-... there is a possibility that I would be speaking at this group in the future.
-
-George: LPD (Library Persons with Disabilities) if they will get into MARC that is great
-... , I need to get into this, IMLS work, and even in the Canadian A11Y summit.
-
-Madeline, I got this link from 2 different groups, it drew from the work I started but it misinterpreted some of it.
-
-Avneesh: when we can have our next meeting?
-... , next call on Feb 14, at 14 UTC.
-
-Original raw minutes:
-
-https://www.w3.org/2020/01/31-epub3cg-a11y-minutes.html
-
-
-
-## Minutes of EPUB 3 CG Accessibility TF meeting held on, January 24, 2020, at 14 UTC
-
-Present:
-Avneesh, wendyreid, mgarrish, gpellegrino, George, tzviya, Bill_Kasdorf, Luis, Perez, Madeleine
-
-Action Items:
-
-Editors of definitions and Rationales document (Madeleine, George, Charles, Gregorio and Avneesh) to improve the document as per the discussions.
-
-Chair: Avneesh
-
-Scribe: gpellegrino
-
-Topic: Finalize the definitions and rationales for the principles document.
-
-Avneesh: first task is to work on definition of rationals that is on wiki.
-Avneesh: https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibil
+Luc: knowledge KB from Google, from all websites they are curating. they are not getting this from to many different places, they do have contracts from aggregators, from publishers, they get the onix feeds from publishers/aggregators one message, they don't have to reconcile from different sources, they want to add the a11y metadata, all the onix messages, they may not use everything right now, but they store all, they could use it in the futu
