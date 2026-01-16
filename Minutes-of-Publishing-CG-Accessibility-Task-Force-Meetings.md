@@ -1,3 +1,180 @@
+## Minutes of Publishing CG Accessibility TF meeting held on January 15, 2026, at 16:00 UTC
+
+Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, gautierchomel, GeorgeK, gpellegrino, Jonas, Madeleine, MiiaK, Milena, Chris_S, mgarrish, Laura
+
+Chair: AvneeshSingh
+
+Scribe: gpellegrino
+
+Meeting minutes
+
+Topic: Expressing Accessibility Metadata in the EPUB Package Document
+
+AvneeshSingh: https://w3c.github.io/publ-a11y/epub-a11y-meta-guide/1.0/draft/
+
+mgarrish: we need to start having reviews on the document
+… we had some issues with Schema.org definitions
+
+mgarrish: we had some editors' calls, and we should have fixed most of them
+
+The document is still in a work-in-progress status
+… but you can start to read it, if you like, so to collect feedback
+
+AvneeshSingh: Do we have to complete something before EPUB CR?
+
+mgarrish: I would like to finish the main content of the document
+… we are not in a rush for the moment
+
+gautierchomel: it's a great work, I'll read it next week
+… I have a question about display transformability; we are working on Thorium CLI to being able to derive this metadata from the EPUB file
+… but it's complicated to calculate it
+… we are now thinking that any reflowable EPUB with access mode sufficient = textual, should have display transformability metadata
+… I think this should be commented somewhere
+
+GeorgeK: I think that if we have access mode sufficient = textual, then display transformability is true
+… to Matt: are all the terms in the document now?
+
+mgarrish: yes
+… to review the simplest way is with issues
+
+gpellegrino: in our opinion display transformability cannot be claimed automatically
+
+gautierchomel: in Thorium we have a new mode for reading that overrides the publisher/author CSS
+
+gautierchomel: https://w3c.github.io/publ-a11y/epub-a11y-meta-guide/1.0/draft/
+
+gautierchomel: I also would like to propose creating a label in github to track issues specific to this document
+
+<Laura> thank you! Yes, I got disconnected from the chat. Thanks for resending it. Do we have a review deadline?
+
+mgarrish: I want to complete all the essential piece in January or at most in February.
+
+CharlesL: maybe we can set the right issue template in the head of the document
+
+Topic: Next steps for Accessibility metadata display guide for digital publications.
+
+AvneeshSingh: What are the next steps for the Accessibility metadata display guide? We have an issue from Rick #761
+
+CharlesL: Change history for version 2.1 of the Accessibility Metadata Display Guide:  https://github.com/w3c/publ-a11y/issues/761
+
+mgarrish: I think the changelog was not compiled
+
+gpellegrino: yes, we missed it, sorry
+
+GeorgeK: should we link the PR?
+
+mgarrish: yes
+
+AvneeshSingh: what are the next steps for moving forward the guide?
+
+gpellegrino: maybe we can do a little bit of triage work in an editor’s call
+
+AvneeshSingh: maybe we should mention the implementers somewhere...
+
+GeorgeK: maybe in a blog post
+
+Laura: (Going back to the document review, to whom do we send typos? "Any credentials help by the evaluator" should be "any credentials held by the evaluator")
+
+gpellegrino: I think there is no urgency of releasing next version quickly. May be other work can be prioritized.
+
+AvneeshSingh: Yes, I think we can focus on extended description, ARIA, and some other urgent work...
+
+Laura: when the extended description will be discussed?
+
+AvneeshSingh: the 22nd, in PMWG a11y meeting.
+
+Topic: Status update for Accessibility metadata crosswalk?
+
+CharlesL: on the crosswalk we had an editors' call recently
+… we discussed the GitHub issue that we planned for this version
+… we are now pretty confident to open it for review
+… the question is: do we want to move this document from schema.org repository to our group repository?
+
+mgarrish: yes, it's becoming less a specific Schema.org document and more a publishing document
+
+CharlesL: Here is the link to the latest editors Draft.  https://w3c.github.io/a11y-discov-vocab/crosswalk/#:~:text=Copyright%20%C2%A9%202025%20the%20Contributors,for%20discussion%20of%20this%20specification.
+<CharlesL> https://w3c.github.io/a11y-discov-vocab/crosswalk/
+
+mgarrish: it's a question about who owns the document and can update/publish it
+
+Laura: If we have it published as the publishing document, it would still be very clearly linked to Schema.org, right? It seems logical to me that it's under this group's umbrella because it's not about what the metadata means, it's about how to use it.
+
+gpellegrino: I agree to move it
+
+AvneeshSingh: What about Madeleine?
+
+Madeleine: I agree
+
+GeorgeK: I agree too
+
+Laura: Also, for me it makes more sense to move it
+
+AvneeshSingh: the proposal is to have the crosswalk to be published by Publishing CG, while maintaining the Schema.org a11y values doc remains in the vocabulary group
+
+Laura: is there a "guide” to use this metadata and explain it?
+
+mgarrish: it's the EPUB metadata guide that we're editing
+
+Laura: is it ONIX mentioned as well in the document?
+
+Chris_S: the ONIX is managed by EditEUR and the national reference for the USA is BISG
+
+Laura: Thanks, all!
+
+Chris_S: The crosswalk is to highlight the matches between Schema.org and ONIX
+… if you see something in the crosswalk that doesn't make sense, open an issue for that
+
+Madeleine: who maintains the Schema.org vocabulary is me and Charles, you can reach us
+
+AvneeshSingh: proposed: Bring a11y metadata crosswalk in Publishing CG (under a11y TF) and release it
+
+Gpellegrino: +1
+
+Mgarrish: +1
+
+Chris_S: +1
+
+MiiaK: +1
+
+Jonas: +1
+
+CharlesL: +1
+
+gautierchomel +1
+
+Milena: +1
+
+GeorgeK: +1
+
+Madeleine: +1
+
+Laura: +1
+
+AvneeshSingh: resolved
+
+CharlesL: I would like to thank Madeleine, Chris, Gautier and Matt for the helping with the document
+… there is also a work going on MARC
+
+CharlesL: the library group is now working on some fundamental principles
+
+ChrisOliverOttawa: Yes, to be sure that we're going in the right direction
+
+Jonas: Charles mentioned that the crosswalk may not work in both directions ONIX <-> MARC, passing the values from ONIX to Schema.org and then from Schema.org to MARC
+
+Madeleine: it may not be round-trippable. So, there may be details that are obscured. but you should be able to go from ONIX to Schema.
+
+Jonas: it seems it’s not all cases.
+
+Madeleine: if you have issues please provide them. We would appreciate that.
+
+Chris_S: Yes, agree with Madeleine
+
+Resolution: Bring a11y metadata crosswalk in Publishing CG (under a11y TF) and release it
+
+Raw original minutes:
+
+https://www.w3.org/2026/01/15-pcg-a11y-minutes.html
+
 
 ## Minutes of Publishing CG Accessibility TF meeting held on December 11, 2025, at 16:00 UTC
 
@@ -9958,4 +10135,4 @@ Topic: Google Search of accessibility metadata:
 
 Avneesh: Luc and I had a con call with Google search, Luc can you please summarize it.
 
-Luc: knowledge KB from Google, from all websites they are curating. they are not getting this from to many different places, they do have contracts from aggregators, from publishers, they get the onix feeds from publishers/aggregators one message, they don't have to reconcile from different sources, they want to add the a11y metadata, all the onix messages, they may not use everything right now, but they store all, they could use it in the futu
+Luc: knowledge KB from Google, from all websites they are curating. they are not getting this from to many different places, they do have contracts from aggregators, from publishers, they get the onix feeds from publishers/aggregators one message, they don't have to reconcile from different sources, they want to add the a11y metadata, all the onix messages, they may not use everything right now, but they store all, they could use it in th
