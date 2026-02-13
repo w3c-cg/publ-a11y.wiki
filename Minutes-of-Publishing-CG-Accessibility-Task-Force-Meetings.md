@@ -1,3 +1,145 @@
+## Minutes of Publishing CG Accessibility TF meeting held on February 12, 2026, at 16:00 UTC
+
+Present: Avneesh Singh, Charles L., Chris S., Chris Oliver, George K., Gregorio P., Madeleine R., Matt G., Malina, Jonas Lillqvist, Jim
+
+Chair: Avneesh Singh
+
+Scribe: Charles L.
+
+Meeting Minutes
+
+Topic: Public Comment on Proposed DCMI Term: Accessibility Note
+
+Avneesh Singh: An email was received today regarding a new DCMI field similar to accessibilitySummary, Thanks to Phil for the email; this one is more generic. The main question is whether we need to respond in the issue tracker or not.
+
+Matt G.: We already have the schema.org property. They can propose this and a dc:terms property outside of what we do. I am surprised, but I don’t see anything to be concerned about.
+
+Gregorio P.: Is this a text field? I think it’s fair, but we in EPUB world are moving away from free-text accessibility information to focus on machine-readable metadata. This seems a little backwards. Those are my concerns.
+
+Avneesh Singh: a11ySummary is also freeform, similar to the new proposal. The difference is that we do not repeat machine readable things.
+
+Gregorio P.: True, we state not to duplicate information that is machine-readable, and it’s not a required metadata field.
+
+Avneesh Singh: Not sure if they discuss our work specifically. We could provide links to them. Agree, Gregorio?
+
+Gregorio P.: Yes, I will add a comment with a link to our work.
+
+Avneesh Singh: We can provide link to the Package metadata document.
+
+Matt G.: Dublin Core is more minimalist. Having them include this field is a good thing. EPUB is a unique distribution format. I think it’s valuable that the machine-readable metadata is also available to them.
+
+George K.: Will this complicate the crosswalk?
+
+Avneesh Singh: I don’t think so.
+
+Chris Oliver: We don’t have practical guidelines yet. Our gut reaction is that this is a very general data element. It is difficult to treat it in a meaningful way in an automated environment. There is no granularity. No formal response yet. The IFLA accessibility metadata network may be relevant.
+
+Gregorio P.: I am on that group.
+
+Topic: Review of Expressing Accessibility Metadata in the EPUB Package Document
+
+Avneesh Singh: https://w3c.github.io/publ-a11y/package-metadata-authoring-guide/
+
+Avneesh Singh: Package metadata guide. Please provide feedback to Matt, Charles, and Madeleine.
+
+Matt G.: I finished a second pass. It is mostly a request for folks to provide feedback. I will start addressing the points Gregorio raised. We tried to make it complete but not as strict as WCAG. For example, what can claim an accessibility feature. If there is confusion, please speak up about our descriptions or vocabulary. Feedback is welcome.
+
+George K.: All PRs have been merged?
+
+Matt G.: Yes, please get the latest from the main branch.
+
+Gregorio P.: I still need to finish reading the document; it is very comprehensive. I was thinking that maybe having a decision tree or checklist could help content creators. For example, if the only images are cover, author, or decorative images, then this is not a visual AM.
+
+Matt G.: I agree, maybe as an appendix. AccessMode and AccessModeSufficient are the most complicated to describe. We could mirror what we did in SMART. We could document the logic of the SMART tool and reference SMART in this guideline. We could add a note with a link to SMART.
+
+Topic: Review of Extended Descriptions Explainer
+
+Avneesh Singh: https://github.com/w3c/publ-a11y-extended-desc/blob/main/README.md
+
+Avneesh Singh: This is an explainer document from PMWG that we are bringing into the community group for review. Once we are satisfied, we will invite the APA chairs to review and provide feedback. Are we ready?
+
+George K.: I think it is really good. This is not a specification, only a proposal. It is in good shape to share. There is a heading “Not Goals” that I was not expecting.
+
+Matt G.: Maybe “Out of Scope.”
+
+Jim: Perhaps “Non-goals.” Is fine.
+
+George K.: We talk about other types of elements that may need extended descriptions. Do we need to clarify that this is not just for images? The examples use images, but any HTML element could be used, and aria-details is allowed on any element with an ARIA role. We may not need to explicitly say it.
+
+Avneesh Singh: That could make the document bigger. Yes, we have explained it. I added some text from Janina about principal programmatic accessibility semantics. Was that removed or rephrased?
+
+Jonas Lillqvist: I reviewed the document and have some minor feedback for whoever is editing it. One important issue: towards the end, in “Implementation,” for extended descriptions adjacent to the content using an aside, the reference to the details is via a link, which is not what we want for this technique. The aria-details should point directly to the details element. I can send my corrections or post them in an issue.
+
+Avneesh Singh: Are there two examples or one?
+
+Jonas Lillqvist: There are two examples: one adjacent, and the other when the description is in another section or file. In the second case, we use the link technique.
+
+Avneesh Singh: Should we have one example pointing directly to the description without using a hyperlink?
+
+Jonas Lillqvist: We already have an example like that earlier in the document, but the semantic attributes are missing there. The examples appear again with the ARIA attributes. There seems to be a mistake because the link is used in the details example.
+
+George K.: Please post this as an issue so we can all comment. I missed that when I read it.
+
+Jonas Lillqvist: Okay, I will do that.
+
+George K.: The exact language that Janina pointed out as problematically identifiable could be added verbatim. I am not sure if it is still there.
+
+Avneesh Singh: I will check.
+
+Topic: No MARC 21 equivalent for accessModeSufficient - guidance requested: #781
+
+Avneesh Singh: https://github.com/w3c/publ-a11y/issues/781
+
+Jonas Lillqvist: There have been discussions with the National Library of Finland, which receives ONIX metadata from publishers and is now receiving accessibility metadata. They are planning to ingest it this year, so they will need to convert it to MARC21 records. Their plan is to use Schema in MARC21, which seems more practical. The ONIX code 196/52, which is accessModeSufficient = “textual,” and the other accessModeSufficient values do not have anything listed in the MARC21 column in the crosswalk. The open question is how this might be preserved in MARC21. The specific 341 field in MARC does not have a subfield that corresponds to AMS and is not free text, so field 532 does not seem suitable.
+
+Chris Oliver: I am not an expert; that would be Chris Carr. I can bring this issue to the Canadian proposal for new changes at the MARC Advisory Committee meeting next week. I know AccessModeSufficient was very difficult. I can refer this to them.
+
+Gregorio P.: Chris Saynor is also involved with this, and it is still a discussion in progress. I do not think a decision should be made yet, as things may still change.
+
+George K.: Jonas, it seems I am getting you involved in many meetings, this group, Gregorio, and both Chrises. I think this would help with the folks from Finland. We have been pointing people there. Is this an official IFLA group to approach this MARC issue?
+
+Chris Oliver: IFLA is not responsible for the MARC 21 format. Many different countries are in this group. Sending this to one of the bodies that is part of the MARC21 committee would be best. The Finland group has been part of IFLA, and the National Library of Finland is part of this discussion. It is not an easy issue with AMS. When they developed MARC field 341, they looked at what Schema was doing and created something that would capture that.
+
+Avneesh Singh: In EPUB 1.2, AccessModeSufficient is now mandatory.
+
+Chris S.: The subgroup we are on, “Satu,” is part of our group. What goes into MARC is a major debate in the library world. Many libraries depend on this information from publishers. You need to understand what AMS really means, which is challenging.
+
+Jonas Lillqvist: Satu was the person who raised this question. I think there is a sense that the expertise in this group and the crosswalk editors is needed in this discussion.
+
+Chris S.: Can you have Satu bring this up to the group? We need input from the library group. We made it very simple in the crosswalk. Please have her bring it up in the committee so it will be discussed in both groups. The Electronic Publishing Metadata subgroup, which she co-chairs, includes me and Gregorio.
+
+Chris Oliver: For EBooks, she is co-chairing with Chris Carr.
+
+Jonas Lillqvist: Okay, I will tell her to bring it up in the group.
+
+George K.: I have heard that the IFLA group may feel it is too complicated and that sub-codes could provide a mapping. This could relate to our crosswalk. This is still in the early stages.
+
+Chris Oliver: Next week is very important. A proposal to break up the data more specifically is going before the MARC21 Advisory Committee (MAC). I am on the email lists and there have been many comments so far. It will be interesting to see what comes out of it in the next two weeks. UNIMARC is doing something completely different, but it is not as widely used. They are also in the very early stages.
+
+Avneesh Singh: After 10 years, we can finally have this as a mandatory field in the EPUB 1.2 Accessibility Metadata.
+
+Topic: Clarify mapping of ONIX codes without Schema equivalents to MARC 21 field 341: #780
+
+Avneesh Singh: https://github.com/w3c/publ-a11y/issues/780
+
+Jonas Lillqvist: This is part of the same group of questions. Satu noticed that there are ONIX codes that do not have a Schema equivalent but still map to 341 if Schema is used for the mapping, which is still an open question. This needs to be discussed in the IFLA group.
+
+Chris S.: The ONIX record covers the whole supply chain. Code 196 may be beyond what EPUBs need. When Chris Carr was looking to get a simple mapping next to every value, there might not be an equivalent value. Some new items may need to be added to Schema. ONIX covered DAISY formats, which are outside the scope of this group, and that is why there is not a direct mapping with Schema.
+
+Chris Oliver: I will bring this up. Thanks.
+
+Charles L.: Please do bring up any suggested new Schema values that we should consider.
+
+Madeleine R.: +1 to Charles. The crosswalk reflects what already exists, but it can help us identify future needs in Schema values.
+
+George K.: Chris O., in MARC you have 341 and 342, which use subfield letters. It cannot be a term like accessModeSufficient, but there would be a mapping.
+
+Chris Oliver: We have sub group represented by letters.
+
+Raw original minutes:
+
+https://www.w3.org/2026/02/12-pcg-a11y-minutes.html
+
 ## Minutes of Publishing CG Accessibility TF meeting held on January 15, 2026, at 16:00 UTC
 
 Present: AvneeshSingh, CharlesL, ChrisOliverOttawa, gautierchomel, GeorgeK, gpellegrino, Jonas, Madeleine, MiiaK, Milena, Chris_S, mgarrish, Laura
@@ -10022,117 +10164,4 @@ Tzviya: I don't think this adds anything, and as Bill says there is potential fo
 Bill: I agree Tzviya, we want publishers to use this they are creating this and I can imagine that a publisher will resist marketing materials so as long as it is accessible to some people they won't use it.
 
 Naomi: distinction between inaccessible and it missing some accessibility features, it won't be understood by those that just stumbled across it. So I feel it could be misunderstood.
-MADELEINE: ONIX comes out of trade community, so I would have thought that they would be comfortable with this.
-
-Avneesh: we would need equivalent in Schema and MARC. If someone wants to put it in to ONIX then they can do that but maybe we shouldn't include it.
-
-Luc: a11y features metadata or say inaccessible.
-
-MADELEINE: having that present then they wouldn't have to include the a11y metadata?
-
-Luc: if it says its inaccessible, maybe there is an acceptation for this book, company is too small, or it completely changes (comic book no text) only description of images of text, there may be exceptions, asked to publishers refer to this book as inaccessible and why they could make it this way. I am just wondering.
-
-Gregorio: if we check a book comic book and we know it not accessible for us we tell the end user and we know its not accessible to blind people.
-
-Gpellegrino: right username now :)
-
-Avneesh: maybe like Charles said we need to qualify this.
-
-Naomi: if we have this binary then we need to figure out where that line is. what if I have an EPUB with video without captions would that make it inaccessible do we require WCAG-AA
-... , we have all ways to say this accessModes, hazards. What if you miss one thing is it now inaccessible?
-
-Avneesh: optimized publication it does not meet WCAG but is very accessible to a certain group eg. audio book
-
-Naomi: if we start qualifying this flag it becomes difficult to manage
-
-Madeleine: we are not here to decide to add more metadata, just ONIX has this right now.
-
-Naomi: I agree
-
-George: I agree with this and when we talk to folks from EU we may add it back depending on what they want. We do have optimized publications and Acessmode Visual.
-
-Tzviya: it is in our best interest not to include this and there is no way we would get this into schema.org
-
-Gregorio: we don’t' have a way that something is missing.
-
-MADELEINE: accessMode tells us if there are images in the book (ie. Visual)
-
-Luc: default won't be inaccessible anymore, by exception that one may be inaccessible.
-
-Gpellegrino: maybe as an issue
-
-Avneesh: we could keep it as a candidate (below the document) getting it implemented then we need to tighten the definition.
-
-George: is this a binary like WCAG, if you meet A then its accessible then if you don't meet A then it is inaccessible. without getting it into schema.org
-
-MADELEINE: maybe, this document doesn't say you can't add this metadata, like LIA wants a way to say that something is inaccessible, we are not recommending to the larger community that they should start using it.
-
-Avneesh: lets drop it for now, but maybe in the EU wants to include it we can review this.
-
-Bill: we are going to delete this from this document.
-
-Avneesh: Yes
-
-<Naomi> +1
-
-MADELEINE: I will delete this from the wiki
-
-Gregorio: I will remove it from the ONIX / Schema.org techniques.
-
-MADELEINE: All Accessibility Metadata
-... • Definition: It is a pointer to show the listing of all the accessibility metadata of the publication. It can be a hyperlink to another page or can be listed in HTML summary/details element. It should include metadata for accessibilityFeature, accessibilityHazard, accessMode, accessModeSufficient and all the accessibility metadata and conformance metadata listed above.
-
-• Rationale: A complete list of accessibility metadata is important for advance users who would like to know presence of specific accessibility features in the publication. This listing is also important for verification of the user friendly interpretation of the accessibility metadata.
-
-Madeleine: may want to do a pass to harmonize capitalization etc. By “user-friendly” this page right here, how can we say that more clearly?
-
-George: by using (self reference)
-
-MADELEINE: a11y metadata provided on (this page) What is the name of this document?
-
-Avneesh: principles?
-
-MADELEINE: provided according to this document.
-
-George: User experience guide?
-
-MADELEINE: Rationale: A complete list of accessibility metadata is important for advanced users who would like to know about the presence of specific accessibility features in the publication. This listing is also important for verification of the interpretation of the accessibility metadata provided according to this user experience guide.
-
-Luc: wondering, related to A11Y Summary?
-
-MADELEINE: A11Y Summary is a Human readable, this provides that but this is also including a data-dump of all the accessibility metadata.
-
-Luc: I don't understand what it contains Schema, ONIX, ?
-... , is this on some website?
-
-Avneesh: Vital Source was doing this and was dumping all the metadata into their web page.
-
-Luc: It could be something extracted from the ACE report.
-... yes that could true
-
-Luc: if we don't go down the line on how this should be coded it may not be useful to websites, or instead for advance users will they be able to read JSON LD / schema.org codes?
-
-Avneesh: first page is user friendly, this is a technical page for more details
-... , we can bring this example into this document.
-
-Luc: if I have a link to the metadata would be interesting.
-
-George: A different topic, in EPUB Accessibility specs, conformsTo in spec, if you have conformsTo then CertifiedBy is a required field.
-
-Avneesh: if someone is claiming WCAG-AA then we need to know who is saying that.
-
-Charles: Can you have the opposite, have a certifiedBy without conformsTo.
-
-Avneesh: I don't remember but may need to look at that closer next time we review the specification.
-
-Avneesh: Before we move to the next topic, what are the next steps. We have finalized the definitions and rationales, now we should move this content to principles document. Gregorio and Charles, you were working on the principles document, who will like to copy it to it?
-
-Gregorio: I will move the definition rationales from wiki to Principals document.
-
-Avneesh: There is another issue that we should discuss next time. The schema.org techniques document it includes EPUB techniques we should rename this document to be more in line with what’s in the EPUB.
-
-Topic: Google Search of accessibility metadata:
-
-Avneesh: Luc and I had a con call with Google search, Luc can you please summarize it.
-
-Luc: knowledge KB from Google, from all websites they are curating. they are not getting this from to many different places, they do have contracts from aggregators, from publishers, they get the onix feeds from publishers/aggregators one message, they don't have to reconcile from different sources, they want to add the a11y metadata, all the onix messages, they may not use everything right now, but they store all, they could use it in th
+MADELEINE: ONIX comes out of trade community, so I would have thought that they w
