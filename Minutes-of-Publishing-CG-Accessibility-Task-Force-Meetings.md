@@ -1,3 +1,151 @@
+
+## Minutes of Publishing CG Accessibility TF meeting held on March 26, 2026, at 16:00 UTC
+
+Present: Avneesh Singh, Charles L., George K., Gregorio P., Jonas Lillqvist, Matt G.
+
+Chair: Avneesh Singh
+
+Scribe: George K., Charles L.
+
+Meeting minutes
+
+Topic: Frequency of meetings
+
+Avneesh: How frequently? We are slowing down in the CG. Should we only have one broader group meeting a month and keep the second slot open? We may use it for editors' meetings.
+
+Matt: We are winding down on a lot of things. It is probably more productive to have fewer calls and have the editors work on issues.
+
+Gregorio: It is always the same people on the call. I agree to slow this down and speed up other activities in other groups.
+
+Decision: We will have one meeting on the second Thursday and keep the fourth Thursday open, and utilize it for editors' meetings whenever required.
+
+Topic: Implementation of DPUB ARIA roles
+
+Avneesh: DPUB-ARIA roles discussion.
+… We had a meeting with Vispero, and they have implemented about half of them. They said they can implement the rest, but they would like to see wider adoption.
+… How do we encourage this in publishing?
+
+Gregorio: There is a small expert group — Jonas, Richard, Laura, and Gregorio — working with the InDesign team.
+… We worked with the engineers to have DPUB-ARIA included in the defaults. There is a list of attributes identified as default.
+… There are also custom attributes that can be defined. All ARIA roles can be specified. There is a lot of education that needs to take place, but at the software level it is possible.
+… It is now possible to include semantic information.
+
+George K.: I reviewed the NVDA issue, which has around 30 comments. People were saying some of these attributes are redundant — for example, abstract — as most of the time there will be a heading. The same applies to glossary. There is concern about duplicate reading.
+… I emailed Noelia, who has written add-ons for NVDA, to get her thoughts.
+… She thought it was not a good candidate for an add-on and more of a core issue.
+… This is still being explored.
+… It is not clear how to prevent double reading.
+… What about multiple languages?
+… I wrote an article that Sarah is reviewing: implementation of ARIA roles by publishers, with the advantage of InDesign as part of XML workflows.
+… GCA has required DPUB-ARIA roles for several years.
+… There is a call for assistive technologies to implement it, highlighting the importance of these roles in read-aloud.
+… Also relevant for production of audiobooks from EPUB. The article ended with a call for support for DAISY tools, KB, etc., and a request for donations in the footer.
+
+Avneesh: For double reading, we proposed verbosity levels.
+
+Charles: Do we have a list of the roles that are supported?
+… I heard that there is an option for custom attributes in InDesign?
+
+Gregorio: Every element in InDesign uses styles, and the styles can be applied.
+
+All the attributes are supported.
+
+Charles: We could create a best practice guide for implementation in InDesign.
+
+Avneesh: We may be reluctant to take this on, and LIA or others could provide training.
+
+Charles: This sounds like something Laura would want to produce.
+
+Charles: If it is going to improve the semantics of documents, it would be good.
+
+Avneesh: I do not want to enforce anything on people if it comes in the way of their business. Better to have a word with them.
+
+Matt: We have had trouble getting DPUB into publishers’ workflows.
+… We have also had trouble with redundant attributes.
+… I wonder if we should review the roles and see if they need to be pared down.
+… We should only recommend attributes that are really needed.
+… We could reduce it to a smaller, more useful set.
+
+Avneesh: I will send out the proposal we developed in the past. It markes priorities of roles based on double reading, and recommendations for verbosity level.
+… We could deprecate attributes easily, but we do not have a full picture of who is using them. I remember Luc Audrain mentioned that they use semantic information extensively in their production workflow.
+
+Charles: While reading along and stopping and coming back to a section, the DPUB-ARIA roles inform the reader where they are.
+
+Matt: Some of these things can be done without the semantics.
+… It would be interesting to find out how widespread the use of these roles is.
+
+Gregorio: Publishing content is more structured than the web. Publishers use semantic information, and color and layout are also widely used.
+… A guide is needed to explain the semantics. There is confusion in the publishing industry.
+… Headings and sections are marked up differently. A publishing-focused approach could be beneficial.
+
+George K.: Looking at Vispero/JAWS implementation, they may have used our suggestions — the highest priority ones, where we show how they would be used.
+… Revisiting this would be useful.
+… I would like to know how publishers use them in their production processes.
+… I understand how screen reader users benefit, but it would be good to understand the benefit for publishers.
+
+Matt: There are things that are not obvious. Some headings, for example, are redundant.
+… Let’s look at what is really helpful. I want to do a detailed review.
+… It makes a stronger case for implementation if we can clearly explain why they exist.
+
+Gregorio: InDesign itself is not used directly in the production workflow. However, the roles become useful when exported to EPUB.
+… This semantic information can be used in reading systems — for example, making a single chapter available.
+… These roles could be useful.
+
+Charles: I see cases where elements like dedication do not have a heading, and it is useful to have this information announced.
+
+Matt: Dedication is needed because it does not normally have a heading. We can make a strong case for using these attributes.
+… Some attributes are redundant. Do we need all of these semantics?
+… It would be useful to review the list and identify the most helpful ones.
+
+Jonas Lillqvist: This suggests that it is context-dependent whether these roles are needed. Guidance is needed to avoid redundancy.
+… It would be good to explain why they are necessary.
+
+Avneesh: We can go into a deeper discussion in the future. Screen reader behavior in the real world is a bit different.
+… Screen readers do not announce “chapter” when hitting a heading. Instead, they announce it when entering a section element with DPUB-ARIA roles. Then, moving down, they announce the chapter name such as “Alice’s Home.”
+… It is rare to see names like “Chapter 1.”
+… Similarly, dedication does not always have a heading.
+… Some headings overlap, such as “abstract,” which usually already has a heading.
+… We have marked such ARIA roles as low priority in our document.
+… This is also language-dependent. We should not make decisions based only on English publications.
+
+Topic: Issue #2846: Simplify evaluator metadata
+
+Avneesh: https://github.com/w3c/epub-specs/issues/2846
+
+Matt: Issue 2846. Do we need these refinement chains? Double refinement chains make it complex to extract information from the package document.
+… This was not in version 1.0. I wonder how many people actually include multiple conformance claims.
+… Can we simplify the spec by saying that if you have multiple claims, then use refines; otherwise, keep it simple?
+… For simplicity, we should accommodate both. The only thing we really need refines for is the certifier credential.
+
+Avneesh: Does refines go beyond accessibility? Is it used for contributors as well?
+
+Matt: It can be used. It is only needed when you have multiple claims to link metadata parts.
+… It was never normative.
+
+Charles: Macmillan has multiple conformance statements. Other publishers do as well.
+… We have been promoting the use of refines when needed.
+… If there is only one certifier credential and certifiedBy, then refines is not needed.
+
+Matt: That is correct, and we can provide examples.
+
+Charles: We should update the section to clearly explain when to use refines. If you only have one, then you do not need refines.
+… If you have multiple, then you will need it.
+
+Gregorio: In ONIX, you can have only 0 or 1, so multiple is not allowed.
+
+Matt: In ONIX, you would pick the primary.
+
+Avneesh: Does this decision need to happen in the PMWG?
+
+Matt: Yes, we should do it in a PR so it is visible to the PMWG.
+
+Avneesh: We will review the PR after Matt makes the changes.
+
+Raw original minutes:
+
+https://www.w3.org/2026/03/26-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on February 12, 2026, at 16:00 UTC
 
 Present: Avneesh Singh, Charles L., Chris S., Chris Oliver, George K., Gregorio P., Madeleine R., Matt G., Malina, Jonas Lillqvist, Jim
@@ -9893,275 +10041,4 @@ Thanks all!
 Summary of Action Items
 
 * ACTION: Avneesh to add a new issue to explore Low Vision Friendly 
-* ACTION: Madeleine to draft language for both techniques docs that distinguish book features from reading system features 
-
-Original raw minutes:
-
-https://www.w3.org/2020/03/24-epub3cg-a11y-minutes.html
-
-
-## Minutes of EPUB 3 CG Accessibility TF meeting held on, February 14, 2020, at 14 UTC
-
-Present: Avneesh, Julian_Calderazi, tzviya, Naomi, laudrain, alexgrover, George, Bill_Kasdorf, Charles_L, MattG
-
-Regrets: Gregorio
-
-Chair: Avneesh
-
-Scribe: Madeleine
-
-Topic: further improvements required on principles and techniques documents.
-
-Avneesh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/
-
-Avneesh: How's the document looking?
-
-Laudrain: please add me to the reviewers
-
-Avneesh: Yes
-
-Avneesh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/8
-
-Laudrain: it isn't all schema techniques
-
-Madeleine: Schema and more? Schema plus? It is useful to reference Schema.org or name recognition
-
-Avneesh: Embedded metadata techniques? But it is good to have schema.org in the name
-
-Bill: Techniques for displaying Schema.org and other standard accessibility metadata
-
-Avneesh: too broad?
-... Expect to keep separate docs for internal and external metadata
-
-Charles: Internal with a11y, schema, and epub metadata
-
-Tzviya: not internal vs external. Hope to have wider usage
-... Prefer to have fewer documents, although I understand why we have schema techniques separate
-Master document that links all of them
-
-Avneesh: linking is good
-... schema.org is not complete and so we need dc:conformsTo and epub terms
-
-CharlesL: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/
-
-CharlesL: this link is the overarching techniques doc that links the others
-
-Madeleine: be sure we promote the central techniques doc that links to all of them
-
-Avneesh: It is useful for editor for each kind of metadata to have their own doc to edit
-
-Madeleine: and easier for implementers to read their own examples without others mixed in
-
-Mattg: if it is about package documents metadata, why not say that?
-
-Madeleine: who is the audience and what will they find most recognizable or persuasive?
-
-Tzviya: the ones added to schema are to enable the use of schema.org, so we could call it that
-
-George: marketing and communications around this area need intro document to explain the principles.
-... link to other techniques is good, but one thing to bookmark for finding again
-
-Bill_Kasdorf: encourage publishers to put it right on their web site
-
-Laudrain: Retailer needs to read ONIX doc. If getting EPUB, needs to understand to look in the package document
-
-Laudrain: https://www.epagine.fr/list-53692/livres-numeriques-accessibles/
-
-Laudrain: French retailer epagine is linking to accessible books. Using ONIX feed.
-... will ask contact there to look at these documents and ask if it is clear. Should also localize to French, Italian, etc.
-
-Tzviya: +1 to mattg
-
-CharlesL: +1 as well
-
-Mattg: Techniques for display of schema.org metadata, not techniques FOR schema.org metadata
-
-laudrain: MARC will be transferred from national library, outside the book
-
-CharlesL: or External: ONIX, External: MARC etc.
-
-George: Name consistently.
-
-Madeleine: Techniques for the display of schema.org and (others) accessibility metadata, Techniques for the display of ONIX accessibility metadata
-etc.
-
-Avneesh: We have consensus on the approach suggested by Matt. We can come up with the name in issue tracker.
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/6
-
-
-Charles: that isn't a w3c standard page
-
-mattg: This is CG report so we do not need to do like W3C specs. Here is EPUB 3 CG report page that we did:
-https://www.w3.org/publishing/epub3/
-
-Tzviya: agreed that we need to follow w3c style.
-
-Mattg: can use a simpler style link this one for epub3
-
-<CharlesL> agree with Matt
-
-Avneesh: Lets follow the CG report practices for the documents. Matt can help the editors where ever required.
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/4
-
-<Avneesh> Accessibility Conformance: EPUB Accessibility (WCAG AA)
-
-CharlesL: +1
-
-Laudrain: +1
-
-Madeleine: that is the specific term for epub acc
-... section 2.4 of the techniques doc is called "EPUB Acc Conformance" which shouldn't be the section title
-
-Tzviya: People mostly have heard of WCAG and that's what they know best
-
-Laudrin: publishers in epub production don't know wcag, but people building web sites know wcag better than epub
-
-Tzviya: general publishing staff know wcag or 508 but not epub standard
-
-CharlesL: So instead of:
-
-2.4.1.2 UI
-
-EPUB Accessibility Conformance: http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-aa
-
-CharlesL: we should have just:
-
-Accessibility Conformance: http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-aa
-
-Avneesh: if wcag conforming: accessibility conformance: wcag aa
-
-if epub conforming, dont' put wcag, just put epub accessibility.
-
-Naomi: could it have two lines showing conformance to wcag and epub separately
-
-George: wcag is a high level publication. it is abstract and applies to any kind of page or doc
-... but I’ve never seen a pdf that claimed wcag conformance
-
-Madeleine: are we discussing the section title for 2.4, or the contents of conformsTo statements, or the user-friendly UI for a given conformsTo statement?
-
-Avneesh: how to make the UI less confusing for the statement.
-... for now we have consensus to replace the heading EPUB Accessibility Conformance with Accessibility Conformance. And on issue tracker we can discuss and decide how to make values less confusing.
-
-Topic: Further updates for collaboration with IFLA, for MARC metadata format.
-
-Avneesh: ... This will be a slow process.
-... Markku Leino from CELIA and Finland DAISY Consortium will be liaison and will join future calls. After 24 March, another person will be appointed
-
-Laudrain: https://code.kzakza.com/2020/01/mapping-table-for-a11y-metadata/?fbclid=IwAR2u5rwlGO0qQglYvGPfiE5Sp2T8Ut2kaogwzHMoZakSapOO3pCT6e2rOSY
-
-Madeleine: who created the crosswalk?
-
-MURATA: Ando-san?
-
-Avneesh: Japanese member.
-... project plan is being prepared, and then a new liaison will be appointed
-
-Laudrain: There are several MARC standards. There is UniMARC and MARC21 but I hope they will converge
-... I am not in touch with IFLA people but would be happy to be
-
-George: How big is that working group?
-
-Avneesh: Not sure about exact numbers, may be 5 or 6. It will be more clear after March meeting
-
-George: Lots of interest in Canada. Could they get involved?
-
-Avneesh: I will follow up
-
-Topic: Further update for discussions with Google for accessibility metadata search.
-
-George: CharlesL and Gregorio and I met with Google staff. Kiran Kahja, couple others
-
-CharlesL: they think this has value but they don't want to misrepresent what a reading system can do
-... if some of the acc features aren't available on this reading system they would need to edit the presentation of metadata
-
-George: inside play book environment, they want to expose acc metadata, but also in general search
-
-Laudrain: play books receives metadata from publishers in ONIX. uses for prices and titles and so on
-... keen to store acc metadata from onix, hope to use it so when users search for a book and get a knowledge card
-... knowledge card has a module that links to where you can buy the book
-... they could have a checkbox in the module to find the book where acc metadata is displayed, for example
-... but if it is on those websites selling the book it is probably in schema.org!
-
-Bill_Kasdorf>: It's the Crossref Books Advisory Group
-
-Madeleine: you can use acc metadata to describe the features of the reading system so that you can automatically know how to filter metadata
-... Is it OK if Bill K and I present these docs as work in progress to the Crossref books advisory group?
-
-Avneesh: yes, but emphasize work in progress
-
-Topic: Next meeting:
-
-Avneesh: next meeting March 6?
-... I will do a doodle poll to see if this works for everyone. In March there are many events, CSUN, London book fair, ebook craft, etc.
-
-
-Original raw minutes are at:
-
-https://www.w3.org/2020/02/14-epub3cg-a11y-minutes.html
-
-
-## Minutes of EPUB 3 CG Accessibility TF meeting held on, January 31, 2020, at 14 UTC
-
-Present:
-
-Avneesh, gpellegrino, tzviya, alexgrover, Bill_Kasdorf, George, CharlesL, Madeleine, laudrain
-
-Chair: Avneesh
-
-Scribe: Gpellegrino, CharlesL
-
-Gpellegrino: scribe+
-
-Avneesh: Last week we refined the definitions and rationales, anything pending from the things that we discussed last week?
-
-Avneesh: https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibility-Metadata
-
-Madeline: George updated the "Accessibility Conformance"
-
-Avneesh: we decided to use URL instead of URI
-
-George: I started with a generic description, and then I mentioned EPUB
-
-Avneesh: fine for me
-
-Madeleine: I'm fixing URI in URL
-
-Madeleine: "Rationale: Discovery metadata enables publications to have their accessibility exposed regardless of the overall accessibility of the publication. A publication optimized for a particular group, such as an audio book, would not meet WCAG 2.0, but it would be fully accessible to many people. The conformance metadata details the accessibility of the publication, which allows end users and educators to evaluate the suitability of the publication for individuals."
-
-George: are we ok with that?
-
-Avneesh: it can be improved, but I think it is ok for now
-
-gpellegrino https://github.com/w3c/publ-a11y/wiki/Definitions-and-rationales-for-Accessibility-Metadata
-
-Madeleine: we have to talk about "Inaccessible" and "All Accessibility Metadata"
-
-Avneesh: can we say that something is inaccessible?..it is very difficult to say that something  is inaccessible for everyone
-
-Madeleine: I think ONIX says something about images of text
-... it is true that for people looking for accessible books, some can be very inaccessible
-
-tzviya: I think "inaccessible" doesn't convey any information
-
-Madeleine: I think people who understand about accessible, understands what "inaccessible" means
-
-Bill_Kasdorf: I think it can be very misused
-
-laudrain: I think the rationale is "significant features" are missing
-... it is what ONIX says
-
-CharlesL: for me it needs to be qualified
-... ONIX meaning is vision-focused (so for blind users)
-
-Scribe: CharlesL
-
-Tzviya: I don't think this adds anything, and as Bill says there is potential for misuse.
-
-Bill: I agree Tzviya, we want publishers to use this they are creating this and I can imagine that a publisher will resist marketing materials so as long as it is accessible to some people they won't use it.
-
-Naomi: distinction between inaccessible and it missing some accessibility features, it won't be understood by those that just stumbled across it. So I feel it could be misunderstood.
-MADELEINE: ONIX comes out of trade community, so I would have thought that they w
+* ACTION: Madeleine 
