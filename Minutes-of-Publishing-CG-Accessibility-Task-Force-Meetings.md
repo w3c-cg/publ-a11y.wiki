@@ -1,5 +1,5 @@
 
-## Minutes of Publishing CG Accessibility TF meeting held on April 9, 2026, at 16:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on April 9, 2026, at 15:00 UTC
 
 Present: Avneesh Singh, George K., Gregorio P., Jonas Lillqvist, Madeleine R., Matt G., Charles L.
 
@@ -142,7 +142,7 @@ Raw original minutes:
 
 https://www.w3.org/2026/04/09-pcg-a11y-minutes.html
 
-## Minutes of Publishing CG Accessibility TF meeting held on March 26, 2026, at 16:00 UTC
+## Minutes of Publishing CG Accessibility TF meeting held on March 26, 2026, at 15:00 UTC
 
 Present: Avneesh Singh, Charles L., George K., Gregorio P., Jonas Lillqvist, Matt G.
 
@@ -9908,117 +9908,4 @@ Gpellegrino: +1 to Luc
 
 Bill_Kasdorf: +1
 
-Avneesh: There are no objections, approved.
-
-Gpellegrino: I will comment the issue with our thoughts. Then modify the document and close the issue.
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/11
-
-Avneesh: This is new issue that I created for discussion related to Low Vision Friendly field. Should we have discussion now, or should we discuss it on Github.
-
-Gpellegrino: Everyone interested in the issue is not in the call, so we can discuss it on Github.
-
-Avneesh: OK, it would be also better for people outside this group to interact on Github.
-
-Avneesh: Another issue related to low vision issue is: https://github.com/w3c/publ-a11y/issues/10
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/8
-
-Avneesh: Issue 8: The original topic of issue was about name of schema.org technique document. The document has techniques for schema.org as well as EPUB specific accessibility metadata, so it should not be named schema.org techniques. But later on the discussion evolved to whether we should have separate documents for techniques for each metadata format, or should we combine all the techniques in one document. Let us to resolve the question of multiple techniques documents vs single document first because it is moving towards conclusion.
-
-Gpellegrino: At first it was in one document. We then thought it should be split, because we could add other metadata standards.
-We also split it into principles and techniques. This way we would be able to update them independently.
-
-Avneesh: One way is to maintain status quo, maintain separate document for each metadata format techniques, and other way is to restructure the techniques documents and combine them. One comment on issue tracker says that even if we combine documents, then also we need to maintain separate documents, and then pull the content from these documents to summary/details in one document.
-
-Bill_Kasdorf: Most people only pay attention to the one they care about and so those won't go obsolete when a different one changes.
-
-Avneesh: There are no objections to maintaining status quo i.e. separate documents for techniques of each metadata format. So, we have the decision.
-
-Avneesh: Moving to other part of the issue, about the name, it currently says Schema.org, but it is a combination of EPUB and Schema.
-
-Gpellegrino: What about EPUB package metadata.
-
-Avneesh: In last call, most people objected to using package or embedded metadata.
-
-George: I think the only objection was using the EPUB metadata to infer information about the accessibility... this was in the transformability conversation
-... Most of the time people are going to grab the accessibility metadata we specify
-... Not grabbing the reflow statement from the EPUB, if we had to replicate that, it would be better than looking at other metadata
-... I thought the objection was about using the word "package"
-
-Avneesh: Yes, schema.org metadata is not confined to package, it can also be used on webpage of the book.
-
-Gpellegrino: +1!
-
-Madeleine: What about EPUB Accessibility metadata?
-
-Bill_Kasdorf: +1
-
-Wendyreid: +1
-
-Laudrain: +1
-
-Avneesh: Let's put this in the issue tracker, and give people time, if they want to object.
-
-Avneesh: Do we want to decide time of next call now, or should we work on issue tracker for some time and then come together on a call?
-
-Many members: Lets work on issue tracker, and then decide time of the call.
-
-Avneesh: OK, thank you everyone for today’s call.
-
-Summary of Action Items
-* Avneesh: add name of schema.org techniques document to the issue tracker.
-* Gregorio: Update the status of issues for the issues that we have resolved today, and update the user experience guide accordingly.
-
-Original raw minutes are at:
-
-https://www.w3.org/2020/03/31-epub3cg-a11y-minutes.html
-
-
-
-## Minutes of EPUB 3 CG Accessibility TF meeting held on, March 24, 2020, at 14 UTC
-
-Present: Rachel Commerford, Luc Audrain, Avneesh Singh, Gregorio Pellegrino, Madeleine Rothberg, Bill Kasdorf, Matt Garrish, Charles LaPierre, George Kerscher
-
-Regrets: Tzviya
-
-Chair: Avneesh 
-
-Scribe: Madeleine_Rothberg
-
-Avneesh: For reminder, we are working on these documents 
-https://w3c.github.io/publ-a11y/UX-Guide-Metadata/ 
-
-Topic: Future of the documents when EPUB 3 CG will be closed in the favour of Publishing CG.
-
-Avneesh: Recently we had important decisions for consolidating publishing in W3C in less number of groups. One will be EPUB 3 working group, one will be publishing business group and one will be publishing community group. EPUB 3 CG will merge with Publishing CG. So, I had discussion with Ivan for possible options for our work.. When EPUB 3 CG will merge with Publishing CG, the EPUB 3 CG repository will be renamed and documents will be renamed automatically. The other option is to wrap up quickly before EPUB 3 CG goes away. Looking at our objectives, the work on harmonization of metadata formats will continue for a year or more. So, I do not think that we have option to wrap up quickly.
-
-Laudrain: EPUB 3 CG will be renamed to Publishing CG. Participants of EPUB 3 CG will be automatically included in the new Publishing CG group.
-
-George: Our work on metadata is far from over, we cannot rush and wrap up.
-
-Avneesh: So, the group’s consensus is not to wrap up, instead we will go with the flow of merging EPUB 3 CG with Publishing CG.
-
-Topic: Any issue in formatting the documents like other EPUB 3 CG documents
-
-Avneesh: Gregorio was formatting the metadata guidance documents like EPUB 3 specifications documents. Gregorio would you like to discuss anything with the group?
-
-Gregorio: There are three main docs plus index for linking them. Main docs edited with W3C framework. They are fine. 
-... The index file has no existing template so we used the EPUB3 spec style 
-
-Gpellegrino: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/ 
-
-Gregorio: that is the final public style of the index 
-
-Avneesh: Thanks to Gregorio and Charles for editing the documents, and thanks to Matt for providing the support.
-
-Topic: further improvements required on principles and techniques documents?
-
-Avneesh: There are some important issues filed which will need significant discussions.
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/10 
-
-Avneesh: This is related to displayTransformability. Madeleine, would you like to introduce it.
-
-Madeleine: issue is that our document does not discuss reflow -- when transforming text, it must stay in a single column for low vision readability 
-... where in the 
+Avneesh
