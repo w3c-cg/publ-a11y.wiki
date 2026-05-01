@@ -1,3 +1,165 @@
+## Minutes of Publishing CG Accessibility TF meeting held on April 30, 2026, at 15:00 UTC
+
+Present: Avneesh Singh, Charles L., George K., Gregorio P., Jonas Lillqvist, Matt G.
+
+Chair: Avneesh Singh
+
+Scribe: Charles L.
+
+Meeting minutes
+
+Topic: Complexities in persistent URL for publishing "Expressing Accessibility Metadata in the EPUB Package Document"
+
+Avneesh Singh: Matt was going to publish the metadata document.
+
+Avneesh Singh: https://w3c.github.io/publ-a11y/package-metadata-authoring-guide/
+
+Matt G.: The issue is regarding redirects to the repository, similar to schema.org.
+… The W3C team is migrating Community Groups (CGs) out of the repositories, so redirects have been flagged as W3C redirects to W3C repositories. We do not yet have an answer. It sounds like we may not get a stable URL for the new document, and we will need to resolve this.
+… All URLs should be under the CG grouping, but we will have to wait to see what happens with our existing URLs from Dom. Ivan proposed using plain GitHub Pages (w3c.github.io/publishing-a11y). It can work, but it does not look as good as something like w3c.org. Previously, not having a W3C link was an issue, but now it may not be as important.
+… If no one objects, GitHub Pages may be the direction we need to take.
+
+Avneesh Singh: This affects the package metadata document, but there is also the metadata display guide. If that URL goes away, it would be a real disruption.
+
+Matt G.: Right now, the focus is on documenting all current URLs as publishing W3C URLs. There may be a case for a CG/WG hybrid repository.
+
+Avneesh Singh: This helped us, since we provide information for both groups.
+
+Matt G.: It seems to be blocked as a W3C redirect. We are handling this as it evolves. There has been a push for more than a year to separate CGs from WGs. They do not want to give the impression that this is a W3C-endorsed document. If redirects are removed, all our existing links would break.
+
+George K.: Is our GitHub repository inside the W3C space?
+
+Matt G.: Yes, but there is a proposal to set up a separate GitHub space for CGs.
+
+Avneesh Singh: They want to separate CG and WG specifications.
+
+Matt G.: GitHub Pages (w3c.github.io) is the main issue. They want to create something like w3c-cg.github.io, which would be maintained for all CGs.
+
+Avneesh Singh: This is becoming an issue, so we will track how this evolves.
+
+Topic: Prioritization of DPUB ARIA roles
+
+Avneesh Singh: A pain point is that we defined these priorities, but we do not remember why we chose high vs. low. Why not approach this differently? We should first define clear principles for ranking.
+
+George K.: That sounds good.
+
+Avneesh Singh: What are the key principles?
+
+George K.: If something changes the user’s focus, it is very high priority. Narrator now announces that something is a footnote (note reference) instead of just a link. But for bibliography or glossary references, it only says “link,” and the user has to guess where they are going. The same applies to extended descriptions.
+
+Jonas Lillqvist: I agree with George. A question about the goals of this work: it should align with existing AT verbosity settings.
+
+Avneesh Singh: The priority should reflect what AT will announce. Lower priorities should only be spoken when verbosity is set to high or “speak most/all.”
+
+Jonas Lillqvist: I assume verbosity settings differ across screen readers.
+
+Avneesh Singh: JAWS has three levels of verbosity.
+… Punctuation is usually a separate setting.
+… A bibliographic reference that takes the user elsewhere should always be announced, but something like an appendix would only be announced at the highest verbosity level.
+
+Avneesh Singh: JAWS levels are Basic, Intermediate, and Advanced.
+
+Jonas Lillqvist: Currently we have four priority levels; we should reduce this to three to match.
+… High priority should include cases where there is no heading or where the identifying word does not appear in surrounding text.
+
+George K.: I do not see this kind of prioritization in NVDA settings.
+
+Avneesh Singh: NVDA works more on what to speak or not speak, rather than levels.
+
+George K.: In Narrator there are five settings (e.g., color, font), but most users select among the first three. So again, three levels seems appropriate.
+… Another consideration: notices, cautions, and warnings should be high priority.
+
+Gregorio P.: Medium priority can be defined by layout. For example, dedication can be visually recognized on the page. Anything conveyed through graphical layout should be medium priority.
+… For non-visual users, this represents information that is visually distinct.
+… A footnote is visually understood because of its position and size.
+
+Jonas Lillqvist: But we want that to be high priority because it does not explicitly say “footnote.”
+
+Gregorio P.: If there is a heading, and it does not meet high-priority criteria, then it should be medium priority.
+… I need to review the full list.
+
+Jonas Lillqvist: Colophons usually do not have headings.
+
+Gregorio P.: Subtitles are another example — visually distinct but without headings.
+
+Jonas Lillqvist: Page breaks are usually not text content; they use doc-pagebreak with an aria-label for the number, which introduces a new principle.
+
+Gregorio P.: They are not visually obvious, but screen readers would announce them.
+
+Avneesh Singh: In DAISY, this is treated as a skippable element. When reading a novel, users may not want to hear “page 42,” but in a classroom setting, page numbers are useful. Skippable structures address both use cases.
+
+Jonas Lillqvist: Sometimes page numbers are visible text and would always be spoken. It is important to announce the role.
+
+Avneesh Singh: This may require a special case beyond the general principles.
+
+George K.: Low priority items are those where the heading already indicates the role, such as bibliography or appendix. Chapter and part are tricky, as they may or may not include those words.
+
+Charles L.: Usually they are styled differently (e.g., centered, larger font), but they are typically marked as H1 or H2 depending on structure.
+
+Gregorio P.: For me, these are still low priority.
+
+Avneesh Singh: We have our HTML document.
+
+Avneesh Singh: https://htmlpreview.github.io/?https://github.com/daisy/transitiontoepub/blob/main/dpub-aria-testing/content/DPUB-ARIA-tests.xhtml
+
+Avneesh Singh: Let us go through the list and apply these principles to see if they work or if we need additional ones, and reduce to three levels (high/medium/low).
+
+doc-abstract: Low (most cases have a heading)
+
+doc-acknowledgments: Low (usually has a heading)
+
+doc-afterword: Low (usually has a heading)
+
+doc-appendix: Low (usually has a heading)
+
+doc-backlink: High (links to another location)
+
+doc-bibliography: Low (usually has a heading; also a landmark)
+
+doc-biblioref: High (links to another location)
+
+doc-chapter: Low
+
+doc-colophon: Medium (visually positioned, often no heading)
+
+doc-conclusion: Low
+
+doc-cover: Medium (GCA suggests alt text like “cover: <title>”; non-visual users should distinguish cover images from other images)
+
+doc-credit: Low
+
+Charles L.: New principle: when something is repeated excessively, the role should be low priority.
+
+doc-credits: Low
+
+doc-dedication: Medium (usually no heading)
+
+doc-endnotes: Medium (visually indicated; not always clear in EPUB; often separated by <hr>)
+
+doc-epigraph: Medium (often no heading)
+
+doc-epilogue: Low (usually has a heading)
+
+doc-errata: Low (usually has a heading)
+
+doc-example: Medium (may or may not have a heading; visually distinct)
+
+doc-footnote: Medium (usually no explicit “footnote” label)
+
+Avneesh Singh: It looks like the principles are working well. Let us continue this in the next Accessibility Task Force CG meeting.
+
+Principles for prioritization of DPUB ARIA roles
+
+*Roles that change user focus or navigation (e.g., links to other locations like footnotes, backlinks) should be high priority.
+*Medium priority applies to information conveyed visually through layout, styling, or positioning (e.g., dedication, epigraph), which is obvious to visual readers but not so obvious to non-visual readers.
+*Low priority applies when the role is already clear from headings (e.g., appendix, bibliography).
+*Reduce priority when repetition would create unnecessary verbosity or noise.
+*Support a three-level priority model (high, medium, low) to align with common AT verbosity settings.
+*Consider special cases (e.g., page numbers, skippable structures) where user context determines usefulness.
+
+Raw original minutes:
+
+https://www.w3.org/2026/04/30-pcg-a11y-minutes.html
 
 ## Minutes of Publishing CG Accessibility TF meeting held on April 9, 2026, at 15:00 UTC
 
