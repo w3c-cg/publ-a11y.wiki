@@ -1,3 +1,174 @@
+## Minutes of Publishing CG Accessibility TF meeting held on May 28, 2026, at 15:00 UTC
+
+Present: Avneesh Singh, Gautier Chomel, Charles L., George K., Jim, Jonas Lillqvist, Matt G.
+
+Chair: Avneesh Singh
+
+Scribe: Matt G.
+
+Meeting minutes
+
+Topic: Continue prioritization of DPUB ARIA roles
+
+Avneesh Singh: https://htmlpreview.github.io/?https://github.com/daisy/transitiontoepub/blob/main/dpub-aria-testing/content/DPUB-ARIA-tests.xhtml
+
+Avneesh Singh: https://htmlpreview.github.io/?https://github.com/daisy/transitiontoepub/blob/main/dpub-aria-testing/content/dpub-aria-testing-2026.xhtml
+
+Avneesh Singh: https://github.com/daisy/transitiontoepub/wiki/Principles-for-prioritization-of-DPUB-ARIA-roles
+
+Avneesh Singh: We can start today after footnote.
+
+Gautier Chomel: Foreword is low priority.
+
+… Glossary is low priority.
+
+… Glossref is high priority.
+… It means that when you are in a glossary, you will keep hearing that there is a reference.
+
+George K.: No, it is a link into the glossary, the same as a footnote reference.
+
+Gautier Chomel: If the word is "foobar", you will hear that it is a reference link.
+
+… Index is low priority.
+
+Gautier Chomel: Introduction is low priority.
+
+… Noteref is high priority.
+
+George K.: A screen reader could, in theory, look at the word "Index" and see that it is a doc-index and say nothing because the title is already "Index". If a screen reader can do that computation, then should we drop doc-index?
+
+Gautier Chomel: Developers will be puzzled about whether to use accessible name computation or the role.
+
+Avneesh Singh: Accessible name computation may be done because publishers may not be providing roles consistently.
+
+Gautier Chomel: If the heading already has the title, then you may not need to use the role.
+
+Avneesh Singh: Right now, we are assigning priority to the role. We should be a little careful because there is a possibility that some people may say that since low-priority roles are not reported by assistive technologies by default, they should be removed from DPUB-ARIA.
+
+Gautier Chomel: Notice is high priority.
+
+Avneesh Singh: It is high priority because it is similar to a warning.
+
+Gautier Chomel: Pagebreak is medium priority.
+
+Avneesh Singh: I do not think this should be considered an actionable item, as stated in the document.
+
+George K.: This was a tricky one for me. I would think a reading system would have a "go to next page" option and should announce page breaks. That is why I considered it actionable.
+… Not that interacting with it is actionable, but that it supports navigation.
+
+Gautier Chomel: We have a request to have it spoken, which is tricky because it can occur in the middle of a word.
+… Visually, it is less of a problem because it can be placed in the margin.
+
+Gautier Chomel: I agree with keeping it as medium priority, and the page list should be actionable instead of the page break.
+
+George K.: I mean actionable in the sense that the user may want to move to the previous or next page. There may be a dedicated function for that.
+
+George K.: So it is not an actionable item itself, but it can be used by the reading system.
+
+Avneesh Singh: It would help to explain this in the document.
+
+Jonas Lillqvist: Typically, you want to hear the page number, not just that there is a page break.
+
+Gautier Chomel: If we do not say "page" before the number, it can confuse users.
+
+Avneesh Singh: What does the document currently say for output — "page" or "page break" before the number?
+
+George K.: It says "page break".
+
+Gautier Chomel: Blank pages can create problems with this approach.
+
+Charles L.: JAWS indicates that it is a page, NVDA announces it as a separator, and VoiceOver says something like "horizontal separator".
+
+George K.: I have seen cases where the first thing after a page break is a number, which causes the screen reader to announce it as though it were part of the text.
+… When you go to a page and land on the page break, what do we expect the assistive technology to say?
+
+Avneesh Singh: I think "page" is more natural, but "page break" is also acceptable.
+
+Jonas Lillqvist: I think "page" is easier to understand.
+… You can also have the page number as text content or as part of an attribute.
+… It is difficult to know in which order an assistive technology will announce the role and the number. If the number comes first, it could be problematic.
+
+Avneesh Singh: We could recommend that "page" be announced before the number.
+
+George K.: So what markup does the publisher use? A span or div with the role, and they may or may not include the number as content.
+
+Jonas Lillqvist: If there is no visible content, there should be an aria-label containing the page number.
+
+Avneesh Singh: This can be explained in the document — how to append the page number regardless of how it is expressed.
+
+George K.: Example: `<div role="doc-pagebreak" aria-label="7">`
+
+Gautier Chomel: Pagelist is low priority.
+
+Avneesh Singh: The links inside are actionable, but the role heading itself is not.
+
+Gautier Chomel: The page list is often hidden in the navigation document, so it is typically only used by the reading system.
+
+Charles L.: It could still be utilized by the reading system to gather the list of pages. If it were on the web, the list could be used.
+
+Avneesh Singh: This is a priority discussion for screen readers, so it may not matter. However, there is a risk that if it is marked low priority, people may want to remove it later.
+
+Charles L.: If screen readers do not use it, then users may not need it.
+
+Avneesh Singh: There are publishers who maintain two versions of a document — one optimized for screen readers and another for physical display.
+
+Charles L.: There could also be legal documents where page listings are required.
+
+Gautier Chomel: Part is low priority.
+
+… Preface is low priority.
+
+… Prologue is low priority.
+
+… Pullquote is high priority.
+
+Jonas Lillqvist: The suggested output is a bit surprising, but I am not sure what an alternative would be.
+
+Charles L.: I was thinking of something like "bold" or "strong emphasis".
+
+George K.: Most people do not know what a pullquote is.
+
+Gautier Chomel: It is a quote extracted from the text.
+
+Jonas Lillqvist: Maybe "emphasized quote".
+
+Gautier Chomel: But it is specifically a quote extracted from the document itself.
+
+Jim: "Extracted quote"?
+
+George K.: A pullquote is usually presented like a sidebar.
+
+Jim: It is mainly a visual feature.
+
+Matt G.: One reason to identify it is so users can skip it, since it has probably already been read or may not make sense out of context.
+
+Jonas Lillqvist: I am comfortable with "extracted quote".
+
+George K.: Do we want this to remain high priority?
+
+Avneesh Singh: Medium might be better.
+
+Gautier Chomel: Q&A is low priority.
+
+… Subtitle is high priority.
+
+Avneesh Singh: We usually assign medium priority to these kinds of headings.
+
+George K.: When reading this, how do you know that the second half is the subtitle?
+
+Charles L.: Let us skip this one for now. It will require considerable discussion, and we are at the end of our call.
+
+Gautier Chomel: Tip is low priority.
+
+… TOC is low priority.
+
+… Like page list, this should not be considered an actionable item.
+
+Raw original minutes:
+
+https://www.w3.org/2026/05/28-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on April 30, 2026, at 15:00 UTC
 
 Present: Avneesh Singh, Charles L., George K., Gregorio P., Jonas Lillqvist, Matt G.
@@ -9827,4 +9998,4 @@ Avneesh: I agree, maybe we don't need everything in Schema.org
 
 mgarrish: Yes, I think it is something we have to discuss while writing specs, in the future
 
-Avneesh: the recommendation is to link to metadata in EPUB accessibility specifications and Matt will write a new 
+Avneesh: the recommendation is to link to metadata in EPUB accessibility specifications and Matt will write 
