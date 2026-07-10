@@ -1,3 +1,104 @@
+## Minutes of Publishing CG Accessibility TF meeting held on July 9, 2026, at 15:00 UTC
+
+Present: Avneesh Singh, Charles L., Dale Rogers, Gautier Chomel, George K., Jonas Lillqvist, Matt G, Jim
+
+Chair: Avneesh Singh
+
+Scribe: Gautier Chomel, Charles L.
+
+Meeting minutes
+
+Topic 1: Continue prioritization of DPUB ARIA roles
+
+Avneesh Singh: [https://htmlpreview.github.io/?https://github.com/daisy/transitiontoepub/blob/main/dpub-aria-testing/content/dpub-aria-testing-2026.xhtml](https://htmlpreview.github.io/?https://github.com/daisy/transitiontoepub/blob/main/dpub-aria-testing/content/dpub-aria-testing-2026.xhtml)
+
+George K.: doc-pagebreak test.
+
+In this text there is a page break.
+
+This is a medium-priority role. The information that this is a page break should be announced when document semantic verbosity is set to "Most" or "All."
+
+Suggested output: "page"
+
+George K.: We suggest that when a user has selected the "Most" or "All" verbosity level, the word "page" should be announced before the page number.
+
+Gautier Chomel: If visible text already contains "page", users could hear "page page 16."
+… Authors may explicitly add the word "page," which would then be localized correctly.
+… I agree with the proposed text.
+
+George K.: I have seen publishers include "page 12."
+
+George K.: Traditionally, in print, the word "page" does not appear; only the page number is shown. The digital version should follow the same practice, and therefore, when using read-aloud, the word "page" should be announced before the number.
+
+Charles L.: I have written GCA best practices because I have seen page numbers include typographic symbols such as dashes and other characters. Publishers added these because assistive technologies did not announce page numbers consistently. Each assistive technology behaves differently—some announce "separator," for example.
+
+Avneesh Singh: Any recommendation we make will lead to duplication in some edge cases, so we need to make a recommendation that aligns behavior as much as possible.
+
+Jonas Lillqvist: We recommended that InDesign export only page numbers, so that aligns with this approach.
+
+Avneesh Singh: It also sounds like everyone agrees that medium is the appropriate priority.
+
+Charles L., Gautier Chomel, and Jonas Lillqvist: Yes.
+
+Topic 2: Discussion on major changes to the Accessibility Task Force repository
+
+Avneesh Singh: Community Group repositories have moved to a new GitHub organization (w3c-cg), but our group sits somewhere between a Community Group and a Working Group. We now need to clarify where we belong. We have probably always operated under Community Group governance, but this creates a practical issue regarding persistent URLs.
+
+Matt G.: Every document we have produced has been a Community Group document. Only EPUB Accessibility is part of the EPUB specification.
+
+Avneesh Singh: Yes, for documents. However, issues and the wiki have also been used to feed Working Group work.
+
+Matt G.: That's true, but we do not need to migrate documents. That is the most important part to me.
+
+Gautier Chomel: We are facing a workflow issue. An issue may be opened in the Community Group repository and discussed in a Community Group meeting. It can later become a Working Group topic, and previously we could move the issue from the Community Group repository to the Working Group repository. That is no longer possible because they are now separate GitHub organizations.
+… How do we address this? Part of the discussion may happen in the Community Group and then continue in the Working Group.
+
+Matt G.: There are workarounds. This is not new to us.
+
+Avneesh Singh: Perhaps the W3C team has already considered this?
+
+Matt G.: It is really a GitHub limitation, but W3C may be able to request this capability from GitHub.
+
+Gautier Chomel: The available workarounds are not something I can do myself.
+… Previously, only W3C staff with organization-level permissions could move issues between organizations.
+
+George K.: You can create a new issue in the Working Group repository and reference the Community Group GitHub issue. But, then you need to jump to old issue to get the context.
+
+Avneesh Singh: When we respond to W3C team, we should copy Gautier, and ask the question of migrating issues from CG repo to WG repo.
+
+George: Should we change the name of repository?
+
+Matt G: We can do naming discussion later, for now we need the decision in principle.
+
+Avneesh Singh: Let us agree to move to the w3c-cg organization while keeping the same repository name for now.
+
+Avneesh Singh: We want persistent URLs for the metadata guide and other published documents. Drafts of a new document is not a concern, as they will be published after migration and will use the new URLs.
+
+Matt G.: Now, we will have responsibility to redirect W3C urls to latest versions of existing document, we will do it through index.htm file on our repository. There are also a few outdated documents, such as the schema.org accessibilitySummary authoring guide. We probably do not need to preserve URLs for those.
+
+Dale Rogers: From an author's perspective, it is very difficult to understand the relationship between the groups and the documents. It creates a lot of confusion because the boundaries are blurred.
+
+Avneesh Singh: Community Groups were introduced by W3C more than 10 years ago to encourage incubation and allow participation without requiring paid W3C membership. That is why we are exploring new ways of organizing this work.
+
+Matt G.: Our group is somewhat unique. We are probably one of the few groups that operates so closely between both a Community Group and a Working Group.
+
+Matt G.: Most Community Groups produce reports and then hand the work over to a Working Group. Those reports are generally not expected to continue evolving afterward. In our case, we are effectively creating a new workflow.
+
+Charles L.: That also raises the question of whether these guidance documents should instead become Working Group documents. Aren't they effectively part of the specification?
+
+Matt G.: Technical specifications should not be developed in a Community Group. Our documents are guidance documents. Whether a document belongs in the Community Group or Working Group should be considered individually for each new document.
+
+Avneesh Singh: There is no opposition to moving, so we will proceed.
+
+Topic 3: Next meeting
+
+Avneesh Singh: Attendance is decreasing due to the holiday season. We can take a break from our meetings and schedule the next call for mid-August.
+
+Raw original minutes:
+
+https://www.w3.org/2026/07/09-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on May 28, 2026, at 15:00 UTC
 
 Present: Avneesh Singh, Gautier Chomel, Charles L., George K., Jim, Jonas Lillqvist, Matt G.
@@ -9821,181 +9922,4 @@ avneeshsingh: any other stuff?
 
 George: what is our timeline?
 
-avneeshsingh: I think in a week we can have the editorial stuff done
-
-CharlesL: are we planning to add new examples for "full audio"?
-
-George: maybe we should also have "synchronized text-audio"
-
-avneeshsingh: we can do it in the next version
-
-MadeleineRothberg_: we are only suggesting what to put in the UI, we don't have to list all the different possible combinations
-… if providers want to say something more or something different, it is fine"
-
-mgarrish: We have the information for EPUB MO in the metadata (under accessibility features)
-
-CharlesL: in our document we have 4.2 section "Audiobook"
-… we have to change also the definition
-
-MadeleineRothberg_: Charles you're right, because right now we are only speaking about audiobooks and not about EPUB MOs
-
-avneeshsingh: I think this is a fundamental thing, in this way we don't focus on content type, but on accessibility features
-
-George: are we opening a new category for synchronized audio and text?
-
-avneeshsingh: not right now, we do not want to get into endless cycles of improvements, and pushing the release date further and further.
-
-avneeshsingh: thank you all!
-
-Original raw minutes:
-
-https://www.w3.org/2021/02/05-pcg-a11y-minutes.html
-
-
-## Minutes of Publishing CG Accessibility TF meeting held on November 6, 2020, at 14:00 UTC
-
-Present: Avneesh, gpellegrino, AlexGrover, George, CharlesL, LauraB, mgarrish, zhengxu, lucaudrain, Bill_Kasdorf, Makoto, Madeleine.
-
-Chair: Avneesh
-
-Scribe: gpellegrino
-
-Avneesh: before user experience guide for accessibility metadata, there is another discussion raised by Makoto. It is for metadata for Ruby, we discussed it a little in 2016, when EPUB 3 was under IDPF.
-
-Avneesh https://onedrive.live.com/view.aspx?resid=4106E423DCEF597E!43617ithint=file%2cdocxauthkey=!AHOP3_-ELdQXvyQ
-
-Makoto: topic a11y metadata for ruby characters
-... I'm Chair of DAISY Japan technical committee; we have been discussing a11y metadata for the Japanese language
-... one is ruby, another is horizontal or vertical writing, last one is on adding space between words
-... the first document is about requirements for the discoverability of EPUBs containing ruby
-... we need both ONIX and Schema.org metadata for consistency
-
-https://onedrive.live.com/view.aspx?resid=4106E423DCEF597E!43617ithint=file%2cdocxauthkey=!AHOP3_-ELdQXvyQ
-
-Mokoto: VIPs really like ruby both general ruby and parallel ruby
-... Since para-ruby is so common in Japanese textbooks
-... Some users are very annoyed by ruby (e.g. dyslexic people)
-... an easy solution is to not display ruby
-... some users don't care (e.g. partially sighted users) are ok with ruby
-... so we need different status: no-ruby, ok with ruby, ...
-
-CharlesL: accessibilityFeature="rubyAnnotations" is currently available. Idea is to add more
-
-Mokoto: we're working on requirements docs, after that will propose metadata for Schema.org and ONIX
-
-mgarrish: we already have "ruby-notation" in Schema.org, is it enough?
-
-Makoto: we are discussing it, maybe we need more values
-
-Avneesh: Makoto you can send out the proposal for metadata when it is ready.
-
-... next topic: ONIX feedback on UX metadata guidelines
-
-Avneesh: I am providing the links to some issues which are straight forward, these were in agenda, you may have already gone through these links. I had summarized the conclusions in the issue tracker. If there are no objections to these, we can approve them collectively.
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/23
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/22
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/21
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/17
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/15
-
-Avneesh: brief overview #23 hazards, they have provided codes for different hazards
-... #22: certified by for displaying the certifier
-
-gpellegrino: I'm not sure we have "no hazards" in ONIX
-
-Avneesh: there are different codes "no flashing", "no sound", ...
-
-CharlesL: do we have to do the same for Schema.org? Telling "no flashing", "no sound hazard"...
-... maybe we can list both options in the crosswalk
-
-MadeleineRothberg: yes, it is a roundtrip ability issue
-... we could put a warning for now.
-
-Makoto: I support round-trip conversion.
-
-Avneesh: if we want to have a code for "none" in ONIX we need request it and it takes some months. Today, lets decide what we should do at current state. I think we can add existing hazards in ONIX to technique document with the warning that Madeleine mentioned.
-
-CharlesL: issue 22, I didn't realize we can have multiple certifiers
-
-mgarrish: I think the issue is on how ONIX can manage this field
-... I think we can make more specific in next EPUB version
-
-Avneesh: this discussion for EPUB Accessibility have to happen in the Working Group
-... I think that before asking ONIX we have to improve it in EPUB specs, then we can ask ONIX for adding these fields
-
-George: what is the goal here? Do we need multiple certifiers or do we want it to be unique?
-... maybe it depends from the jurisdiction
-
-CharlesL: I thought about it a lot, since publishers are improving their processes this may make sense
-... from a library o bookstore prospective it is difficult to understand which one to show
-
-lucaudrain: I agree we should define EPUB accessibility specs before ONIX
-... the publishing industry in France will self-certify their publications
-
-Avneesh: In today’s call our focus is on the ONIX code which are available and update the documents accordingly. We can definitely discuss further list of codes to propose in upcoming calls. Up to now we have not heard any objections to conclusions of #23, #22, #21, #17 and #15. So, finally, any objections for adding these issues to ONIX techniques?
-... no!
-
-CharlesL: We can do +1 in favor of adding or -1.
-
-Makoto +1
-
-CharlesL +1
-
-lucaudrain +1
-
-MadeleineRothberg +1
-
-Bill_Kasdorf +1
-
-mgarrish +1
-
-Avneesh +1
-
-LauraB +1
-
-George +1
-
-Avneesh: All approved. Now lets move to issues which may require some discussions.
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/20
-
-Avneesh: it looks simple
-
-gpellegrino: ok for me!
-
-CharlesL: onix feed is a group of records, so fine
-
-Avneesh: ok, we can approve it
-
-Avneesh: https://github.com/w3c/publ-a11y/issues/19
-
-MadeleineRothberg: I added a propose with edit to merge last sentences
-... maybe we have to check it with EditEUR
-
-mgarrish: a think we have to change first sentence "EPUB or Schema.org" since EPUB doesn't have a11y metadata
-
-https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/epub-metadata.html
-
-gpellegrino: we have discussed for naming it "EPUB Accessibility metadata", may we name it?
-
-CharlesL: I think it is a good idea
-
-CharlesL: maybe in the future we can move this metadata from EPUB to Schema.org (in long-term)
-
-Avneesh: for now I think we need a link to explain people what do we mean by "EPUB Accessibility Metadata"
-... is it ok to link to the techniques? Or to the vocabulary page?
-
-mgarrish: I'm not sure, maybe we can link to accessibility metadata
-
-MadeleineRothberg: I'm not sure we can move all metadata to Schema.org, for political issues
-
-Avneesh: I agree, maybe we don't need everything in Schema.org
-
-mgarrish: Yes, I think it is something we have to discuss while writing specs, in the future
-
-Avneesh: the recommendation is to link to metadata in EPUB accessibility specifications and Matt will write 
+avneeshsingh: I think in a week we can have the edito
