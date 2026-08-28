@@ -1,3 +1,76 @@
+## Minutes of Publishing CG Accessibility TF meeting held on August 27, 2026, at 15:00 UTC
+
+Present: Avneesh Singh, Charles L., Gautier Chomel, George K., Gregorio P., Josh Griggs, Jonas Lillqvist, Matt G.
+
+Chair: Avneesh Singh
+
+Scribe: Gregorio P.
+
+Meeting minutes
+
+Topic 1: Approval for publishing: "Expressing Accessibility Metadata in the EPUB Package Document"
+
+Avneesh Singh: [https://w3c-cg.github.io/publ-a11y/package-metadata-authoring-guide/](https://w3c-cg.github.io/publ-a11y/package-metadata-authoring-guide/)
+
+Avneesh Singh: Approval of the metadata document, prepared by Matt.
+… Do we want to approve it for publication?
+
+Matt G.: We have been working on this document for five months and have received some feedback.
+… I think we can publish it now, and if we receive further feedback, we can update it. CG report has fairly publishing process, so revising it is easy.
+
+Avneesh Singh: Proposed: Approve publication of *Expressing Accessibility Metadata in the EPUB Package Document*.
+
+Gregorio P.: +1
+
+Charles L.: +1
+
+Jonas Lillqvist: +1
+
+Gautier Chomel: +1
+
+Matt G.: +1
+
+George K.: +1
+
+Avneesh Singh: Resolved.
+
+George K.: I think we will receive some comments when we publish it.
+
+Matt G.: We can update it easily.
+
+Avneesh Singh: Matt can write an announcement for the group and send it out after Labor Day, on September 7.
+
+Topic 2: Update: Accessibility Task Force repository moved to the Community Group organization:
+
+Matt G.: I have moved the repository to the W3C Community Group organization.
+… There may be some broken links. I am looking through them and fixing them.
+
+Avneesh Singh: Do we need to provide the new URLs?
+
+Matt G.: We have redirects in place.
+
+Avneesh Singh: It may be useful to provide the new URLs to people involved in editing and reviewing.
+
+Matt G.: I will send out email for informing Publishing CG about new accessibility repository.
+
+George K.: I have re-cloned the repository locally.
+
+Topic 3. Merger of the Accessibility Task Forces of the PMWG and Publishing CG
+
+Avneesh Singh: The idea is to merge the two task forces.
+… There is a lot of confusion around the meetings. Some people are involved only in the CG, while others are involved in both the PMWG and the CG.
+… The idea is to have one joint meeting for the CG and PMWG.
+… Is there any objection?
+
+Jonas Lillqvist: Good for me.
+
+Avneesh: No objections. Good. I will respond to Ivan for solving calendar complexities.
+
+Raw original minutes:
+
+https://www.w3.org/2026/08/27-pcg-a11y-minutes.html
+
+
 ## Minutes of Publishing CG Accessibility TF meeting held on July 9, 2026, at 15:00 UTC
 
 Present: Avneesh Singh, Charles L., Dale Rogers, Gautier Chomel, George K., Jonas Lillqvist, Matt G, Jim
@@ -9725,201 +9798,4 @@ George: I can tell about it in the chairs' call
 
 avneeshsingh: what about outside W3C?
 
-Madeleine: IMS Global and the libraries in Canada
-
-George: also Bennetech is really interested, Cristina in LIA and in DAISY Sarah and Richard
-
-… I have an IMS Global meeting tomorrow, I can tell them
-
-avneeshsingh: why not organize a call with people outside W3C?
-
-egrino: +1
-
-CharlesL: what about retailers that would implement them?
-
-George: they are target audience, but they wouldn't help with the communication
-
-avneeshsingh: George and I can take up responsibility of compiling the list of people outside W3C with whom we would like to engage and organize the call with them.
-
-avneeshsingh: Thank you.
-
-Original raw minutes:
-
-https://www.w3.org/2021/08/23-pcg-a11y-minutes.html
-
-
-# Minutes of Publishing CG Accessibility TF meeting held on February 5, 2021, at 14:00 UTC
-
-Present: AlexGrover, avneeshsingh, CharlesL, George, gpellegrino, laurent_, MadeleineRothberg
-
-Chair: Avneesh Singh
-
-Scribe: Gregorio Pellegrino
-
-Meeting minutes
-
-Avneeshsingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/
-
-Avneeshsingh: https://github.com/w3c/publ-a11y/issues/32
-
-Avneeshsingh: removing specific mentions to formats in the principles
-We should make more generic "EPUB" and "ONIX" in the principles document
-
-George: may we have "accessibility metadata" instead of only "metadata"?
-
-avneeshsingh: do we approve it?
-
-George +1
-
-laurent_ +1
-
-Gpellegrino: +1
-
-Avneeshsingh: approved #32 with modification of accessibility metadata instead of metadata
-
-Avneeshsingh: https://github.com/w3c/publ-a11y/issues/28
-
-Avneeshsingh: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/principles/#ui-technical-details
-
-avneeshsingh: The focus of the guidelines is to mainly address accessibility metadata, not generic metadata and this is an example about generic metadata.
-… so section 3 is more for examples
-
-MadeleineRothberg_: I think the issue is it ok to have "audiobook" in the front, instead that inside the "metadata" section?
-
-gpellegrino: I think that it is only an example
-… so we can clarify it
-
-avneeshsingh: proposal: provide a clarification that this is an example
-
-MadeleineRothberg_ +1
-
-gpellegrino+1
-
-George: +1+1
-
-Mgarrish: 0
-
-laurent_: 0
-
-Avneeshsingh: resolved
-
-Avneeshsingh: https://github.com/w3c/publ-a11y/issues/33
-
-avneeshsingh: right now conformance URL points to IDPF. We are updating the URLs in EPUB Accessibility 1.1, but the fact is that we will publish that document in 2022, and we should not point to specification revision which is in early stages.
-
-mgarrish: actually they do not point to pages, but they are URIs
-… so we can change the note from "they point to an IDPF page" to "they point to an IDPF URIs"
-
-avneeshsingh: Matt, can you add it to the issue tracker?
-
-RESOLUTION: agreed with approach mentioned in issue tracker, and Matt will do minor improvements
-
-gpellegrino: may we not close the issue and tag it for the next version?
-
-avneeshsingh: good idea.
-
-avneeshsingh: https://github.com/w3c/publ-a11y/issues/30
-
-avneeshsingh: https://github.com/w3c/publ-a11y/issues/29
-
-avneeshsingh: these two are straight forward
-
-avneeshsingh: Proposal: approve #30, #29
-
-gpellegrino: +2
-
-MadeleineRothberg:  +1
-George +2
-
-Avneeshsingh:  resolved
-
-Avneeshsingh: https://github.com/w3c/publ-a11y/issues/34
-
-Avneeshsingh: https://github.com/edrlab/thorium-reader/issues/1332#issuecomment-763486512
-
-avneeshsingh: the next issue it is only for techniques, so it is not compulsory to solve it now
-
-avneeshsingh: the basic question is: is an audiobook a publication of only audio? Or also a Media Overlay EPUB is an audiobook?
-
-charles: for me if it has audio it is an audiobook
-
-laurent_: I agree with Charles, but from a user point of view the user interface to access the content is different
-
-George: there are a lot of features that are available in EPUB MO and not in audiobooks (for example searching, highlight), so we have to display the difference
-
-laurent_: maybe we can only change the label "audiobook"
-
-avneeshsingh: I'm concerned about changing the label now at last stage, we have to move forward the publication of the document
-
-laurent_: I agree with Avneesh
-
-George: do we need something like "multimedia overlay"?
-
-avneeshsingh: right now we have that if access-sufficient = audio, than it is an audiobook, which means even if AccessModeSufficient = auditory, textual accompanies it, then also it is marked as audio book.
-
-George: I think it is a marketing stuff to describe a publication as purely audio or audio+text
-
-gpellegrino: for only text we have "screenreader friendly", "audiobook" is a type of publication, not a way to access the content
-
-mgarrish: is it a metadata problem or is it a wording problem?
-… maybe we can say "audio playback" available
-
-laurent_: Frankly "Audio Playback" would be better than "Audiobook" here
-
-MadeleineRothberg_: I think the problem isn't in the metadata, I think it is more on the label side
-… maybe we can use "Full audio available"
-… maybe we can use a note, but we can also change the label
-
-George: I think we should add examples about this
-
-avneeshsingh: what is the cost of delaying the publication of 1-2 weeks for changing the label? Audio book has a different public perception, after this discussion I am feeling that it is difficult to fix this without fixing the label.
-
-Laurent_:Example https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/epub-metadata.html#example-9.1-all-metadata-fields-present presents what an EPUB 3 with Media Overlays will get
-
-gpellegrino: may we vote?
-
-avneeshsingh: Proposal: delay publication a little and correct label for audio books
-
-gpellegrino: +1
-
-MadeleineRothberg_: +1
-
-Mgarrish: +1
-
-laurent_: +1
-
-CharlesL: +1
-
-George: +1
-
-avneeshsingh resolved
-
-avneeshsingh: Madeleine maybe you are the right person to find a new wording
-
-laurent_: we can add an example of metadata for EPUB MO as shown here: https://w3c.github.io/publ-a11y/UX-Guide-Metadata/techniques/epub-metadata.html#example-9.1-all-metadata-fields-present
-
-… I will open an issue on this
-
-avneeshsingh: do we want to brainstorm now for the right label for audio?
-
-laurent_: what about full audio?
-
-MadeleineRothberg_ +1 to full audio
-
-CharlesL: +1
-
-CharlesL: if it has access-mode sufficient textual we will have "screenreader friendly", maybe also having "full text" we'll also be fine
-
-MadeleineRothberg_: for audio it is simpler: we have only one metadata
-
-avneeshsingh: Volunteer for editing the guidelines as per our decisions today?
-
-gpellegrino: me!
-
-CharlesL Yes I can help on the EPUB schema techniques
-
-avneeshsingh: any other stuff?
-
-George: what is our timeline?
-
-avneeshsingh: I think in a week we can have the edito
+Madeleine: IMS Global and the libraries i
