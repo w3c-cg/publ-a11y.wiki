@@ -132,5 +132,9 @@ Avneesh Singh: Me too.
 
 Original raw minutes:
 https://www.w3.org/2026/09/03-pmwg-a11y-minutes.html
+## Minutes of Previous Meetings
+* [Minutes of Publishing Maintenance WG Accessibility Task Force](https://w3c.github.io/pm-wg/minutes/
+)
+* [Minutes of Publishing CG Accessibility Task Force](https://github.com/w3c/publ-a11y/wiki/Minutes-of-Publishing-CG-Accessibility-Task-Force-)
 
 
