@@ -1,3 +1,130 @@
+## Joint Accessibility TF meeting (PMWG + Publishing CG), held on September 10, 2026
+
+Present: Avneesh Singh, Charles L., Dale Rogers, Gautier Chomel, George K., Gregorio P., Josh Griggs, Jonas Lillqvist, Sagiv, James Y.
+
+Chair: Avneesh Singh
+
+Scribe: Charles L.
+
+Meeting minutes
+
+Topic 1: Pull request for extended descriptions explainer, addressing APA feedback:
+
+Avneesh Singh: [https://github.com/w3c/publ-a11y-extended-desc/blob/main/README.md](https://github.com/w3c/publ-a11y-extended-desc/blob/main/README.md)
+
+Avneesh Singh: [https://github.com/w3c/publ-a11y-extended-desc/issues/19](https://github.com/w3c/publ-a11y-extended-desc/issues/19)
+
+Avneesh Singh: We discussed feedback from APA. Gautier has prepared a PR to address the concerns raised by APA.
+
+Gautier Chomel: The PR adds additional information about aria-flowto and aria-describedby.
+
+Avneesh Singh: George, Charles, and one more person have reviewed the PR.
+
+Gautier Chomel: The PR clarifies aria-describedby and its support by assistive technologies.
+… It also explains how the content is flattened, including the backlink.
+
+Avneesh Singh: Let's give everyone some days to review and approve the PR before merging it.
+
+Gautier Chomel: I added the new text in the issue itself.
+… I also added a note on aria-details support.
+… I added information about RDF rel types and aria-controls pointing to an image.
+… I added additional information to clarify why these approaches are not desirable.
+… I suggest adding a new section explaining what is in scope and out of scope.
+… I am not sure about the level of assistive technology support for aria-flowto. It cannot be used as a replacement for a link.
+
+Jonas Lillqvist: Supplementary metadata, supplementary content, perhaps? It is not just a string of text.
+
+Gautier Chomel: I agree with you. We need to change that language.
+
+George K.: Is it going into both the document and the issue, or only the issue?
+
+Gautier Chomel: Both.
+
+Avneesh Singh: Let's also add links to the issues that have been opened.
+
+Gautier Chomel: [https://github.com/w3c/publ-a11y-extended-desc/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22APA%20Feedback%22](https://github.com/w3c/publ-a11y-extended-desc/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22APA%20Feedback%22)
+
+Avneesh Singh: Let's wait two or three days before merging, to give everyone enough time to review.
+
+Gregorio P.: Should we leave the issues open?
+
+Avneesh Singh: Yes.
+… Merging the PR is okay.
+
+Gregorio P.: As soon as we are ready, we can reply to APA that we are ready for their review.
+… Replying to everyone on the email is fine.
+
+George K.: We will merge the PR that addresses the questions, leave the issues we created from their email open, and refer to those issues. We can close them after APA has reviewed everything.
+
+Gautier Chomel: Should I merge the PR? I fixed the issue Jonas brought up.
+
+Avneesh Singh: Let's wait until Tuesday and then merge it if there are no further comments by then.
+
+Topic 2: FXL accessibility documents:
+
+Avneesh Singh: Is there anything to discuss?
+
+Avneesh Singh: [https://github.com/w3c/epub-specs/tree/main/wg-notes/fxl-a11y-tech](https://github.com/w3c/epub-specs/tree/main/wg-notes/fxl-a11y-tech)
+
+Gregorio P.: If we look at EPUBs with interactivity, 95% are in fixed layout.
+… So this is definitely an issue. Some big players do not allow interactivity, such as JavaScript, so most fixed-layout EPUBs are not interactive.
+… Given these two things, using JavaScript in an accessible way could be a huge rabbit hole that we could get caught up in. There are accessibility techniques for the Web, so removing it completely seems problematic.
+
+Avneesh Singh: I agree this is the right approach, but it is a can of worms to explain accessible interactivity. We can just provide a couple of sentences and links to WCAG and ARIA techniques for this.
+… Matt G. also mentioned this, and we should not try to define everything. This was the approach in the DAISY Knowledge Base.
+
+Gregorio P.: I will reread the document from the beginning once it is stable.
+
+Avneesh Singh: Once Charles's new update is added and merged, Gregorio can do a full review.
+
+Gregorio P.: There are two PRs open waiting for Ivan and Matt's reviews.
+
+Avneesh Singh: Add a comment to those open PRs asking whether they are okay to merge.
+
+Topic 3: Discoverability and inline metadata for AI-generated accessibility content in light of EU transparency requirements:
+
+Avneesh Singh: [https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems)
+
+James Y.: The EAA states that when you use AI, you need to declare it in an obvious manner at the first instance of use, at least as interpreted by T&F.
+… Alt text is where it gets difficult, as it would appear in the alt attribute. If I use AI-generated content in every alt text, what is the best practice here?
+… We need to provide guidance for publishers.
+
+Avneesh Singh: What are European publishers doing now?
+
+Gregorio P.: We are just not looking at it, as it only got enacted in August.
+
+Avneesh Singh: The accessibilitySummary could provide this information, but this is not machine-readable.
+… We need to consider this.
+
+Jim: Is Schema.org doing anything about this?
+
+Gregorio P.: This is very new. Some guidelines should arrive in the next couple of months from the European Commission. We should ask the Publishing Business Group.
+… AI voices and synchronization for Media Overlays could also be relevant.
+
+Avneesh Singh: Christina is co-chair of the Business Group, and there is a meeting coming up.
+
+Charles L.: We may need to add new metadata to EPUB and look into ONIX to see what they might be doing. Is this something to get into EPUB 3.4, or should it be added to the new charter for the next version?
+
+George K.: Reviewed by AI versus generated by AI.
+
+Avneesh Singh: If humans are in the loop, then this AI requirement for metadata may not be needed.
+… George, you can send a note to Graham, as their next meeting is coming up.
+… An EPUB 3.5 vocabulary might be an idea, added to EPUB metadata.
+
+James Y.: If a human assumes responsibility, then the AI flag is not needed, but the original content written by AI should still be retained.
+
+Gregorio P.: I will send a note to Christina to bring this up with the Business Group.
+
+Avneesh Singh: It is just come out so we will get some clarity from the EU in near future. Is there any other action that we need to take now?
+
+George K.: James, can you repeat what you mean about publishers retaining it?
+
+James Y.: Publishers should retain the information that AI was originally used. AI-generated content that is subsequently reviewed by a human should not lose that detail. The best practice should be to always record it. In real world practice human review may not always mean effective human review
+
+Original raw minutes:
+https://www.w3.org/2026/09/10-publishing-a11y-minutes.html
+
+
 ## Joint Accessibility TF meeting (PMWG + Publishing CG), held on September 3, 2026
 
 Present: Avneesh Singh, Charles L., Dale Rogers, George K., Gregorio P., Josh Griggs, Jonas Lillqvist, J. Saiya, Gautier Chomel
