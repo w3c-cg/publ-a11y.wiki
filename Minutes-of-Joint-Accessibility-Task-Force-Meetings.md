@@ -1,3 +1,90 @@
+## Joint Accessibility TF meeting (PMWG + Publishing CG), held on September 17, 2026
+
+Present: Avneesh Singh, Charles L., Gautier Chomel, George K., Josh Griggs, Jonas Lillqvist, Matt G., Jim Saiya
+
+Regrets: Gregorio P.
+
+Chair: Avneesh Singh
+
+Scribe: Charles L.
+
+Meeting minutes
+
+Topic 1. Pull request for extended descriptions explainer is merged.
+
+[https://github.com/w3c/publ-a11y-extended-desc/blob/main/README.md](https://github.com/w3c/publ-a11y-extended-desc/blob/main/README.md)
+
+Avneesh Singh: Gautier merged this PR. I found it good.
+… Is there anything else on this? Otherwise, I will send an email to Matthew, APA co-chair. It addresses all their questions.
+… It should be good. We list all the issues in one section.
+
+Gautier Chomel: I opened one issue for each bullet point. I closed them. The correct link is:
+
+[https://github.com/w3c/publ-a11y-extended-desc/issues?q=is%3Aissue%20state%3Aclosed%20label%3A%22APA%20Feedback%22](https://github.com/w3c/publ-a11y-extended-desc/issues?q=is%3Aissue%20state%3Aclosed%20label%3A%22APA%20Feedback%22)
+
+Topic 2. FXL accessibility documents
+
+Avneesh Singh: Anything?
+
+[https://github.com/w3c/epub-specs/tree/main/wg-notes/fxl-a11y-tech](https://github.com/w3c/epub-specs/tree/main/wg-notes/fxl-a11y-tech)
+
+Charles L.: My PR was accepted and merged.
+
+Avneesh Singh: Gregorio can review and comment.
+
+Topic 3. Feedback from Publishing Steering Committee and Publishing Business Group for discoverability metadata and inline metadata for AI-generated accessibility content, in light of EU transparency requirements
+
+[https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems)
+
+Avneesh Singh: We had an action item to have a discussion with the Steering Committee and Business Group and report back.
+
+George K.: Business Group: There is a general issue with publishing identifying the use of AI and, from the EU perspective, when it is first used. We brought up the use of AI in image descriptions. Our task force will develop some best practices around this.
+… This should be a CG Report.
+… There is a call to action when our partners ask for help, i.e., DAISY being asked by T&F. Do we need machine-readable metadata?
+
+Avneesh Singh: I think it is very important to have AI metadata (machine readable).
+
+Avneesh Singh: Publishing Steering Committee — it was brought up. AI in ONIX is being looked at.
+… Next steps: invite folks to this meeting?
+… Gregorio mentioned that in Europe the EU is starting to write some guidelines.
+
+George K.: We may influence what they come up with.
+
+Matt G.: For EPUB, it could be just a proposal. If it is accessibility metadata, we could do it also as a Note and integrate it later.
+… Who will be responsible may be a concern.
+… If it is an EPUB thing or an accessibility thing, it should be easy to implement.
+
+Avneesh Singh: Yes, we should focus on WG note first, we can always add it to the Recommendation Track; separate discussion. Should it be in accessibilityFeatures, or should we have EPUB-specific metadata?
+
+Charles L.: There may be EPUB-level AI metadata needed. Could be a chartering thing.
+
+Matt G.: Web content may also need AI metadata. So this might be a more universal concern. We should bring this to APA's attention.
+
+Avneesh Singh: I agree it should be in the charter and add some use cases. Socialize with APA, and accessibility guidelines.
+… Metadata formats: we have things in Schema.org, ONIX, and EPUB.
+… Let's start working on the use cases. Can someone create the issue?
+
+George K.: Once the issue is created, we should also send it to our MARC friends as well.
+
+Avneesh Singh: In the CG repository, we need a new issue concerning AI metadata.
+… Information should be in the publication and in the metadata. Metadata is a broader scope.
+
+George K.: In the Reading Systems call, I took the transcript and emailed it to everyone. I could take that and find a reference to the language in the EAA.
+
+Avneesh Singh: Gregorio might have that.
+
+George K.: I will start the issue and others can add to it. Once we have this issue, we will create some accessibility use cases around it.
+
+Avneesh Singh: Use cases could be added to the issue itself.
+
+Topic 4. Any other business
+
+Avneesh Singh: We may take next week off due to a W3C Annual Consortium Member meeting. We will decide on Tuesday if we have some very pressing agenda items.
+
+Original raw minutes:
+
+https://www.w3.org/2026/09/17-publishing-a11y-minutes.html
+
 ## Joint Accessibility TF meeting (PMWG + Publishing CG), held on September 10, 2026
 
 Present: Avneesh Singh, Charles L., Dale Rogers, Gautier Chomel, George K., Gregorio P., Josh Griggs, Jonas Lillqvist, Sagiv, James Y.
