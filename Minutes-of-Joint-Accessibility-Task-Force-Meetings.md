@@ -1,3 +1,79 @@
+
+## Joint Accessibility TF meeting (PMWG + Publishing CG), held on October 15, 2026
+
+Present: Avneesh Singh, Gautier Chomel, George K., Gregorio P., Jonas Lillqvist, Marisa DeMeglio, Matt G., Jim Saiya
+
+Chair: Avneesh Singh
+
+Scribe: Gautier Chomel
+
+Meeting minutes
+
+Follow-up of October 8 meeting with APA and preparation for TPAC
+
+Avneesh Singh: We started from extended descriptions semantics explainer and APA need to go through the updated document and then get back to us. APA was quite interested in sync media. Marisa will follow up with them.
+
+Avneesh Singh: The other topic of interest is AI for accessibility.
+
+George K.: I don't think there is anything we need to do regarding extended descriptions. They have everything they need, and we are waiting for them to examine the document in depth.
+
+Avneesh Singh: I agree. We should send a reminder next week to make sure we can discuss this at TPAC.
+
+Sync media:
+
+Marisa DeMeglio: I wrote some emails, and we are comparing use cases from publishing with those from other fields. We have more than 40 requirements based on those use cases, and we are looking at extracting more.
+
+Marisa DeMeglio: The 2023 document mentioned in the minutes lists mainly production requirements and low-level details, such as synchronization thresholds and caption rates. By its nature, sign language cannot be synchronized at the word level; it has to be synchronized at the meaning level.
+
+Marisa DeMeglio: There is more to discuss about this document. That is the next step.
+
+George K.: Here is information on Makaton: With Makaton, signs are used with speech, in spoken word order. This helps provide extra clues about what someone is saying. Using signs can help people who have no speech or whose speech is unclear. Using printed or drawn symbols can help people who have limited speech and those who cannot sign or prefer not to sign.
+
+George K.: For those who have experienced the frustration of being unable to communicate meaningfully or effectively, Makaton really can help. Makaton takes away that frustration and enables individuals to connect with other people and the world around them. This opens up all kinds of possibilities.
+
+AI metadata:
+
+Avneesh Singh: There is a legal requirement, and we need to do something.
+
+Jonas Lillqvist: I looked at the EU document. It is not quite clear to me that there is a requirement that would apply to e-books and their metadata. As far as I can see, it applies to deepfakes. It requires clear and perceivable labels in the content, and I am not sure metadata is sufficient.
+
+Gautier Chomel: I think we need a document to understand this, something like an initial explainer. I am happy to start one.
+
+Matt G.: I see this as general metadata, not accessibility metadata. It touches on our work, but it is not our issue.
+
+Avneesh Singh: This came up because T&F raised the use case, and they are facing it now. AI is being used in publishing for image descriptions.
+
+Gregorio P.: My colleagues say that AI for alt text and AI for translation are not within the scope of this EU directive. I am not sure publishers are considering this.
+
+Avneesh Singh: How can we gain a better understanding of this?
+
+Gregorio P.: Maybe Laurent has insights from the TDM group.
+
+Avneesh Singh: Is it a good idea to have this discussion, but first prepare a short explainer?
+
+Matt G.: I would bring the issue to the Business Group.
+
+Avneesh Singh: Yes, we did. They are aware of it and we are waiting for their recommendation.
+
+Matt G.: I am looking for an industry-driven direction to follow up on this. It should not be our responsibility alone.
+
+George K.: I believe Microsoft Word adds an "AI-generated" text that the user can delete when reviewing the content.
+
+George K.: Also, AI is at the beginning of its development, and there will be more changes in the near future. We should not be in too much of a hurry.
+
+Avneesh Singh: I suggest taking no action for now and inviting the CG and BG to discuss this so that we can get industry insights.
+
+Gautier Chomel: Okay, I will prepare an agenda for the CG that includes resuming the discussions so far.
+
+Jim Saiya: On the previous topic of AI, at Pearson, our policy is to mark anything where AI has been involved, at least in the metadata, but not in the content. We do this in ONIX and would be happy to replicate it in EPUB.
+
+Avneesh Singh: The next meeting is near TPAC travels, so we will cancel it if we do not have topics to discuss.
+Original raw minutes:
+
+https://www.w3.org/2026/10/15-publishing-a11y-minutes.html
+
+
+
 ## Joint Accessibility TF meeting (PMWG + Publishing CG), held on September 17, 2026
 
 Present: Avneesh Singh, Charles L., Gautier Chomel, George K., Josh Griggs, Jonas Lillqvist, Matt G., Jim Saiya
