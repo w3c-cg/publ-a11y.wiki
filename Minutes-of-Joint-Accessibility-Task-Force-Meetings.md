@@ -1,4 +1,103 @@
 
+## Joint Accessibility TF meeting (PMWG + Publishing CG), held on November 5, 2026
+
+Present: Avneesh Singh, Gautier Chomel, George K., Gregorio P., Josh Griggs, Jonas Lillqvist, Marisa
+
+Regrets: Charles L.
+
+Chair: Avneesh Singh
+
+Scribe: Gautier Chomel
+
+Meeting minutes
+
+Next steps for work items
+
+Avneesh Singh: We had great discussions at TPAC. We now need to discuss the path forward.
+
+Avneesh Singh: Regarding extended descriptions, there is a question about whether the two-way link relation is needed only for publishing.
+
+George K.: If I go to a link with a role of extended description, I have the information that this is an extended description and that it is a link. This describes a link to an extended description, not the extended description itself.
+
+George K.: If we withdraw the bidirectional semantics, it may make the path easier.
+… I still think the bidirectional approach is better.
+
+Gregorio P.: I was thinking that Wikipedia, for example, may be using extended descriptions.
+
+Gautier Chomel: I am sure that an extended description in another HTML resource is also a Web use case. Think about journal publishing platforms. They have a similar process and similar needs to those we have in EPUB.
+
+Avneesh Singh: Let's try to find some contacts and collect more use cases.
+
+George K.: Regarding the XML vocabulary JATS, I don't think they have anything like extended descriptions.
+… I understand that journals are stored in databases.
+
+Gautier Chomel: TEI is also a format. To my knowledge, they do not have anything like extended descriptions so far, but I have heard that this is a problem for them.
+
+Subtopic: FXL accessibility
+
+Avneesh Singh: The techniques are the main topic now. We should think about the next steps and peripheral actions to take, notably regarding how a Reading System should reflow FXL.
+
+Gregorio P.: The techniques are about to be formally published. Remember that they address only one type of FXL, the HTML-based type.
+… Those can eventually be reflowed.
+
+Gregorio P.: The FXL publications made of SVG, and those using HTML only to frame an image, are two other types of fixed-layout publications. For these two types, we have no means of making them accessible. Some work has certainly been done, but we are still missing important use cases.
+
+George K.: Yes, FXL is too broad a category for this. We should perhaps use another way of separating the different types, notably because comics and manga are very different from cookbooks. I wonder if it is possible to work more on reflow techniques for fixed-layout publications that are not based on images or SVG. I also wonder if there are validation tools that can help us here. That would be a very interesting approach.
+… I suggest separating the types and finding a way to identify which ones can be made reflowable.
+
+Gregorio P.: Sure, all properly created HTML-based FXL publications can be reflowed, but remember: garbage in, garbage out. A combination of metadata, such as reading order and structure, may allow a Reading System to identify which publications can be reflowed.
+
+Avneesh Singh: We need some research. Looking at the work plan, we should first finish and publish the existing document, and then think about the next steps.
+
+Marisa: There is nothing specific today in ACE, but I agree that leveraging some available information is possible. We would need a collection of good and bad EPUBs.
+
+Gautier Chomel: Regarding Reading System reflow based on Read Aloud, there is definitely a need to research how Reading Systems are working.
+
+Gregorio P.: I agree that we need to research and document good practices for serialization to ensure that all Reading Systems provide the same experience, at least in how the content flows.
+… Nothing here can help with manga images. The Japanese experiment would need a Media Overlay capable of synchronizing a voice and an image, or text and an image.
+
+George K.: Comics also have a different navigation approach: panel by panel. This is a reading order that needs to be specified. We have region-based navigation, but I think panel-by-panel navigation is new and important for users to understand what is happening on the page.
+
+Gregorio P.: The image is a page, and the panel is a fragment. We need to synchronize audio with fragments.
+
+Avneesh Singh: Maybe we need a liaison with the Sync Media CG.
+
+Marisa: Yes. Looking at the specification, I think Media Overlays will still apply, but we may want to add some things. Audio and image only is still an accessibility gap.
+… The Sync Media CG will try to deliver something that is ready to become a specification.
+
+Gregorio P.: +1 to Marisa.
+
+Gautier Chomel: I see two use cases: synchronizing text and image versus synchronizing audio and image. Should these be addressed using two different technologies, or can one technology address both?
+
+Marisa: I don't think we want to address non-timed media in the same way that we address timed media.
+
+George K.: We have an example on Bookshare. Each panel is an image with alternative text. There is a script to identify speakers, with metadata attached to each speaker. This allows audio to be generated.
+… I fear that text would be too verbose for braille readers, but it can be used to generate audio.
+
+Gregorio P.: One thing to explore is how, given a single image, such as a rasterized page, an author can attach alternative text to a part of that image. I think this already exists, and we should investigate it: multiple alternative texts applied to a single image.
+
+Topic 2. Do we need to propose anything for the PMWG charter?
+
+Avneesh Singh: Does this discussion mean we have to bring something to the charter?
+
+https://github.com/w3c/publ-maintenance-wg-charter/blob/main/index.html
+
+Marisa: The timeline is short.
+
+Avneesh: Marisa can open issue from Sync Media CG perspective.
+
+Gregorio: I can respond from Accessibility TF prespective.
+
+Gregorio P.: Linking a fixed-layout version to a reflowable version is one thing I consider important. This is currently done without any guidelines.
+
+Avneesh: It can be proposed in Charter, or we can open an issue so that it keeps in our mind when we visit specifications work.
+
+Avneesh Singh: There will be no meeting next week. We will meet again on November 19.discuss.
+
+Original raw minutes:
+
+https://www.w3.org/2026/11/05-publishing-a11y-minutes.html
+
 ## Joint Accessibility TF meeting (PMWG + Publishing CG), held on October 15, 2026
 
 Present: Avneesh Singh, Gautier Chomel, George K., Gregorio P., Jonas Lillqvist, Marisa DeMeglio, Matt G., Jim Saiya
