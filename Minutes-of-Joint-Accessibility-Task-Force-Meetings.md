@@ -1,4 +1,122 @@
 
+## Joint Accessibility TF meeting (PMWG + Publishing CG), held on November 19, 2026
+
+Present: Avneesh Singh, Bill K., Gautier Chomel, George K., Gregorio P., Matt G., Simon M., Jonas.
+
+Chair: Avneesh Singh
+
+Scribe: Gregorio P.
+
+Meeting Minutes
+
+Topic 1. Next steps for extended descriptions semantics
+
+https://github.com/w3c/publ-a11y-extended-desc/blob/main/README.md
+
+Avneesh Singh: Did the APA meet to discuss extended description semantics?
+
+Gregorio P.: I was not at the last meeting.
+
+Gautier Chomel: Me neither.
+
+Avneesh Singh: We can ping them and check whether we can meet to move forward.
+
+Gautier Chomel: I can confirm that it was not on the agenda of the last meeting. However, Sync Media was an agenda item.
+
+Avneesh Singh: They want to join the Sync Media CG. I will ask Marisa if she is keeping an eye on Sync Media APA discussion.
+
+Topic 2. Next steps for Fixed Layout accessibility
+
+Gregorio P.: There are no open PRs.
+
+At TPAC, Wendy told us that she would review the entire text and then publish it.
+
+George K.: I created this document to identify what we will need in EPUB 3.5 and in the Community Group for EPUB FXL, comics, and manga.
+
+We have text-based fixed layout. At the same time, people are referring to comics and manga as fixed layout.
+
+I think we should be able to identify in the metadata whether a publication is text-based fixed layout or image-based fixed layout, so that ingestion platforms can obtain this information.
+
+In the next charter, we can work on text-based fixed layout to enable the creation of a reflowable version of the book. This could be done automatically or by the author providing the reflowable version.
+
+Hadrien said that it is tricky to create a reflowable version on the fly. Perhaps it would be simpler if the author provided it.
+
+Bill K.: In a publishing workflow, I think it is feasible to create a reflowable version from a fixed-layout publication.
+
+Gregorio P.: I am not sure this will work in the publishing workflow. Usually, reflow is done after the layout has been typeset.
+
+Regarding the metadata, I think we can use metadata that we already have.
+
+Gautier Chomel: I agree about the workflow. We see reflowable ebooks being created from fixed-layout publications during post-production.
+
+Creating a reflowable version of a fixed-layout publication on the fly is feasible, using the technology used for text-to-speech. Instead of sending the text to the text-to-speech engine, it is displayed.
+
+However, what we see is a case of garbage in, garbage out: if the FXL is well done, it works; if it is poorly done, it will not work.
+
+Therefore, perhaps in Thorium Mobile, we will enable this only when there is metadata about the accessibility features of the fixed-layout publication, such as reading order, semantics, etc.
+
+George K.: I am not sure that publishers will create the metadata correctly. I will push for this in the EPUB 3.5 charter.
+
+Gregorio P.: Should this be at the specification level or in a best practices note?
+
+George K.: As best practices.
+
+Avneesh Singh: Since it is not normative, I do not think we have to put it in the charter.
+
+George K.: The charter is approved by AC representatives and by the management. This is relevant.
+
+Avneesh Singh: We can include it in EPUB Accessibility Techniques or in a separate note.
+
+Gautier Chomel: I think publishers are using Amazon-specific metadata to declare that a Fixed Layout publication is a comic. Perhaps we can use some Dublin Core metadata.
+
+George K.: We are seeing two approaches to manga accessibility.
+
+In one case, the publisher provides a page as a single image. We can add some additional information to the images to describe them better.
+
+Bill K.: By saying they are images, do you mean a full-page image composed of several constituent images?
+
+George K.: Or we can transform the file into a "normal" EPUB.
+
+Bill K.: Or is each panel a separate image?
+
+George K.: In the first case, we would need region-based navigation from panel to panel, with both textual and audio presentations of each region.
+
+The region navigation should zoom in on a panel and highlight it.
+
+With all this, we can have an accessible experience.
+
+Bill K.: +1 to what George just said.
+
+George K.: Every page is an image with multiple panels.
+
+By "normal" EPUB, I mean that each panel is a single image in a reflowable EPUB.
+
+Using AI, we can extract information about the characters from the images, such as age, mood, etc.
+
+We are seeing AI do a pretty good job of creating audio presentations for this content and synchronizing the audio and text.
+
+Gregorio P.: I think that for text-based fixed layout, we have a pretty good understanding, but the industry is not there yet. We do not have authoring tools and reading systems.
+
+For image-based fixed layout, I think we can investigate it as R&D in the Community Group or the DAISY Community Group.
+
+George K.: I agree.
+
+Avneesh Singh: I think George can extract the requirements from the document to help the PMWG shape the specification. The remaining work can go to the DAISY Comics Working Group.
+
+Bill K.: Text-based fixed-layout publications are very different from comics and manga, such as cookbooks, art books, etc.
+
+Topic 3. PMWG Charter
+
+Gregorio P.: I have opened an issue about educational use cases in EPUB, but Ivan closed it, saying that it was a topic for the CG.
+
+George K: The charter will go for AC vote now.
+
+Avneesh Singh: In such a case charter cannot be amended further. We can incubate in Publishing CG a11y and then propose it to PMWG.
+
+Raw original minutes:
+
+https://www.w3.org/2026/11/19-publishing-a11y-minutes.html
+
 ## Joint Accessibility TF meeting (PMWG + Publishing CG), held on November 5, 2026
 
 Present: Avneesh Singh, Gautier Chomel, George K., Gregorio P., Josh Griggs, Jonas Lillqvist, Marisa
