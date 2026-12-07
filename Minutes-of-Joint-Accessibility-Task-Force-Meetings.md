@@ -1,7 +1,7 @@
 
 ## Joint Accessibility TF meeting (PMWG + Publishing CG), held on December 3, 2026
 
-Present: Avneesh Singh, Dale Roger, George K., Josh Griggs, Jonas L., Gregorio P., Ken
+Present: Avneesh Singh, Dale Rogers, George K., Josh Griggs, Jonas L., Gregorio P., Ken
 
 Chair: Avneesh Singh
 
