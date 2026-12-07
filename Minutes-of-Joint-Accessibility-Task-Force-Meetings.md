@@ -1,4 +1,61 @@
 
+## Joint Accessibility TF meeting (PMWG + Publishing CG), held on December 3, 2026
+
+Present: Avneesh Singh, Dale Roger, George K., Josh Griggs, Jonas L., Gregorio P., Ken
+
+Chair: Avneesh Singh
+
+Scribe: Dale Roger
+
+Meeting Minutes
+
+Topic 1. Add SC 3.2.5 to the scripting list
+https://github.com/w3c/epub-specs/issues/3105
+
+Gregorio P.: Yes, please.
+
+Matt G.: should we add scripting to the SC 3.2 table?
+
+Avneesh: No objections
+
+Matt G.: will create a PR.
+
+Topic 2. Does the page list need audio synchronization?
+https://github.com/w3c/epub-specs/issues/3047
+
+Matt G.: regarding the navigation document: Does the NAVDOC require audio navigation, or simply a table of contents?
+
+Discussion
+
+George K.: There should be associated audio with the NAVDOC document. The reading system's UI will handle page numbers or navigation.
+
+Jonas L.: Does synchronized audio work in the table of contents in reading systems?
+
+Avneesh Singh: This was never a priority in the EPUB world.
+
+George K.: We can open an issue in EPUB to inform people that this can be done. The capability is already supported in the EPUB specification.
+
+Matt G.: Push it to EPUB 3.5.
+
+Gregorio P.: The Go To Page feature does not work in all reading systems.
+
+Jonas L.: I see our app, it has page list, but I do not think people would like to traverse hundred pages.\
+
+Matt G.: I think I can capture it well now. Table of contents need to have playback and it is optional for page list.
+
+Topic 3. Updates on Fixed Layout and extended descriptions semantics
+
+Avneesh Singh: Any updates?
+
+Gregorio P.: No new PRs.
+
+Avneesh Singh: Thank you, everyone.
+
+Original raw minutes:
+
+https://www.w3.org/2026/12/03-publishing-a11y-minutes.html
+
+
 ## Joint Accessibility TF meeting (PMWG + Publishing CG), held on November 19, 2026
 
 Present: Avneesh Singh, Bill K., Gautier Chomel, George K., Gregorio P., Matt G., Simon M., Jonas.
