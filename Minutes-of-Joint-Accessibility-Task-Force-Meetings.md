@@ -5,7 +5,7 @@ Present: Avneesh Singh, Dale Rogers, George K., Josh Griggs, Jonas L., Gregorio 
 
 Chair: Avneesh Singh
 
-Scribe: Dale Roger
+Scribe: Dale Rogers
 
 Meeting Minutes
 
